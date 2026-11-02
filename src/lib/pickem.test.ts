@@ -1,14 +1,9 @@
 import { describe, it, expect } from "vitest";
 import {
-  axisPosition,
-  buildAgreement,
   buildBoard,
-  buildContrarians,
-  buildIdenticalGroups,
   buildOutlook,
   buildScoreboard,
   buildScores,
-  buildSpreads,
   type PickemData,
   type PickemResult,
 } from "./pickem";
@@ -68,132 +63,6 @@ describe("buildBoard", () => {
     expect(board[0].consensus).toBeNull();
     expect(board[0].votes).toBe(0);
     expect(board[0].averageTotal).toBe(0);
-  });
-});
-
-describe("buildAgreement", () => {
-  it("counts matching picks and ranks the most alike pair first", () => {
-    const { rows, pairs } = buildAgreement(
-      fixture([
-        { name: "Ann", picks: [["Reds", 100], ["Greens", 200]] },
-        { name: "Bob", picks: [["Reds", 100], ["Greens", 200]] },
-        { name: "Cal", picks: [["Blues", 100], ["Golds", 200]] },
-      ]),
-    );
-
-    expect(rows[0][1]).toBe(2); // Ann and Bob are identical
-    expect(rows[0][2]).toBe(0); // Ann and Cal share nothing
-    expect(pairs[0]).toEqual({ a: "Ann", b: "Bob", agreed: 2 });
-    expect(pairs.at(-1)?.agreed).toBe(0);
-  });
-});
-
-describe("buildSpreads", () => {
-  it("reports the range and who sits at each end", () => {
-    const data = fixture([
-      { name: "Ann", picks: [["Reds", 300], ["Greens", 200]] },
-      { name: "Bob", picks: [["Reds", 420], ["Greens", 200]] },
-      { name: "Cal", picks: [["Blues", 360], ["Golds", 260]] },
-    ]);
-    const { spreads, scaleMin, scaleMax } = buildSpreads(data);
-
-    expect(spreads[0].min).toBe(300);
-    expect(spreads[0].max).toBe(420);
-    expect(spreads[0].lowest).toEqual(["Ann"]);
-    expect(spreads[0].highest).toEqual(["Bob"]);
-    // A unanimous game can still be unanimous on the number.
-    expect(spreads[1].lowest).toEqual(["Ann", "Bob"]);
-    // Axis snaps outward to 25s across every game.
-    expect(scaleMin).toBe(200);
-    expect(scaleMax).toBe(425);
-  });
-});
-
-describe("buildContrarians", () => {
-  it("only counts games that had a grain to go against", () => {
-    const data = fixture([
-      { name: "Ann", picks: [["Reds", 100], ["Greens", 200]] },
-      { name: "Bob", picks: [["Reds", 100], ["Golds", 200]] },
-      { name: "Cal", picks: [["Blues", 100], ["Greens", 200]] },
-    ]);
-    const board = buildBoard(data);
-    const contrarians = buildContrarians(data, board);
-
-    // Game 2 is 2-1 for Greens, game 1 is 2-1 for Reds.
-    expect(contrarians.find((c) => c.name === "Cal")?.against).toBe(1);
-    expect(contrarians.find((c) => c.name === "Bob")?.against).toBe(1);
-    expect(contrarians.find((c) => c.name === "Ann")?.against).toBe(0);
-  });
-
-  it("blames nobody when every game is a dead heat", () => {
-    const data = fixture([
-      { name: "Ann", picks: [["Reds", 100], ["Greens", 200]] },
-      { name: "Bob", picks: [["Blues", 100], ["Golds", 200]] },
-    ]);
-    const contrarians = buildContrarians(data, buildBoard(data));
-
-    expect(contrarians.every((c) => c.against === 0)).toBe(true);
-  });
-});
-
-describe("buildIdenticalGroups", () => {
-  it("gathers three matching cards into one group, not three pairs", () => {
-    const groups = buildIdenticalGroups(
-      fixture([
-        { name: "Ann", picks: [["Reds", 100], ["Greens", 200]] },
-        { name: "Bob", picks: [["Reds", 111], ["Greens", 222]] },
-        { name: "Cal", picks: [["Reds", 133], ["Greens", 244]] },
-        { name: "Dee", picks: [["Blues", 100], ["Golds", 200]] },
-      ]),
-    );
-
-    expect(groups).toEqual([["Ann", "Bob", "Cal"]]);
-  });
-
-  it("keeps separate blocs apart and sorts the biggest first", () => {
-    const groups = buildIdenticalGroups(
-      fixture([
-        { name: "Ann", picks: [["Reds", 100], ["Greens", 200]] },
-        { name: "Bob", picks: [["Blues", 100], ["Golds", 200]] },
-        { name: "Cal", picks: [["Reds", 100], ["Greens", 200]] },
-        { name: "Dee", picks: [["Blues", 100], ["Golds", 200]] },
-      ]),
-    );
-
-    expect(groups).toHaveLength(2);
-    expect(groups).toContainEqual(["Ann", "Cal"]);
-    expect(groups).toContainEqual(["Bob", "Dee"]);
-  });
-
-  it("groups on picks alone, ignoring predicted scores", () => {
-    const groups = buildIdenticalGroups(
-      fixture([
-        { name: "Ann", picks: [["Reds", 100], ["Greens", 200]] },
-        { name: "Bob", picks: [["Reds", 999], ["Greens", 1]] },
-      ]),
-    );
-
-    expect(groups).toEqual([["Ann", "Bob"]]);
-  });
-
-  it("returns nothing when nobody matches", () => {
-    const groups = buildIdenticalGroups(
-      fixture([
-        { name: "Ann", picks: [["Reds", 100], ["Greens", 200]] },
-        { name: "Bob", picks: [["Reds", 100], ["Golds", 200]] },
-      ]),
-    );
-
-    expect(groups).toEqual([]);
-  });
-
-  it("does not call empty cards identical when there are no games", () => {
-    const data = fixture([
-      { name: "Ann", picks: [] },
-      { name: "Bob", picks: [] },
-    ]);
-
-    expect(buildIdenticalGroups({ ...data, games: [] })).toEqual([]);
   });
 });
 
@@ -536,35 +405,6 @@ describe("buildOutlook", () => {
     expect(outlook.alive).toEqual(["Ann", "Bob"]);
   });
 
-  it("spots leaders the tiebreaker could never separate", () => {
-    // Ann and Bob have the same card and the same predicted total, so they
-    // are equally far from whatever the real total turns out to be. Cal
-    // matches their card but predicted differently, so he can be split off.
-    const outlook = buildOutlook(
-      fixture([
-        { name: "Ann", picks: [["Reds", 100], ["Greens", 200]], total: 300 },
-        { name: "Bob", picks: [["Reds", 150], ["Greens", 150]], total: 300 },
-        { name: "Cal", picks: [["Reds", 180], ["Greens", 140]], total: 320 },
-      ]),
-    );
-
-    // Game 1 and game 2 are both unanimous, so there is a single branch.
-    const [only] = outlook.scenarios;
-    expect(only.winners).toEqual(["Ann", "Bob", "Cal"]);
-    expect(only.deadHeat).toEqual([["Ann", "Bob"]]);
-  });
-
-  it("reports no dead heat when every leader predicted differently", () => {
-    const outlook = buildOutlook(
-      fixture([
-        { name: "Ann", picks: [["Reds", 100], ["Greens", 200]], total: 300 },
-        { name: "Bob", picks: [["Reds", 150], ["Greens", 170]], total: 320 },
-      ]),
-    );
-
-    expect(outlook.scenarios.every((s) => s.deadHeat.length === 0)).toBe(true);
-  });
-
   it("has nothing left to enumerate once every game is settled", () => {
     const data = fixture([
       { name: "Ann", picks: [["Reds", 100], ["Greens", 200]] },
@@ -685,14 +525,3 @@ describe("buildOutlook win paths", () => {
   });
 });
 
-describe("axisPosition", () => {
-  it("maps a value onto the axis and clamps outside it", () => {
-    expect(axisPosition(250, 200, 400)).toBe(25);
-    expect(axisPosition(100, 200, 400)).toBe(0);
-    expect(axisPosition(500, 200, 400)).toBe(100);
-  });
-
-  it("does not divide by zero on a flat axis", () => {
-    expect(axisPosition(300, 300, 300)).toBe(0);
-  });
-});

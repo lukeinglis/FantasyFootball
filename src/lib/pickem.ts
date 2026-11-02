@@ -203,154 +203,6 @@ export function buildBoard(data: PickemData): GameBoard[] {
   });
 }
 
-export interface AgreementMatrix {
-  names: string[];
-  /** rows[i][j] is how many of the games i and j picked the same way. */
-  rows: number[][];
-  gameCount: number;
-  pairs: { a: string; b: string; agreed: number }[];
-}
-
-/**
- * How alike each pair of cards is. The pair list is sorted most-alike first,
- * which is where the "identical card" callouts come from.
- */
-export function buildAgreement(data: PickemData): AgreementMatrix {
-  const entries = data.entries;
-  const names = entries.map((e) => e.name);
-  const gameCount = data.games.length;
-
-  const agreed = (a: PickemEntry, b: PickemEntry) =>
-    data.games.reduce(
-      (sum, _game, i) =>
-        sum + (a.picks[i]?.team === b.picks[i]?.team ? 1 : 0),
-      0,
-    );
-
-  const rows = entries.map((a) => entries.map((b) => agreed(a, b)));
-
-  const pairs: AgreementMatrix["pairs"] = [];
-  for (let i = 0; i < entries.length; i++) {
-    for (let j = i + 1; j < entries.length; j++) {
-      pairs.push({
-        a: entries[i].name,
-        b: entries[j].name,
-        agreed: rows[i][j],
-      });
-    }
-  }
-  pairs.sort((x, y) => y.agreed - x.agreed);
-
-  return { names, rows, gameCount, pairs };
-}
-
-/**
- * Managers whose cards are identical, grouped rather than listed pair by
- * pair. Picking the same way is transitive, so three managers with the same
- * card are one bloc of three, not three separate pairs.
- *
- * Only the picked teams count, not the predicted scores, which is the same
- * thing `agreed === gameCount` means in the pair list.
- */
-export function buildIdenticalGroups(data: PickemData): string[][] {
-  // With no games every card is trivially "identical"; that is noise.
-  if (data.games.length === 0) return [];
-
-  const byCard = new Map<string, string[]>();
-  for (const entry of data.entries) {
-    const key = data.games
-      .map((_game, i) => entry.picks[i]?.team ?? "")
-      .join("\u0000");
-    const group = byCard.get(key);
-    if (group) group.push(entry.name);
-    else byCard.set(key, [entry.name]);
-  }
-
-  return [...byCard.values()]
-    .filter((group) => group.length > 1)
-    .map((group) => [...group].sort((a, b) => a.localeCompare(b)))
-    .sort((a, b) => b.length - a.length || a[0].localeCompare(b[0]));
-}
-
-export interface GameSpread {
-  game: PickemGame;
-  min: number;
-  max: number;
-  average: number;
-  marks: { name: string; total: number }[];
-  lowest: string[];
-  highest: string[];
-}
-
-export interface SpreadView {
-  spreads: GameSpread[];
-  /** Shared axis bounds so games can be compared against each other. */
-  scaleMin: number;
-  scaleMax: number;
-}
-
-/**
- * Per-game range of predicted combined scores. The axis is shared across all
- * six games on purpose: a game everyone agrees on can still have the widest
- * disagreement about the score, and a per-game axis would hide that.
- */
-export function buildSpreads(data: PickemData): SpreadView {
-  const { games, entries } = data;
-
-  const spreads: GameSpread[] = games.map((game, index) => {
-    const marks = entries
-      .map((e) => ({ name: e.name, total: e.picks[index]?.total ?? 0 }))
-      .sort((a, b) => a.total - b.total);
-
-    const totals = marks.map((m) => m.total);
-    const min = totals.length > 0 ? Math.min(...totals) : 0;
-    const max = totals.length > 0 ? Math.max(...totals) : 0;
-    const average =
-      totals.length > 0
-        ? totals.reduce((s, t) => s + t, 0) / totals.length
-        : 0;
-
-    return {
-      game,
-      min,
-      max,
-      average,
-      marks,
-      lowest: marks.filter((m) => m.total === min).map((m) => m.name),
-      highest: marks.filter((m) => m.total === max).map((m) => m.name),
-    };
-  });
-
-  const allTotals = spreads.flatMap((s) => s.marks.map((m) => m.total));
-  const rawMin = allTotals.length > 0 ? Math.min(...allTotals) : 0;
-  const rawMax = allTotals.length > 0 ? Math.max(...allTotals) : 0;
-
-  return {
-    spreads,
-    scaleMin: Math.floor(rawMin / 25) * 25,
-    scaleMax: Math.ceil(rawMax / 25) * 25,
-  };
-}
-
-/**
- * How often someone backed the side the room did not. Games with no consensus
- * do not count against anyone, since there was no grain to go against.
- */
-export function buildContrarians(
-  data: PickemData,
-  board: GameBoard[],
-): { name: string; against: number }[] {
-  return data.entries
-    .map((entry) => ({
-      name: entry.name,
-      against: entry.picks.filter(
-        (pick, i) =>
-          board[i]?.consensus !== null && board[i]?.consensus !== pick.team,
-      ).length,
-    }))
-    .sort((a, b) => b.against - a.against || a.name.localeCompare(b.name));
-}
-
 export interface ScoreRow {
   name: string;
   /** Per game: true right, false wrong, null not decided yet. */
@@ -457,13 +309,6 @@ export interface Scenario {
   /** Who would finish on the most games right, sharing it if tied. */
   winners: string[];
   topCorrect: number;
-  /**
-   * Groups of winners the tiebreaker cannot separate. Two cards predicting
-   * the same total are the same distance from whatever the real total turns
-   * out to be, so no result can ever split them: they finish dead level and
-   * share the week.
-   */
-  deadHeat: string[][];
 }
 
 /**
@@ -552,24 +397,12 @@ export function buildOutlook(data: PickemData): Outlook {
     const topCorrect = totals.length > 0 ? Math.max(...totals) : 0;
     const top = entries.filter((_entry, e) => totals[e] === topCorrect);
 
-    // Cards predicting the same tiebreaker total can never be separated by
-    // it, however the week finishes.
-    const byPredicted = new Map<number, string[]>();
-    for (const entry of top) {
-      const same = byPredicted.get(entry.total);
-      if (same) same.push(entry.name);
-      else byPredicted.set(entry.total, [entry.name]);
-    }
-
     return {
       outcome,
       topCorrect,
       winners: top
         .map((entry) => entry.name)
         .sort((a, b) => a.localeCompare(b)),
-      deadHeat: [...byPredicted.values()]
-        .filter((group) => group.length > 1)
-        .map((group) => [...group].sort((a, b) => a.localeCompare(b))),
     };
   });
 
@@ -627,15 +460,4 @@ export function buildOutlook(data: PickemData): Outlook {
     alive: entries.filter((e) => canWin.has(e.name)).map((e) => e.name),
     paths,
   };
-}
-
-/** Position of a value on the shared axis, as a 0-100 percentage. */
-export function axisPosition(
-  value: number,
-  scaleMin: number,
-  scaleMax: number,
-): number {
-  if (scaleMax <= scaleMin) return 0;
-  const pct = ((value - scaleMin) / (scaleMax - scaleMin)) * 100;
-  return Math.min(100, Math.max(0, pct));
 }
