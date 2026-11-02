@@ -1,12 +1,13 @@
 import Container from "@/components/Container";
 import { Card } from "@/components/Card";
+import SectionHeading from "@/components/SectionHeading";
 import EmptyState from "@/components/EmptyState";
 import pickemData from "@/data/pickem.json";
 import {
   buildOutlook,
   buildScoreboard,
   type PickemData,
-  type Scenario,
+  type WinPath,
 } from "@/lib/pickem";
 
 const data = pickemData as PickemData;
@@ -15,13 +16,7 @@ const { rows, decided, gameCount, actualTotal, complete, problems } =
 
 const outlook = buildOutlook(data);
 const out = new Set(outlook.eliminated);
-
-/**
- * Every branch is worth showing while there are a handful of games left, but
- * the count doubles per game, so a full week would be sixty-four rows of
- * noise. Past a point the table stops being a table.
- */
-const SHOW_MATRIX_UP_TO = 4;
+const pathFor = new Map(outlook.paths.map((p) => [p.name, p]));
 
 const leaders = rows.filter((r) => r.rank === 1);
 
@@ -51,137 +46,24 @@ function Mark({ value }: { value: boolean | null }) {
   );
 }
 
-/**
- * What the result would actually be. The tiebreaker settles most ties, but
- * not one between cards that predicted the same total, so the grid must not
- * promise a winner it cannot produce.
- */
-function outcomeNote(scenario: Scenario): string {
-  if (scenario.winners.length === 1) return `${scenario.topCorrect} right`;
-
-  const stuck = scenario.deadHeat.map((g) => g.join(" & "));
-  if (stuck.length === 0) {
-    return `level on ${scenario.topCorrect}, tiebreaker decides`;
-  }
-  if (scenario.deadHeat.flat().length === scenario.winners.length) {
-    return `dead heat on ${scenario.topCorrect}, same tiebreaker \u2014 they share it`;
-  }
-  return `level on ${scenario.topCorrect}, and ${stuck.join(", ")} cannot be split`;
+/** "A", "A and B", "A, B and C" — a list that reads like a sentence. */
+function sentenceList(parts: string[]): string {
+  if (parts.length <= 1) return parts[0] ?? "";
+  return `${parts.slice(0, -1).join(", ")} and ${parts[parts.length - 1]}`;
 }
 
 /**
- * Every way the open games can fall, and who finishes on top in each. Games
- * the whole room picked the same way are left out of the grid and named
- * underneath instead: they move every card together, so they can change the
- * scores without changing the order.
+ * What a manager still needs, as one line of English. Naming the teams that
+ * have to win is the whole answer for most cards; only a card whose hopes rest
+ * on a particular mix of results needs its combinations spelled out.
  */
-function Outlook() {
-  if (outlook.pivotal.length === 0) return null;
-
-  const tooMany = outlook.pivotal.length > SHOW_MATRIX_UP_TO;
-
-  return (
-    <Card className="mt-6 overflow-hidden" variant="scoreboard">
-      <div className="border-b border-ink px-4 py-3">
-        <h2 className="font-[family-name:var(--wire-display)] text-[15px] font-extrabold uppercase tracking-[0.08em] text-ink">
-          What is still open
-        </h2>
-        <p className="mt-0.5 font-[family-name:var(--wire-mono)] text-[10px] uppercase tracking-[0.1em] text-ink-muted">
-          {outlook.pivotal.length === 1
-            ? "The one game that can still change the order"
-            : `The ${outlook.pivotal.length} games that can still change the order`}
-        </p>
-      </div>
-
-      {tooMany ? (
-        <div className="px-4 py-3">
-          <p className="font-[family-name:var(--wire-body)] text-[15px] text-ink-soft">
-            Too many games left to lay out every combination. Check back once a
-            few have gone.
-          </p>
-        </div>
-      ) : (
-        <div className="overflow-x-auto">
-          <table className="w-full min-w-[520px] text-left text-sm">
-            <caption className="sr-only">
-              Who would finish on top for each combination of the remaining
-              results
-            </caption>
-            <thead>
-              <tr className="border-b-2 border-ink">
-                {outlook.pivotal.map((game) => (
-                  <th
-                    key={game.id}
-                    scope="col"
-                    className="px-3 py-3 font-[family-name:var(--wire-display)] text-[11px] uppercase tracking-[0.1em] text-ink"
-                  >
-                    Game {game.id} goes
-                  </th>
-                ))}
-                <th
-                  scope="col"
-                  className="px-3 py-3 font-[family-name:var(--wire-display)] text-[11px] uppercase tracking-[0.1em] text-ink"
-                >
-                  Then on top
-                </th>
-              </tr>
-            </thead>
-            <tbody>
-              {outlook.scenarios.map((scenario) => (
-                <tr
-                  key={scenario.outcome.join("|")}
-                  className="border-b border-rule"
-                >
-                  {scenario.outcome.map((team, i) => (
-                    <td
-                      key={outlook.pivotal[i].id}
-                      className="px-3 py-2.5 font-[family-name:var(--wire-display)] text-[13px] font-bold uppercase tracking-[0.02em] text-ink-muted"
-                    >
-                      {team}
-                    </td>
-                  ))}
-                  <td className="px-3 py-2.5 font-[family-name:var(--wire-body)] text-[15px] text-ink">
-                    {scenario.winners.join(", ")}
-                    <span className="ml-2 font-[family-name:var(--wire-mono)] text-[12px] text-ink-faint">
-                      {outcomeNote(scenario)}
-                    </span>
-                  </td>
-                </tr>
-              ))}
-            </tbody>
-          </table>
-        </div>
-      )}
-
-      <div className="space-y-1.5 border-t border-rule px-4 py-3">
-        <p className="font-[family-name:var(--wire-body)] text-[13px] leading-[1.5] text-ink-soft">
-          <span className="font-[family-name:var(--wire-mono)] text-[10px] uppercase tracking-[0.12em] text-result">
-            Still alive
-          </span>{" "}
-          {outlook.alive.join(", ")}
-        </p>
-        {outlook.eliminated.length > 0 && (
-          <p className="font-[family-name:var(--wire-body)] text-[13px] leading-[1.5] text-ink-soft">
-            <span className="font-[family-name:var(--wire-mono)] text-[10px] uppercase tracking-[0.12em] text-ink-faint">
-              Cannot win
-            </span>{" "}
-            {outlook.eliminated.join(", ")}
-          </p>
-        )}
-        {outlook.unanimous.length > 0 && (
-          <p className="font-[family-name:var(--wire-body)] text-[13px] leading-[1.5] text-ink-muted">
-            {outlook.unanimous
-              .map((g) => `Game ${g.id}`)
-              .join(" and ")}{" "}
-            {outlook.unanimous.length === 1 ? "is" : "are"} not in the grid:
-            every card picked the same way, so{" "}
-            {outlook.unanimous.length === 1 ? "it moves" : "they move"} everyone
-            together and cannot change who wins.
-          </p>
-        )}
-      </div>
-    </Card>
-  );
+function needLine(path: WinPath): string {
+  if (path.certain) return "Has it won whatever happens";
+  if (path.needs.length > 0) {
+    return `Needs ${sentenceList(path.needs.map((n) => n.team))} to win`;
+  }
+  const combos = path.combos.map((c) => sentenceList(c.map((n) => n.team)));
+  return `Needs ${combos.join(", or ")}`;
 }
 
 export default function ScoreboardContent() {
@@ -190,7 +72,7 @@ export default function ScoreboardContent() {
       <Container>
         <EmptyState
           title="Nothing settled yet"
-          description="Picks get marked right or wrong here as soon as a game is beyond doubt. Scores so far are on The Board."
+          description="Picks get marked right or wrong here as soon as a game is beyond doubt. Scores are below."
         />
       </Container>
     );
@@ -198,6 +80,15 @@ export default function ScoreboardContent() {
 
   return (
     <Container>
+      <SectionHeading
+        title="Who is winning"
+        note={
+          complete
+            ? `Final \u00B7 ties go to whoever came closest to ${actualTotal?.toFixed(2)}`
+            : `${decided} of ${gameCount} games settled`
+        }
+      />
+
       {problems.length > 0 && (
         <div className="mb-6 border-l-2 border-result bg-surface px-4 py-3">
           <p className="font-[family-name:var(--wire-mono)] text-[10px] uppercase tracking-[0.14em] text-result">
@@ -230,10 +121,10 @@ export default function ScoreboardContent() {
           <p className="mt-1 font-[family-name:var(--wire-body)] text-[15px] text-ink">
             {allLevel
               ? `Every card is ${leaders[0].correct} of ${decided}`
-              : `${leaders.map((l) => l.name).join(", ")} at ${leaders[0].correct} of ${decided}`}
+              : `${sentenceList(leaders.map((l) => l.name))} at ${leaders[0].correct} of ${decided}`}
             {complete
               ? `, with the real total at ${actualTotal?.toFixed(2)}.`
-              : `, with ${gameCount - decided} still to play. Live scores are on The Board.`}
+              : `, with ${gameCount - decided} still to play.`}
             {complete && leaders.length > 1 && (
               <>
                 {" "}
@@ -245,55 +136,61 @@ export default function ScoreboardContent() {
         </div>
       )}
 
+      {/*
+        One row per manager, and on a phone the only columns that matter are
+        the name and the score. The per-game ticks are detail, so they drop
+        away rather than forcing the table sideways out of view.
+      */}
       <Card className="overflow-hidden" variant="scoreboard">
-        <div className="overflow-x-auto">
-          <table className="w-full min-w-[640px] text-left text-sm">
-            <thead>
-              <tr className="border-b-2 border-ink">
+        <table className="w-full text-left text-sm">
+          <thead>
+            <tr className="border-b-2 border-ink">
+              <th
+                scope="col"
+                className="px-3 py-3 font-[family-name:var(--wire-display)] text-[11px] uppercase tracking-[0.1em] text-ink"
+              >
+                #
+              </th>
+              <th
+                scope="col"
+                className="px-3 py-3 font-[family-name:var(--wire-display)] text-[11px] uppercase tracking-[0.1em] text-ink"
+              >
+                Manager
+              </th>
+              {data.games.map((game) => (
                 <th
+                  key={game.id}
                   scope="col"
-                  className="px-3 py-3 font-[family-name:var(--wire-display)] text-[11px] uppercase tracking-[0.1em] text-ink"
+                  className="hidden w-10 px-1 py-3 text-center font-[family-name:var(--wire-mono)] text-[10px] uppercase tracking-[0.08em] text-ink-muted sm:table-cell"
                 >
-                  #
+                  G{game.id}
                 </th>
-                <th
-                  scope="col"
-                  className="px-3 py-3 font-[family-name:var(--wire-display)] text-[11px] uppercase tracking-[0.1em] text-ink"
-                >
-                  Manager
-                </th>
-                {data.games.map((game) => (
-                  <th
-                    key={game.id}
-                    scope="col"
-                    className="w-10 px-1 py-3 text-center font-[family-name:var(--wire-mono)] text-[10px] uppercase tracking-[0.08em] text-ink-muted"
-                  >
-                    G{game.id}
-                  </th>
-                ))}
-                <th
-                  scope="col"
-                  className="px-3 py-3 text-right font-[family-name:var(--wire-display)] text-[11px] uppercase tracking-[0.1em] text-ink"
-                >
-                  Right
-                </th>
-                <th
-                  scope="col"
-                  className="px-3 py-3 text-right font-[family-name:var(--wire-display)] text-[11px] uppercase tracking-[0.1em] text-ink"
-                >
-                  Tiebreaker
-                </th>
-              </tr>
-            </thead>
-            <tbody>
-              {rows.map((row) => (
+              ))}
+              <th
+                scope="col"
+                className="px-3 py-3 text-right font-[family-name:var(--wire-display)] text-[11px] uppercase tracking-[0.1em] text-ink"
+              >
+                Right
+              </th>
+              <th
+                scope="col"
+                className="hidden px-3 py-3 text-right font-[family-name:var(--wire-display)] text-[11px] uppercase tracking-[0.1em] text-ink sm:table-cell"
+              >
+                Tiebreaker
+              </th>
+            </tr>
+          </thead>
+          <tbody>
+            {rows.map((row) => {
+              const path = pathFor.get(row.name);
+              return (
                 <tr key={row.name} className="border-b border-rule">
-                  <td className="px-3 py-2.5 font-[family-name:var(--wire-mono)] text-[12px] text-ink-muted">
+                  <td className="px-3 py-2.5 align-top font-[family-name:var(--wire-mono)] text-[12px] text-ink-muted">
                     {row.rank}
                   </td>
                   <th
                     scope="row"
-                    className={`px-3 py-2.5 text-left font-[family-name:var(--wire-display)] text-[14px] font-bold uppercase tracking-[0.02em] ${
+                    className={`px-3 py-2.5 text-left align-top font-[family-name:var(--wire-display)] text-[14px] font-bold uppercase tracking-[0.02em] ${
                       out.has(row.name) ? "text-ink-faint" : "text-ink"
                     }`}
                   >
@@ -306,20 +203,25 @@ export default function ScoreboardContent() {
                         Out
                       </span>
                     )}
+                    {path && !complete && (
+                      <span className="mt-0.5 block font-[family-name:var(--wire-body)] text-[13px] font-normal normal-case tracking-normal text-ink-soft">
+                        {needLine(path)}
+                      </span>
+                    )}
                   </th>
                   {row.marks.map((mark, i) => (
                     <td
                       key={data.games[i].id}
-                      className="px-1 py-2.5 text-center font-[family-name:var(--wire-mono)] text-[13px]"
+                      className="hidden px-1 py-2.5 text-center align-top font-[family-name:var(--wire-mono)] text-[13px] sm:table-cell"
                     >
                       <Mark value={mark} />
                     </td>
                   ))}
-                  <td className="px-3 py-2.5 text-right font-[family-name:var(--wire-mono)] text-[14px] font-semibold text-ink">
+                  <td className="px-3 py-2.5 text-right align-top font-[family-name:var(--wire-mono)] text-[14px] font-semibold text-ink">
                     {row.correct}
                     <span className="text-ink-faint">/{decided}</span>
                   </td>
-                  <td className="px-3 py-2.5 text-right font-[family-name:var(--wire-mono)] text-[13px] text-ink-muted">
+                  <td className="hidden px-3 py-2.5 text-right align-top font-[family-name:var(--wire-mono)] text-[13px] text-ink-muted sm:table-cell">
                     {row.predicted}
                     {row.tiebreakerDiff !== null && (
                       <span className="ml-2 text-ink-faint">
@@ -328,20 +230,21 @@ export default function ScoreboardContent() {
                     )}
                   </td>
                 </tr>
-              ))}
-            </tbody>
-          </table>
-        </div>
-        <div className="border-t border-rule px-3 py-2">
-          <p className="font-[family-name:var(--wire-mono)] text-[10px] uppercase tracking-[0.12em] text-ink-muted">
-            {complete
-              ? `Final \u00B7 ties go to whoever came closest to ${actualTotal?.toFixed(2)}, and stay ties if nobody is closer`
-              : `${decided} of ${gameCount} games settled \u00B7 the tiebreaker only counts once every score is final`}
-          </p>
-        </div>
+              );
+            })}
+          </tbody>
+        </table>
       </Card>
 
-      <Outlook />
+      {outlook.unanimous.length > 0 && !complete && (
+        <p className="mt-3 font-[family-name:var(--wire-body)] text-[13px] leading-[1.5] text-ink-muted">
+          {sentenceList(outlook.unanimous.map((g) => `Game ${g.id}`))}{" "}
+          {outlook.unanimous.length === 1 ? "does" : "do"} not matter to the
+          order: every card picked the same way, so{" "}
+          {outlook.unanimous.length === 1 ? "it moves" : "they move"} everyone
+          together.
+        </p>
+      )}
     </Container>
   );
 }

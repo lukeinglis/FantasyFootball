@@ -585,6 +585,106 @@ describe("buildOutlook", () => {
   });
 });
 
+describe("buildOutlook win paths", () => {
+  it("names the results a card needs rather than listing branches", () => {
+    // Game 1 is settled for Reds. Ann took Greens in the only open game, so
+    // her hopes come down to that one result.
+    const data = fixture([
+      { name: "Ann", picks: [["Reds", 100], ["Greens", 200]] },
+      { name: "Bob", picks: [["Reds", 100], ["Golds", 200]] },
+    ]);
+    const outlook = buildOutlook({
+      ...data,
+      results: [
+        { scores: [120, 60], projected: [120, 60] },
+        { scores: [90, 95], projected: [140, 150] },
+      ],
+    });
+
+    const ann = outlook.paths.find((p) => p.name === "Ann");
+    expect(ann?.certain).toBe(false);
+    expect(ann?.needs).toEqual([{ gameId: 2, team: "Greens" }]);
+    expect(ann?.combos).toEqual([]);
+  });
+
+  it("says so when nothing left can stop a card", () => {
+    // Ann won the settled game and Bob did not. Both took Greens in the game
+    // still to come, so it moves them together and cannot close the gap.
+    const data = fixture([
+      { name: "Ann", picks: [["Reds", 100], ["Greens", 200]] },
+      { name: "Bob", picks: [["Blues", 100], ["Greens", 200]] },
+    ]);
+    const outlook = buildOutlook({
+      ...data,
+      results: [{ scores: [120, 60], projected: [120, 60] }],
+    });
+
+    const ann = outlook.paths.find((p) => p.name === "Ann");
+    expect(ann?.certain).toBe(true);
+    expect(outlook.paths.find((p) => p.name === "Bob")).toBeUndefined();
+  });
+
+  it("gives no path to a card that cannot finish on top", () => {
+    const data = fixture([
+      { name: "Ann", picks: [["Reds", 100], ["Greens", 200]] },
+      { name: "Bob", picks: [["Blues", 100], ["Greens", 200]] },
+      { name: "Cal", picks: [["Reds", 100], ["Golds", 200]] },
+    ]);
+    const outlook = buildOutlook({
+      ...data,
+      results: [
+        { scores: [120, 60], projected: [120, 60] },
+        { scores: [90, 95], projected: [140, 150] },
+      ],
+    });
+
+    expect(outlook.paths.map((p) => p.name)).toEqual(["Ann", "Cal"]);
+  });
+
+  it("falls back to combinations when no single result decides it", () => {
+    // Ann is on top unless both Blues and Pinks come in. "Not that pair" is
+    // not a set of must-win games, so there is nothing honest to put in
+    // `needs` and the surviving branches have to be named instead.
+    const outlook = buildOutlook({
+      season: 2026,
+      week: 8,
+      roster: ["Ann", "Bob"],
+      games: [
+        { id: 1, teams: [team(1, "Reds"), team(2, "Blues")] },
+        { id: 2, teams: [team(3, "Greens"), team(4, "Golds")] },
+        { id: 3, teams: [team(5, "Pinks"), team(6, "Teals")] },
+      ],
+      entries: [
+        {
+          name: "Ann",
+          picks: [
+            { team: "Reds", total: 100 },
+            { team: "Greens", total: 100 },
+            { team: "Teals", total: 100 },
+          ],
+          total: 300,
+        },
+        {
+          name: "Bob",
+          picks: [
+            { team: "Blues", total: 100 },
+            { team: "Greens", total: 100 },
+            { team: "Pinks", total: 100 },
+          ],
+          total: 301,
+        },
+      ],
+    });
+
+    const ann = outlook.paths.find((p) => p.name === "Ann");
+    expect(ann?.certain).toBe(false);
+    expect(ann?.needs).toEqual([]);
+    expect(ann?.combos).toHaveLength(3);
+    // Game 2 is unanimous, so only the two games that divide them appear.
+    expect(ann?.combos[0].map((n) => n.gameId)).toEqual([1, 3]);
+  });
+});
+
 describe("axisPosition", () => {
   it("maps a value onto the axis and clamps outside it", () => {
     expect(axisPosition(250, 200, 400)).toBe(25);

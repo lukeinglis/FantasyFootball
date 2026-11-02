@@ -1,16 +1,11 @@
 import type { Metadata } from "next";
-import { Suspense } from "react";
 
 import PageHeader from "@/components/PageHeader";
 import Container from "@/components/Container";
 import pickemData from "@/data/pickem.json";
 import type { PickemData } from "@/lib/pickem";
 
-import PickemTabs from "./PickemTabs";
 import BoardContent from "./BoardContent";
-import CardsContent from "./CardsContent";
-import AlikeContent from "./AlikeContent";
-import SpreadsContent from "./SpreadsContent";
 import ScoreboardContent from "./ScoreboardContent";
 
 const data = pickemData as PickemData;
@@ -56,15 +51,13 @@ export default function PickemPage() {
         </Container>
       )}
 
-      <Suspense fallback={null}>
-        <PickemTabs
-          boardContent={<BoardContent />}
-          cardsContent={<CardsContent />}
-          alikeContent={<AlikeContent />}
-          spreadsContent={<SpreadsContent />}
-          scoreboardContent={<ScoreboardContent />}
-        />
-      </Suspense>
+      {/*
+        Standings first. The question anyone opening this link has is whether
+        they are winning, so that is what the page opens with; the games are
+        underneath for the detail of how it got that way.
+      */}
+      <ScoreboardContent />
+      <BoardContent />
     </>
   );
 }

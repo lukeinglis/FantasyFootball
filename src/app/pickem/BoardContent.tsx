@@ -1,10 +1,12 @@
 import Container from "@/components/Container";
 import { Card, CardBody, CardHeader } from "@/components/Card";
+import SectionHeading from "@/components/SectionHeading";
 import pickemData from "@/data/pickem.json";
-import { buildBoard, type PickemData } from "@/lib/pickem";
+import { buildBoard, buildScoreboard, type PickemData } from "@/lib/pickem";
 
 const data = pickemData as PickemData;
 const board = buildBoard(data);
+const { decided, gameCount } = buildScoreboard(data);
 
 type Score = (typeof board)[number]["score"];
 
@@ -31,7 +33,11 @@ function status(score: Score): { label: string; hint: string } | null {
 
 export default function BoardContent() {
   return (
-    <Container>
+    <Container className="!pt-0">
+      <SectionHeading
+        title="The games"
+        note={`${decided} of ${gameCount} settled \u00B7 who picked what`}
+      />
       <div className="grid gap-4 md:grid-cols-2 xl:grid-cols-3">
         {board.map(({ game, tally, votes, averageTotal, consensus, score }) => {
           const state = status(score);

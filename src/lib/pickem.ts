@@ -466,6 +466,26 @@ export interface Scenario {
   deadHeat: string[][];
 }
 
+/**
+ * What one manager still needs, in the fewest words that are true.
+ *
+ * Most of the time a card's hopes come down to a couple of results going its
+ * way, which is worth saying plainly rather than making someone find their own
+ * row in a truth table. `needs` is that short answer. It is only filled in
+ * when the requirements describe every winning branch exactly; when a card
+ * survives through a scattered set of combinations that no single list of
+ * requirements captures, `combos` carries them instead.
+ */
+export interface WinPath {
+  name: string;
+  /** Nothing left can stop them. */
+  certain: boolean;
+  /** Results they need, as the game and the team that has to win it. */
+  needs: { gameId: number; team: string }[];
+  /** Every winning combination, used only when `needs` cannot describe them. */
+  combos: { gameId: number; team: string }[][];
+}
+
 export interface Outlook {
   /**
    * Unsettled games the room disagreed on. These are the only ones that can
@@ -483,6 +503,8 @@ export interface Outlook {
   /** Managers who cannot finish on top whatever happens.  */
   eliminated: string[];
   alive: string[];
+  /** What each still-alive manager needs, in roster order. */
+  paths: WinPath[];
 }
 
 /**
@@ -553,12 +575,57 @@ export function buildOutlook(data: PickemData): Outlook {
 
   const canWin = new Set(scenarios.flatMap((s) => s.winners));
 
+  const paths: WinPath[] = [];
+  for (const entry of entries) {
+    const winning = scenarios.filter((s) => s.winners.includes(entry.name));
+    if (winning.length === 0) continue;
+
+    if (winning.length === scenarios.length) {
+      paths.push({ name: entry.name, certain: true, needs: [], combos: [] });
+      continue;
+    }
+
+    // A game is a requirement when every branch this card survives has the
+    // same result in it.
+    const fixed = pivotalIndexes.map((_gi, k) =>
+      winning.every((s) => s.outcome[k] === winning[0].outcome[k]),
+    );
+    const needs = pivotalIndexes
+      .map((gi, k) => ({ gameId: games[gi].id, team: winning[0].outcome[k], k }))
+      .filter((n) => fixed[n.k])
+      .map(({ gameId, team }) => ({ gameId, team }));
+
+    // Those requirements only tell the whole story if the games they leave
+    // open can fall any way at all. If the card needs a particular mix, no
+    // list of must-win games can describe it and the branches have to be shown.
+    const freeBranches = pivotalIndexes.reduce(
+      (n, gi, k) => (fixed[k] ? n : n * games[gi].teams.length),
+      1,
+    );
+    const exact = winning.length === freeBranches;
+
+    paths.push({
+      name: entry.name,
+      certain: false,
+      needs: exact ? needs : [],
+      combos: exact
+        ? []
+        : winning.map((s) =>
+            s.outcome.map((team, k) => ({
+              gameId: games[pivotalIndexes[k]].id,
+              team,
+            })),
+          ),
+    });
+  }
+
   return {
     pivotal: pivotalIndexes.map((i) => games[i]),
     unanimous: unanimousIndexes.map((i) => games[i]),
     scenarios,
     eliminated: entries.filter((e) => !canWin.has(e.name)).map((e) => e.name),
     alive: entries.filter((e) => canWin.has(e.name)).map((e) => e.name),
+    paths,
   };
 }
 
