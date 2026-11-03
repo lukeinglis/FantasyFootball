@@ -112,27 +112,27 @@
   "results": [
     {
       "scores": [186.4, 211.1],
-      "projected": [186.4, 211.1]
+      "final": true
     },
     {
-      "scores": [234.43, 124.6],
-      "projected": [251.88, 124.6]
+      "scores": [247.93, 124.6],
+      "final": true
     },
     {
-      "scores": [159.37, 137.87],
-      "projected": [183.11, 137.87]
+      "scores": [200.77, 137.87],
+      "final": true
     },
     {
-      "scores": [112.0, 224.67],
-      "projected": [185.39, 233.03]
+      "scores": [181.37, 227.17],
+      "final": true
     },
     {
-      "scores": [204.7, 108.1],
-      "projected": [204.7, 122.96]
+      "scores": [204.7, 119.1],
+      "final": true
     },
     {
-      "scores": [173.07, 155.9],
-      "projected": [173.07, 170.09]
+      "scores": [173.07, 174.5],
+      "final": true
     }
   ],
   "entries": [

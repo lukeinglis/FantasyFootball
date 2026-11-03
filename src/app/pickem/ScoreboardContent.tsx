@@ -195,7 +195,12 @@ export default function ScoreboardContent() {
                     }`}
                   >
                     {row.name}
-                    {out.has(row.name) && (
+                    {/*
+                      "Out" is a thing to say while the week is still running.
+                      Once it is final, everyone below the top is out by
+                      definition and the tag is just noise on eleven rows.
+                    */}
+                    {out.has(row.name) && !complete && (
                       <span
                         title="Cannot finish on top however the rest of the week goes"
                         className="ml-2 font-[family-name:var(--wire-mono)] text-[10px] font-normal uppercase tracking-[0.12em] text-ink-faint"
