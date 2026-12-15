@@ -1,0 +1,134 @@
+import type { DraftRetention } from "@/lib/season-metrics";
+import { POS_COLORS } from "@/lib/positions";
+
+/**
+ * The draft board and what survived it.
+ *
+ * Keepers are marked and counted apart from the rest. A keeper was never a
+ * choice at that slot — the round it occupies is a cost, not a selection — so
+ * counting it as a pick that worked out would flatter every manager who kept
+ * anybody.
+ */
+export default function DraftPanel({ retention }: { retention: DraftRetention }) {
+  return (
+    <div className="border border-rule bg-surface">
+      <div className="grid grid-cols-3 border-b border-rule">
+        <Figure label="Picks" value={String(retention.drafted)} />
+        <Figure
+          label="Still rostered"
+          value={`${retention.retained}/${retention.drafted}`}
+          note={
+            retention.retentionRate != null
+              ? `${Math.round(retention.retentionRate * 100)}%`
+              : undefined
+          }
+        />
+        <Figure
+          label="Keepers"
+          value={`${retention.keepersRetained}/${retention.keepers}`}
+          note="kept, retained"
+        />
+      </div>
+
+      <table className="w-full border-collapse text-left">
+        <caption className="sr-only">Draft picks and whether each is still on the roster</caption>
+        <thead>
+          <tr className="border-b border-ink">
+            <th scope="col" className="px-3 py-2 font-[family-name:var(--wire-mono)] text-[10px] uppercase tracking-[0.1em] text-ink-muted">
+              Rd
+            </th>
+            <th scope="col" className="hidden px-2 py-2 font-[family-name:var(--wire-mono)] text-[10px] uppercase tracking-[0.1em] text-ink-muted sm:table-cell">
+              Pick
+            </th>
+            <th scope="col" className="px-2 py-2 font-[family-name:var(--wire-mono)] text-[10px] uppercase tracking-[0.1em] text-ink-muted">
+              Pos
+            </th>
+            <th scope="col" className="px-2 py-2 font-[family-name:var(--wire-mono)] text-[10px] uppercase tracking-[0.1em] text-ink-muted">
+              Player
+            </th>
+            <th scope="col" className="hidden px-2 py-2 text-right font-[family-name:var(--wire-mono)] text-[10px] uppercase tracking-[0.1em] text-ink-muted sm:table-cell">
+              Finished
+            </th>
+            <th scope="col" className="px-3 py-2 text-right font-[family-name:var(--wire-mono)] text-[10px] uppercase tracking-[0.1em] text-ink-muted">
+              Status
+            </th>
+          </tr>
+        </thead>
+        <tbody>
+          {retention.rows.map((row) => (
+            <tr key={`${row.round}-${row.pick}`} className="border-b border-rule last:border-b-0">
+              <td className="px-3 py-1.5 font-[family-name:var(--wire-mono)] text-[11px] tabular-nums text-ink-muted">
+                {row.round}
+              </td>
+              <td className="hidden px-2 py-1.5 font-[family-name:var(--wire-mono)] text-[11px] tabular-nums text-ink-faint sm:table-cell">
+                {row.pick}
+              </td>
+              <td className="px-2 py-1.5">
+                <span
+                  className={`inline-block border px-1.5 py-0.5 font-[family-name:var(--wire-mono)] text-[10px] uppercase ${
+                    POS_COLORS[row.position] ?? "border-rule bg-paper text-ink-soft"
+                  }`}
+                >
+                  {row.position}
+                </span>
+              </td>
+              <td className="px-2 py-1.5 text-[14px] text-ink">
+                {row.player}
+                {row.keeper && (
+                  <span className="ml-2 border border-record/40 bg-record/10 px-1.5 py-0.5 font-[family-name:var(--wire-mono)] text-[9px] uppercase tracking-[0.1em] text-record">
+                    Keeper
+                  </span>
+                )}
+              </td>
+              {/* Where the pick finished league-wide. Blank, not zero, when
+                  the player was not in the supplied season-finish data: an
+                  unknown finish is not a bad one. */}
+              <td className="hidden px-2 py-1.5 text-right text-[13px] tabular-nums sm:table-cell">
+                {row.posRank != null ? (
+                  <>
+                    <span className="text-ink">
+                      {row.position}
+                      {row.posRank}
+                    </span>
+                    {row.fantasyPoints != null && (
+                      <span className="ml-1.5 text-ink-faint">
+                        {row.fantasyPoints.toFixed(1)}
+                      </span>
+                    )}
+                  </>
+                ) : (
+                  <span className="text-ink-faint">&mdash;</span>
+                )}
+              </td>
+              <td
+                className={`px-3 py-1.5 text-right font-[family-name:var(--wire-mono)] text-[10px] uppercase tracking-[0.1em] ${
+                  row.retained ? "text-money" : "text-ink-faint"
+                }`}
+              >
+                {row.retained ? "Held" : "Gone"}
+              </td>
+            </tr>
+          ))}
+        </tbody>
+      </table>
+    </div>
+  );
+}
+
+function Figure({ label, value, note }: { label: string; value: string; note?: string }) {
+  return (
+    <div className="border-r border-rule px-4 py-3 last:border-r-0">
+      <p className="font-[family-name:var(--wire-mono)] text-[10px] uppercase tracking-[0.12em] text-ink-muted">
+        {label}
+      </p>
+      <p className="mt-1 font-[family-name:var(--wire-display)] text-2xl font-extrabold tabular-nums text-ink">
+        {value}
+      </p>
+      {note && (
+        <p className="font-[family-name:var(--wire-mono)] text-[10px] uppercase tracking-[0.06em] text-ink-faint">
+          {note}
+        </p>
+      )}
+    </div>
+  );
+}
