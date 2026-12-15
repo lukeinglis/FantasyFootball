@@ -1,0 +1,1771 @@
+{
+  "season": 2026,
+  "manager": "rob",
+  "source": "Yahoo screenshots supplied in ChatGPT. All 14 starting totals reconcile to official matchup scores. Player names and points reflect the league screenshots, not external NFL stats. Null points indicate bye/no displayed score; zero indicates displayed zero. Transactions transcribed from visible list; completeness beyond screenshot not independently verified. Roster is entering Week 15.",
+  "draft": [
+    {
+      "round": 1,
+      "pick": 4,
+      "player": "Omarion Hampton",
+      "position": "RB",
+      "keeper": false
+    },
+    {
+      "round": 2,
+      "pick": 21,
+      "player": "Travis Etienne Jr.",
+      "position": "RB",
+      "keeper": false
+    },
+    {
+      "round": 3,
+      "pick": 28,
+      "player": "Jaylen Waddle",
+      "position": "WR",
+      "keeper": false
+    },
+    {
+      "round": 4,
+      "pick": 45,
+      "player": "Tyler Warren",
+      "position": "TE",
+      "keeper": false
+    },
+    {
+      "round": 5,
+      "pick": 52,
+      "player": "Dak Prescott",
+      "position": "QB",
+      "keeper": false
+    },
+    {
+      "round": 6,
+      "pick": 69,
+      "player": "KC Concepcion Jr.",
+      "position": "WR",
+      "keeper": false
+    },
+    {
+      "round": 7,
+      "pick": 76,
+      "player": "Nico Collins",
+      "position": "WR",
+      "keeper": true
+    },
+    {
+      "round": 8,
+      "pick": 93,
+      "player": "Courtland Sutton",
+      "position": "WR",
+      "keeper": false
+    },
+    {
+      "round": 9,
+      "pick": 100,
+      "player": "Tank Bigsby",
+      "position": "RB",
+      "keeper": false
+    },
+    {
+      "round": 10,
+      "pick": 117,
+      "player": "Patrick Mahomes",
+      "position": "QB",
+      "keeper": false
+    },
+    {
+      "round": 11,
+      "pick": 124,
+      "player": "Romeo Doubs",
+      "position": "WR",
+      "keeper": false
+    },
+    {
+      "round": 12,
+      "pick": 141,
+      "player": "Cameron Dicker",
+      "position": "K",
+      "keeper": false
+    },
+    {
+      "round": 13,
+      "pick": 148,
+      "player": "Vikings",
+      "position": "DEF",
+      "keeper": false
+    },
+    {
+      "round": 14,
+      "pick": 165,
+      "player": "Kyren Williams",
+      "position": "RB",
+      "keeper": true
+    },
+    {
+      "round": 15,
+      "pick": 172,
+      "player": "Alvin Kamara",
+      "position": "RB",
+      "keeper": false
+    },
+    {
+      "round": 16,
+      "pick": 189,
+      "player": "Hunter Henry",
+      "position": "TE",
+      "keeper": false
+    }
+  ],
+  "roster": [
+    {
+      "player": "Patrick Mahomes",
+      "position": "QB",
+      "slot": "QB"
+    },
+    {
+      "player": "Omarion Hampton",
+      "position": "RB",
+      "slot": "RB"
+    },
+    {
+      "player": "Travis Etienne Jr.",
+      "position": "RB",
+      "slot": "RB"
+    },
+    {
+      "player": "Nico Collins",
+      "position": "WR",
+      "slot": "WR"
+    },
+    {
+      "player": "Jaylen Waddle",
+      "position": "WR",
+      "slot": "WR"
+    },
+    {
+      "player": "KC Concepcion Jr.",
+      "position": "WR",
+      "slot": "WR"
+    },
+    {
+      "player": "Tyler Warren",
+      "position": "TE",
+      "slot": "TE"
+    },
+    {
+      "player": "Jaylen Wright",
+      "position": "RB",
+      "slot": "FLEX"
+    },
+    {
+      "player": "Kyren Williams",
+      "position": "RB",
+      "slot": "BN"
+    },
+    {
+      "player": "AJ Barner",
+      "position": "TE",
+      "slot": "BN"
+    },
+    {
+      "player": "Dak Prescott",
+      "position": "QB",
+      "slot": "BN"
+    },
+    {
+      "player": "Alvin Kamara",
+      "position": "RB",
+      "slot": "BN"
+    },
+    {
+      "player": "Tre Tucker",
+      "position": "WR",
+      "slot": "BN"
+    },
+    {
+      "player": "Xavier Hutchinson",
+      "position": "WR",
+      "slot": "BN"
+    },
+    {
+      "player": "Dominic Zvada",
+      "position": "K",
+      "slot": "K"
+    },
+    {
+      "player": "Vikings",
+      "position": "DEF",
+      "slot": "DEF"
+    }
+  ],
+  "transactions": [
+    {
+      "date": "2026-12-09",
+      "added": "Jaylen Wright",
+      "dropped": "Tank Bigsby",
+      "type": "FA"
+    },
+    {
+      "date": "2026-12-03",
+      "added": "AJ Barner",
+      "dropped": "Emari Demercado",
+      "type": "FA"
+    },
+    {
+      "date": "2026-11-18",
+      "added": "Emari Demercado",
+      "dropped": "Devin Singletary",
+      "type": "FA"
+    },
+    {
+      "date": "2026-11-18",
+      "added": "Xavier Hutchinson",
+      "dropped": "Tutu Atwell",
+      "type": "FA"
+    },
+    {
+      "date": "2026-11-12",
+      "added": null,
+      "dropped": "Mike Gesicki",
+      "type": "Drop"
+    },
+    {
+      "date": "2026-11-12",
+      "added": "Dominic Zvada",
+      "dropped": "Chase McLaughlin",
+      "type": "FA"
+    },
+    {
+      "date": "2026-11-11",
+      "added": "Tutu Atwell",
+      "dropped": "Kendre Miller",
+      "type": "FA"
+    },
+    {
+      "date": "2026-11-06",
+      "added": "Mike Gesicki",
+      "dropped": "Hunter Henry",
+      "type": "FA"
+    },
+    {
+      "date": "2026-10-31",
+      "added": "Devin Singletary",
+      "dropped": "Tyrone Tracy Jr.",
+      "type": "FA"
+    },
+    {
+      "date": "2026-10-22",
+      "added": "Hunter Henry",
+      "dropped": "Ravens",
+      "type": "FA"
+    },
+    {
+      "date": "2026-10-21",
+      "added": "Tyrone Tracy Jr.",
+      "dropped": "Tyler Higbee",
+      "type": "Waiver"
+    },
+    {
+      "date": "2026-10-18",
+      "added": "Tyler Higbee",
+      "dropped": "Skyy Moore",
+      "type": "FA"
+    },
+    {
+      "date": "2026-10-16",
+      "added": "Ravens",
+      "dropped": "Rashod Bateman",
+      "type": "FA"
+    },
+    {
+      "date": "2026-10-09",
+      "added": "Skyy Moore",
+      "dropped": "Courtland Sutton",
+      "type": "Waiver"
+    },
+    {
+      "date": "2026-10-07",
+      "added": "Kendre Miller",
+      "dropped": "Cooper Kupp",
+      "type": "FA"
+    },
+    {
+      "date": "2026-10-02",
+      "added": "Cooper Kupp",
+      "dropped": null,
+      "type": "FA"
+    },
+    {
+      "date": "2026-10-01",
+      "added": "Alvin Kamara",
+      "dropped": "Hunter Henry",
+      "type": "FA"
+    },
+    {
+      "date": "2026-09-25",
+      "added": "Rashod Bateman",
+      "dropped": "Caleb Douglas",
+      "type": "FA"
+    },
+    {
+      "date": "2026-09-23",
+      "added": "Vikings",
+      "dropped": "Buccaneers",
+      "type": "FA"
+    },
+    {
+      "date": "2026-09-23",
+      "added": "Chase McLaughlin",
+      "dropped": "Cameron Dicker",
+      "type": "FA"
+    },
+    {
+      "date": "2026-09-23",
+      "added": "Tre Tucker",
+      "dropped": "Kendrick Bourne",
+      "type": "Waiver"
+    },
+    {
+      "date": "2026-09-17",
+      "added": "Caleb Douglas",
+      "dropped": "Alvin Kamara",
+      "type": "FA"
+    },
+    {
+      "date": "2026-09-17",
+      "added": "Buccaneers",
+      "dropped": "Vikings",
+      "type": "FA"
+    },
+    {
+      "date": "2026-09-16",
+      "added": "Kendrick Bourne",
+      "dropped": "Romeo Doubs",
+      "type": "FA"
+    }
+  ],
+  "lineups": [
+    {
+      "week": 1,
+      "projected": 178.91,
+      "starters": [
+        {
+          "player": "Dak Prescott",
+          "position": "QB",
+          "points": 34.07,
+          "slot": "QB"
+        },
+        {
+          "player": "Omarion Hampton",
+          "position": "RB",
+          "points": 14.3,
+          "slot": "RB"
+        },
+        {
+          "player": "Travis Etienne Jr.",
+          "position": "RB",
+          "points": 19.3,
+          "slot": "RB"
+        },
+        {
+          "player": "Jaylen Waddle",
+          "position": "WR",
+          "points": 1.2,
+          "slot": "WR"
+        },
+        {
+          "player": "Nico Collins",
+          "position": "WR",
+          "points": 21.7,
+          "slot": "WR"
+        },
+        {
+          "player": "KC Concepcion Jr.",
+          "position": "WR",
+          "points": 10.3,
+          "slot": "WR"
+        },
+        {
+          "player": "Tyler Warren",
+          "position": "TE",
+          "points": 10.3,
+          "slot": "TE"
+        },
+        {
+          "player": "Kyren Williams",
+          "position": "RB",
+          "points": 21.0,
+          "slot": "FLEX"
+        },
+        {
+          "player": "Cameron Dicker",
+          "position": "K",
+          "points": 2.0,
+          "slot": "K"
+        },
+        {
+          "player": "Vikings",
+          "position": "DEF",
+          "points": 8.0,
+          "slot": "DEF"
+        }
+      ],
+      "bench": [
+        {
+          "player": "Courtland Sutton",
+          "position": "WR",
+          "points": 3.1
+        },
+        {
+          "player": "Tank Bigsby",
+          "position": "RB",
+          "points": 5.8
+        },
+        {
+          "player": "Patrick Mahomes",
+          "position": "QB",
+          "points": 40.57
+        },
+        {
+          "player": "Romeo Doubs",
+          "position": "WR",
+          "points": 0.0
+        },
+        {
+          "player": "Alvin Kamara",
+          "position": "RB",
+          "points": 0.0
+        },
+        {
+          "player": "Hunter Henry",
+          "position": "TE",
+          "points": 5.6
+        }
+      ],
+      "injuredReserve": []
+    },
+    {
+      "week": 2,
+      "projected": 169.88,
+      "starters": [
+        {
+          "player": "Dak Prescott",
+          "position": "QB",
+          "points": 60.2,
+          "slot": "QB"
+        },
+        {
+          "player": "Omarion Hampton",
+          "position": "RB",
+          "points": 29.0,
+          "slot": "RB"
+        },
+        {
+          "player": "Travis Etienne Jr.",
+          "position": "RB",
+          "points": 11.1,
+          "slot": "RB"
+        },
+        {
+          "player": "Jaylen Waddle",
+          "position": "WR",
+          "points": 31.8,
+          "slot": "WR"
+        },
+        {
+          "player": "KC Concepcion Jr.",
+          "position": "WR",
+          "points": 8.7,
+          "slot": "WR"
+        },
+        {
+          "player": "Caleb Douglas",
+          "position": "WR",
+          "points": 3.9,
+          "slot": "WR"
+        },
+        {
+          "player": "Tyler Warren",
+          "position": "TE",
+          "points": 14.9,
+          "slot": "TE"
+        },
+        {
+          "player": "Kyren Williams",
+          "position": "RB",
+          "points": 21.7,
+          "slot": "FLEX"
+        },
+        {
+          "player": "Cameron Dicker",
+          "position": "K",
+          "points": 2.0,
+          "slot": "K"
+        },
+        {
+          "player": "Buccaneers",
+          "position": "DEF",
+          "points": 2.0,
+          "slot": "DEF"
+        }
+      ],
+      "bench": [
+        {
+          "player": "Nico Collins",
+          "position": "WR",
+          "points": 0.0
+        },
+        {
+          "player": "Courtland Sutton",
+          "position": "WR",
+          "points": 5.5
+        },
+        {
+          "player": "Tank Bigsby",
+          "position": "RB",
+          "points": 18.3
+        },
+        {
+          "player": "Patrick Mahomes",
+          "position": "QB",
+          "points": 72.17
+        },
+        {
+          "player": "Hunter Henry",
+          "position": "TE",
+          "points": 7.0
+        },
+        {
+          "player": "Kendrick Bourne",
+          "position": "WR",
+          "points": 3.1
+        }
+      ],
+      "injuredReserve": []
+    },
+    {
+      "week": 3,
+      "projected": 150.69,
+      "starters": [
+        {
+          "player": "Patrick Mahomes",
+          "position": "QB",
+          "points": 36.0,
+          "slot": "QB"
+        },
+        {
+          "player": "Omarion Hampton",
+          "position": "RB",
+          "points": 13.1,
+          "slot": "RB"
+        },
+        {
+          "player": "Kyren Williams",
+          "position": "RB",
+          "points": 29.3,
+          "slot": "RB"
+        },
+        {
+          "player": "Jaylen Waddle",
+          "position": "WR",
+          "points": 6.9,
+          "slot": "WR"
+        },
+        {
+          "player": "KC Concepcion Jr.",
+          "position": "WR",
+          "points": 3.0,
+          "slot": "WR"
+        },
+        {
+          "player": "Tre Tucker",
+          "position": "WR",
+          "points": 8.3,
+          "slot": "WR"
+        },
+        {
+          "player": "Tyler Warren",
+          "position": "TE",
+          "points": 15.2,
+          "slot": "TE"
+        },
+        {
+          "player": "Travis Etienne Jr.",
+          "position": "RB",
+          "points": 15.5,
+          "slot": "FLEX"
+        },
+        {
+          "player": "Chase McLaughlin",
+          "position": "K",
+          "points": 11.5,
+          "slot": "K"
+        },
+        {
+          "player": "Vikings",
+          "position": "DEF",
+          "points": 17.0,
+          "slot": "DEF"
+        }
+      ],
+      "bench": [
+        {
+          "player": "Dak Prescott",
+          "position": "QB",
+          "points": 42.8
+        },
+        {
+          "player": "Nico Collins",
+          "position": "WR",
+          "points": 0.0
+        },
+        {
+          "player": "Courtland Sutton",
+          "position": "WR",
+          "points": 7.6
+        },
+        {
+          "player": "Tank Bigsby",
+          "position": "RB",
+          "points": -0.5
+        },
+        {
+          "player": "Hunter Henry",
+          "position": "TE",
+          "points": 1.5
+        },
+        {
+          "player": "Rashod Bateman",
+          "position": "WR",
+          "points": 5.7
+        }
+      ],
+      "injuredReserve": []
+    },
+    {
+      "week": 4,
+      "projected": 170.66,
+      "starters": [
+        {
+          "player": "Dak Prescott",
+          "position": "QB",
+          "points": 56.03,
+          "slot": "QB"
+        },
+        {
+          "player": "Omarion Hampton",
+          "position": "RB",
+          "points": 17.8,
+          "slot": "RB"
+        },
+        {
+          "player": "Kyren Williams",
+          "position": "RB",
+          "points": 44.7,
+          "slot": "RB"
+        },
+        {
+          "player": "Jaylen Waddle",
+          "position": "WR",
+          "points": 14.5,
+          "slot": "WR"
+        },
+        {
+          "player": "Tre Tucker",
+          "position": "WR",
+          "points": 8.4,
+          "slot": "WR"
+        },
+        {
+          "player": "Nico Collins",
+          "position": "WR",
+          "points": 40.8,
+          "slot": "WR"
+        },
+        {
+          "player": "Tyler Warren",
+          "position": "TE",
+          "points": 9.1,
+          "slot": "TE"
+        },
+        {
+          "player": "Alvin Kamara",
+          "position": "RB",
+          "points": 26.3,
+          "slot": "FLEX"
+        },
+        {
+          "player": "Chase McLaughlin",
+          "position": "K",
+          "points": 2.0,
+          "slot": "K"
+        },
+        {
+          "player": "Vikings",
+          "position": "DEF",
+          "points": 8.0,
+          "slot": "DEF"
+        }
+      ],
+      "bench": [
+        {
+          "player": "KC Concepcion Jr.",
+          "position": "WR",
+          "points": 12.4
+        },
+        {
+          "player": "Patrick Mahomes",
+          "position": "QB",
+          "points": 35.5
+        },
+        {
+          "player": "Courtland Sutton",
+          "position": "WR",
+          "points": 1.4
+        },
+        {
+          "player": "Tank Bigsby",
+          "position": "RB",
+          "points": 12.5
+        },
+        {
+          "player": "Rashod Bateman",
+          "position": "WR",
+          "points": 6.6
+        },
+        {
+          "player": "Cooper Kupp",
+          "position": "WR",
+          "points": 2.3
+        }
+      ],
+      "injuredReserve": [
+        {
+          "player": "Travis Etienne Jr.",
+          "position": "RB",
+          "points": 0.0
+        }
+      ]
+    },
+    {
+      "week": 5,
+      "projected": 175.45,
+      "starters": [
+        {
+          "player": "Dak Prescott",
+          "position": "QB",
+          "points": 43.07,
+          "slot": "QB"
+        },
+        {
+          "player": "Omarion Hampton",
+          "position": "RB",
+          "points": 11.9,
+          "slot": "RB"
+        },
+        {
+          "player": "Kyren Williams",
+          "position": "RB",
+          "points": 27.6,
+          "slot": "RB"
+        },
+        {
+          "player": "Jaylen Waddle",
+          "position": "WR",
+          "points": 5.3,
+          "slot": "WR"
+        },
+        {
+          "player": "Nico Collins",
+          "position": "WR",
+          "points": 10.6,
+          "slot": "WR"
+        },
+        {
+          "player": "KC Concepcion Jr.",
+          "position": "WR",
+          "points": 1.5,
+          "slot": "WR"
+        },
+        {
+          "player": "Tyler Warren",
+          "position": "TE",
+          "points": 21.9,
+          "slot": "TE"
+        },
+        {
+          "player": "Alvin Kamara",
+          "position": "RB",
+          "points": 4.1,
+          "slot": "FLEX"
+        },
+        {
+          "player": "Chase McLaughlin",
+          "position": "K",
+          "points": 7.0,
+          "slot": "K"
+        },
+        {
+          "player": "Vikings",
+          "position": "DEF",
+          "points": 11.0,
+          "slot": "DEF"
+        }
+      ],
+      "bench": [
+        {
+          "player": "Tre Tucker",
+          "position": "WR",
+          "points": 8.5
+        },
+        {
+          "player": "Patrick Mahomes",
+          "position": "QB",
+          "points": null
+        },
+        {
+          "player": "Tank Bigsby",
+          "position": "RB",
+          "points": 0.0
+        },
+        {
+          "player": "Rashod Bateman",
+          "position": "WR",
+          "points": 11.2
+        },
+        {
+          "player": "Kendre Miller",
+          "position": "RB",
+          "points": 14.0
+        },
+        {
+          "player": "Skyy Moore",
+          "position": "WR",
+          "points": 1.0
+        }
+      ],
+      "injuredReserve": [
+        {
+          "player": "Travis Etienne Jr.",
+          "position": "RB",
+          "points": 0.0
+        }
+      ]
+    },
+    {
+      "week": 6,
+      "projected": 163.28,
+      "starters": [
+        {
+          "player": "Dak Prescott",
+          "position": "QB",
+          "points": 35.9,
+          "slot": "QB"
+        },
+        {
+          "player": "Omarion Hampton",
+          "position": "RB",
+          "points": 11.4,
+          "slot": "RB"
+        },
+        {
+          "player": "Kyren Williams",
+          "position": "RB",
+          "points": 14.7,
+          "slot": "RB"
+        },
+        {
+          "player": "Jaylen Waddle",
+          "position": "WR",
+          "points": 6.4,
+          "slot": "WR"
+        },
+        {
+          "player": "Nico Collins",
+          "position": "WR",
+          "points": 11.4,
+          "slot": "WR"
+        },
+        {
+          "player": "Tre Tucker",
+          "position": "WR",
+          "points": 26.7,
+          "slot": "WR"
+        },
+        {
+          "player": "Tyler Higbee",
+          "position": "TE",
+          "points": 4.2,
+          "slot": "TE"
+        },
+        {
+          "player": "Kendre Miller",
+          "position": "RB",
+          "points": 19.0,
+          "slot": "FLEX"
+        },
+        {
+          "player": "Chase McLaughlin",
+          "position": "K",
+          "points": 17.0,
+          "slot": "K"
+        },
+        {
+          "player": "Ravens",
+          "position": "DEF",
+          "points": 9.0,
+          "slot": "DEF"
+        }
+      ],
+      "bench": [
+        {
+          "player": "Tyler Warren",
+          "position": "TE",
+          "points": 0.0
+        },
+        {
+          "player": "Alvin Kamara",
+          "position": "RB",
+          "points": 18.4
+        },
+        {
+          "player": "KC Concepcion Jr.",
+          "position": "WR",
+          "points": 10.2
+        },
+        {
+          "player": "Patrick Mahomes",
+          "position": "QB",
+          "points": 30.73
+        },
+        {
+          "player": "Tank Bigsby",
+          "position": "RB",
+          "points": 0.0
+        },
+        {
+          "player": "Vikings",
+          "position": "DEF",
+          "points": null
+        }
+      ],
+      "injuredReserve": [
+        {
+          "player": "Travis Etienne Jr.",
+          "position": "RB",
+          "points": 0.0
+        }
+      ]
+    },
+    {
+      "week": 7,
+      "projected": 158.47,
+      "starters": [
+        {
+          "player": "Dak Prescott",
+          "position": "QB",
+          "points": 43.43,
+          "slot": "QB"
+        },
+        {
+          "player": "Kyren Williams",
+          "position": "RB",
+          "points": 26.1,
+          "slot": "RB"
+        },
+        {
+          "player": "Kendre Miller",
+          "position": "RB",
+          "points": 9.8,
+          "slot": "RB"
+        },
+        {
+          "player": "Jaylen Waddle",
+          "position": "WR",
+          "points": 8.8,
+          "slot": "WR"
+        },
+        {
+          "player": "Nico Collins",
+          "position": "WR",
+          "points": 2.6,
+          "slot": "WR"
+        },
+        {
+          "player": "Tre Tucker",
+          "position": "WR",
+          "points": 31.3,
+          "slot": "WR"
+        },
+        {
+          "player": "Hunter Henry",
+          "position": "TE",
+          "points": 14.1,
+          "slot": "TE"
+        },
+        {
+          "player": "Tyrone Tracy Jr.",
+          "position": "RB",
+          "points": 17.0,
+          "slot": "FLEX"
+        },
+        {
+          "player": "Chase McLaughlin",
+          "position": "K",
+          "points": 11.5,
+          "slot": "K"
+        },
+        {
+          "player": "Vikings",
+          "position": "DEF",
+          "points": 10.0,
+          "slot": "DEF"
+        }
+      ],
+      "bench": [
+        {
+          "player": "Alvin Kamara",
+          "position": "RB",
+          "points": 16.2
+        },
+        {
+          "player": "Tyler Warren",
+          "position": "TE",
+          "points": 0.0
+        },
+        {
+          "player": "Omarion Hampton",
+          "position": "RB",
+          "points": null
+        },
+        {
+          "player": "KC Concepcion Jr.",
+          "position": "WR",
+          "points": 34.7
+        },
+        {
+          "player": "Patrick Mahomes",
+          "position": "QB",
+          "points": 19.9
+        },
+        {
+          "player": "Tank Bigsby",
+          "position": "RB",
+          "points": 0.0
+        }
+      ],
+      "injuredReserve": [
+        {
+          "player": "Travis Etienne Jr.",
+          "position": "RB",
+          "points": 0.0
+        }
+      ]
+    },
+    {
+      "week": 8,
+      "projected": 174.49,
+      "starters": [
+        {
+          "player": "Dak Prescott",
+          "position": "QB",
+          "points": 40.0,
+          "slot": "QB"
+        },
+        {
+          "player": "Kyren Williams",
+          "position": "RB",
+          "points": 20.9,
+          "slot": "RB"
+        },
+        {
+          "player": "Omarion Hampton",
+          "position": "RB",
+          "points": 9.2,
+          "slot": "RB"
+        },
+        {
+          "player": "Tre Tucker",
+          "position": "WR",
+          "points": 0.0,
+          "slot": "WR"
+        },
+        {
+          "player": "KC Concepcion Jr.",
+          "position": "WR",
+          "points": 8.8,
+          "slot": "WR"
+        },
+        {
+          "player": "Jaylen Waddle",
+          "position": "WR",
+          "points": 14.9,
+          "slot": "WR"
+        },
+        {
+          "player": "Hunter Henry",
+          "position": "TE",
+          "points": 6.0,
+          "slot": "TE"
+        },
+        {
+          "player": "Tyler Warren",
+          "position": "TE",
+          "points": 5.8,
+          "slot": "FLEX"
+        },
+        {
+          "player": "Chase McLaughlin",
+          "position": "K",
+          "points": 12.0,
+          "slot": "K"
+        },
+        {
+          "player": "Vikings",
+          "position": "DEF",
+          "points": 7.0,
+          "slot": "DEF"
+        }
+      ],
+      "bench": [
+        {
+          "player": "Nico Collins",
+          "position": "WR",
+          "points": null
+        },
+        {
+          "player": "Kendre Miller",
+          "position": "RB",
+          "points": 0.0
+        },
+        {
+          "player": "Alvin Kamara",
+          "position": "RB",
+          "points": null
+        },
+        {
+          "player": "Patrick Mahomes",
+          "position": "QB",
+          "points": 66.0
+        },
+        {
+          "player": "Tank Bigsby",
+          "position": "RB",
+          "points": 0.0
+        },
+        {
+          "player": "Devin Singletary",
+          "position": "RB",
+          "points": null
+        }
+      ],
+      "injuredReserve": [
+        {
+          "player": "Travis Etienne Jr.",
+          "position": "RB",
+          "points": null
+        }
+      ]
+    },
+    {
+      "week": 9,
+      "projected": 180.32,
+      "starters": [
+        {
+          "player": "Dak Prescott",
+          "position": "QB",
+          "points": 53.93,
+          "slot": "QB"
+        },
+        {
+          "player": "Kyren Williams",
+          "position": "RB",
+          "points": 16.6,
+          "slot": "RB"
+        },
+        {
+          "player": "Devin Singletary",
+          "position": "RB",
+          "points": 16.4,
+          "slot": "RB"
+        },
+        {
+          "player": "Jaylen Waddle",
+          "position": "WR",
+          "points": 3.2,
+          "slot": "WR"
+        },
+        {
+          "player": "Nico Collins",
+          "position": "WR",
+          "points": 15.5,
+          "slot": "WR"
+        },
+        {
+          "player": "Tre Tucker",
+          "position": "WR",
+          "points": 9.5,
+          "slot": "WR"
+        },
+        {
+          "player": "Tyler Warren",
+          "position": "TE",
+          "points": 8.4,
+          "slot": "TE"
+        },
+        {
+          "player": "Alvin Kamara",
+          "position": "RB",
+          "points": 10.9,
+          "slot": "FLEX"
+        },
+        {
+          "player": "Chase McLaughlin",
+          "position": "K",
+          "points": 9.0,
+          "slot": "K"
+        },
+        {
+          "player": "Vikings",
+          "position": "DEF",
+          "points": 6.0,
+          "slot": "DEF"
+        }
+      ],
+      "bench": [
+        {
+          "player": "Omarion Hampton",
+          "position": "RB",
+          "points": 12.5
+        },
+        {
+          "player": "Kendre Miller",
+          "position": "RB",
+          "points": 0.0
+        },
+        {
+          "player": "KC Concepcion Jr.",
+          "position": "WR",
+          "points": 19.3
+        },
+        {
+          "player": "Patrick Mahomes",
+          "position": "QB",
+          "points": 39.43
+        },
+        {
+          "player": "Tank Bigsby",
+          "position": "RB",
+          "points": 0.0
+        },
+        {
+          "player": "Mike Gesicki",
+          "position": "TE",
+          "points": 3.1
+        }
+      ],
+      "injuredReserve": [
+        {
+          "player": "Travis Etienne Jr.",
+          "position": "RB",
+          "points": 0.0
+        }
+      ]
+    },
+    {
+      "week": 10,
+      "projected": 165.34,
+      "starters": [
+        {
+          "player": "Dak Prescott",
+          "position": "QB",
+          "points": 79.57,
+          "slot": "QB"
+        },
+        {
+          "player": "Kyren Williams",
+          "position": "RB",
+          "points": 11.2,
+          "slot": "RB"
+        },
+        {
+          "player": "Omarion Hampton",
+          "position": "RB",
+          "points": 38.5,
+          "slot": "RB"
+        },
+        {
+          "player": "Nico Collins",
+          "position": "WR",
+          "points": 24.4,
+          "slot": "WR"
+        },
+        {
+          "player": "Tre Tucker",
+          "position": "WR",
+          "points": 1.9,
+          "slot": "WR"
+        },
+        {
+          "player": "KC Concepcion Jr.",
+          "position": "WR",
+          "points": 12.2,
+          "slot": "WR"
+        },
+        {
+          "player": "Tyler Warren",
+          "position": "TE",
+          "points": 2.9,
+          "slot": "TE"
+        },
+        {
+          "player": "Devin Singletary",
+          "position": "RB",
+          "points": 3.0,
+          "slot": "FLEX"
+        },
+        {
+          "player": "Dominic Zvada",
+          "position": "K",
+          "points": 3.0,
+          "slot": "K"
+        },
+        {
+          "player": "Vikings",
+          "position": "DEF",
+          "points": 20.0,
+          "slot": "DEF"
+        }
+      ],
+      "bench": [
+        {
+          "player": "Alvin Kamara",
+          "position": "RB",
+          "points": 17.4
+        },
+        {
+          "player": "Jaylen Waddle",
+          "position": "WR",
+          "points": null
+        },
+        {
+          "player": "Patrick Mahomes",
+          "position": "QB",
+          "points": 76.7
+        },
+        {
+          "player": "Tank Bigsby",
+          "position": "RB",
+          "points": null
+        },
+        {
+          "player": "Tutu Atwell",
+          "position": "WR",
+          "points": 4.1
+        },
+        {
+          "player": "Travis Etienne Jr.",
+          "position": "RB",
+          "points": 10.4
+        }
+      ],
+      "injuredReserve": []
+    },
+    {
+      "week": 11,
+      "projected": 168.34,
+      "starters": [
+        {
+          "player": "Dak Prescott",
+          "position": "QB",
+          "points": 78.57,
+          "slot": "QB"
+        },
+        {
+          "player": "Omarion Hampton",
+          "position": "RB",
+          "points": 17.3,
+          "slot": "RB"
+        },
+        {
+          "player": "Travis Etienne Jr.",
+          "position": "RB",
+          "points": 14.6,
+          "slot": "RB"
+        },
+        {
+          "player": "Nico Collins",
+          "position": "WR",
+          "points": 14.8,
+          "slot": "WR"
+        },
+        {
+          "player": "Tre Tucker",
+          "position": "WR",
+          "points": 7.0,
+          "slot": "WR"
+        },
+        {
+          "player": "Xavier Hutchinson",
+          "position": "WR",
+          "points": 3.3,
+          "slot": "WR"
+        },
+        {
+          "player": "Tyler Warren",
+          "position": "TE",
+          "points": 3.2,
+          "slot": "TE"
+        },
+        {
+          "player": "Alvin Kamara",
+          "position": "RB",
+          "points": 7.7,
+          "slot": "FLEX"
+        },
+        {
+          "player": "Dominic Zvada",
+          "position": "K",
+          "points": 16.0,
+          "slot": "K"
+        },
+        {
+          "player": "Vikings",
+          "position": "DEF",
+          "points": 0.0,
+          "slot": "DEF"
+        }
+      ],
+      "bench": [
+        {
+          "player": "Jaylen Waddle",
+          "position": "WR",
+          "points": 9.1
+        },
+        {
+          "player": "KC Concepcion Jr.",
+          "position": "WR",
+          "points": null
+        },
+        {
+          "player": "Kyren Williams",
+          "position": "RB",
+          "points": null
+        },
+        {
+          "player": "Patrick Mahomes",
+          "position": "QB",
+          "points": 63.1
+        },
+        {
+          "player": "Tank Bigsby",
+          "position": "RB",
+          "points": 0.0
+        },
+        {
+          "player": "Emari Demercado",
+          "position": "RB",
+          "points": 7.4
+        }
+      ],
+      "injuredReserve": []
+    },
+    {
+      "week": 12,
+      "projected": 178.02,
+      "starters": [
+        {
+          "player": "Dak Prescott",
+          "position": "QB",
+          "points": 46.8,
+          "slot": "QB"
+        },
+        {
+          "player": "Omarion Hampton",
+          "position": "RB",
+          "points": 40.9,
+          "slot": "RB"
+        },
+        {
+          "player": "Kyren Williams",
+          "position": "RB",
+          "points": 22.5,
+          "slot": "RB"
+        },
+        {
+          "player": "Nico Collins",
+          "position": "WR",
+          "points": 26.2,
+          "slot": "WR"
+        },
+        {
+          "player": "Jaylen Waddle",
+          "position": "WR",
+          "points": 10.3,
+          "slot": "WR"
+        },
+        {
+          "player": "KC Concepcion Jr.",
+          "position": "WR",
+          "points": 12.5,
+          "slot": "WR"
+        },
+        {
+          "player": "Tyler Warren",
+          "position": "TE",
+          "points": 12.3,
+          "slot": "TE"
+        },
+        {
+          "player": "Travis Etienne Jr.",
+          "position": "RB",
+          "points": 19.4,
+          "slot": "FLEX"
+        },
+        {
+          "player": "Dominic Zvada",
+          "position": "K",
+          "points": 9.5,
+          "slot": "K"
+        },
+        {
+          "player": "Vikings",
+          "position": "DEF",
+          "points": 18.0,
+          "slot": "DEF"
+        }
+      ],
+      "bench": [
+        {
+          "player": "Alvin Kamara",
+          "position": "RB",
+          "points": 2.3
+        },
+        {
+          "player": "Tre Tucker",
+          "position": "WR",
+          "points": 3.4
+        },
+        {
+          "player": "Xavier Hutchinson",
+          "position": "WR",
+          "points": 2.1
+        },
+        {
+          "player": "Patrick Mahomes",
+          "position": "QB",
+          "points": 21.3
+        },
+        {
+          "player": "Tank Bigsby",
+          "position": "RB",
+          "points": 0.0
+        },
+        {
+          "player": "Emari Demercado",
+          "position": "RB",
+          "points": 0.0
+        }
+      ],
+      "injuredReserve": []
+    },
+    {
+      "week": 13,
+      "projected": 159.92,
+      "starters": [
+        {
+          "player": "Dak Prescott",
+          "position": "QB",
+          "points": 22.97,
+          "slot": "QB"
+        },
+        {
+          "player": "Omarion Hampton",
+          "position": "RB",
+          "points": 12.9,
+          "slot": "RB"
+        },
+        {
+          "player": "Kyren Williams",
+          "position": "RB",
+          "points": 4.5,
+          "slot": "RB"
+        },
+        {
+          "player": "Nico Collins",
+          "position": "WR",
+          "points": 4.5,
+          "slot": "WR"
+        },
+        {
+          "player": "Jaylen Waddle",
+          "position": "WR",
+          "points": 11.6,
+          "slot": "WR"
+        },
+        {
+          "player": "KC Concepcion Jr.",
+          "position": "WR",
+          "points": 17.4,
+          "slot": "WR"
+        },
+        {
+          "player": "AJ Barner",
+          "position": "TE",
+          "points": 18.1,
+          "slot": "TE"
+        },
+        {
+          "player": "Travis Etienne Jr.",
+          "position": "RB",
+          "points": 31.9,
+          "slot": "FLEX"
+        },
+        {
+          "player": "Dominic Zvada",
+          "position": "K",
+          "points": 5.0,
+          "slot": "K"
+        },
+        {
+          "player": "Vikings",
+          "position": "DEF",
+          "points": 4.0,
+          "slot": "DEF"
+        }
+      ],
+      "bench": [
+        {
+          "player": "Tyler Warren",
+          "position": "TE",
+          "points": null
+        },
+        {
+          "player": "Alvin Kamara",
+          "position": "RB",
+          "points": 2.0
+        },
+        {
+          "player": "Tre Tucker",
+          "position": "WR",
+          "points": null
+        },
+        {
+          "player": "Xavier Hutchinson",
+          "position": "WR",
+          "points": 12.3
+        },
+        {
+          "player": "Patrick Mahomes",
+          "position": "QB",
+          "points": 46.1
+        },
+        {
+          "player": "Tank Bigsby",
+          "position": "RB",
+          "points": 0.0
+        }
+      ],
+      "injuredReserve": []
+    },
+    {
+      "week": 14,
+      "projected": 168.19,
+      "starters": [
+        {
+          "player": "Patrick Mahomes",
+          "position": "QB",
+          "points": 33.9,
+          "slot": "QB"
+        },
+        {
+          "player": "Omarion Hampton",
+          "position": "RB",
+          "points": 20.9,
+          "slot": "RB"
+        },
+        {
+          "player": "Travis Etienne Jr.",
+          "position": "RB",
+          "points": 19.9,
+          "slot": "RB"
+        },
+        {
+          "player": "Nico Collins",
+          "position": "WR",
+          "points": 15.3,
+          "slot": "WR"
+        },
+        {
+          "player": "Jaylen Waddle",
+          "position": "WR",
+          "points": 9.7,
+          "slot": "WR"
+        },
+        {
+          "player": "KC Concepcion Jr.",
+          "position": "WR",
+          "points": 17.8,
+          "slot": "WR"
+        },
+        {
+          "player": "Tyler Warren",
+          "position": "TE",
+          "points": 6.4,
+          "slot": "TE"
+        },
+        {
+          "player": "Jaylen Wright",
+          "position": "RB",
+          "points": 19.2,
+          "slot": "FLEX"
+        },
+        {
+          "player": "Dominic Zvada",
+          "position": "K",
+          "points": 3.5,
+          "slot": "K"
+        },
+        {
+          "player": "Vikings",
+          "position": "DEF",
+          "points": 11.0,
+          "slot": "DEF"
+        }
+      ],
+      "bench": [
+        {
+          "player": "Kyren Williams",
+          "position": "RB",
+          "points": 6.5
+        },
+        {
+          "player": "AJ Barner",
+          "position": "TE",
+          "points": 2.0
+        },
+        {
+          "player": "Dak Prescott",
+          "position": "QB",
+          "points": null
+        },
+        {
+          "player": "Alvin Kamara",
+          "position": "RB",
+          "points": 1.5
+        },
+        {
+          "player": "Tre Tucker",
+          "position": "WR",
+          "points": 19.7
+        },
+        {
+          "player": "Xavier Hutchinson",
+          "position": "WR",
+          "points": 16.7
+        }
+      ],
+      "injuredReserve": []
+    }
+  ]
+}
