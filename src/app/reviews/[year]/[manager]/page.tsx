@@ -29,27 +29,31 @@ import {
   computeTurnover,
 } from "@/lib/season-metrics";
 import {
+  buildManagerSeason,
   getStanding,
-  hasManagerSeason,
+  hasReviewableSeason,
   indexPlayerStats,
-  listManagerSlugs,
   listReviewYears,
-  loadManagerSeason,
+  loadLeagueLineups,
+  loadLeagueTransactions,
   loadPlayerSeasonStats,
   loadSeasonReview,
+  reviewableManagerSlugs,
 } from "@/lib/season-review";
 
 /**
  * A single manager's season.
  *
- * Only managers with a transcribed dataset get a page. A manager whose season
- * has not been written up 404s rather than rendering a shell of empty sections,
+ * Only managers with enough captured data get a page. Most of that data is
+ * league-wide — one draft board, one transaction log, one set of matchup
+ * screens — so a manager needs no file of his own, but he does need the weeks.
+ * Without them the page 404s rather than rendering a shell of empty sections,
  * because a page that exists and says nothing reads as a finished review of a
  * season in which nothing happened.
  */
 export function generateStaticParams() {
   return listReviewYears().flatMap((year) =>
-    listManagerSlugs(year).map((manager) => ({
+    reviewableManagerSlugs(year).map((manager) => ({
       year: String(year),
       manager,
     }))
@@ -70,7 +74,7 @@ export async function generateMetadata({
   // 404s, so the title has to 404 with it. Naming the page after a review that
   // does not exist puts "Austin's 2026 Season" in the tab and in a shared link
   // above a not-found page.
-  if (!standing || !hasManagerSeason(Number(year), manager)) {
+  if (!standing || !hasReviewableSeason(Number(year), manager)) {
     return { title: "Review not found" };
   }
 
@@ -110,7 +114,7 @@ export default async function ManagerReviewPage({
   const year = Number(yearParam);
 
   const review = Number.isInteger(year) ? loadSeasonReview(year) : null;
-  const managerSeason = review ? loadManagerSeason(year, slug) : null;
+  const managerSeason = review ? buildManagerSeason(year, slug) : null;
   const metrics = review ? computeSeasonMetrics(review, slug) : null;
   const standing = review ? getStanding(review, slug) : null;
 
@@ -135,6 +139,15 @@ export default async function ManagerReviewPage({
       ? computeRosterValue(managerSeason, statsByPlayer, review.standings.length)
       : null;
   const turnover = computeTurnover(managerSeason);
+
+  // Six of the twelve transaction logs are known to be short — an uncaptured
+  // second page, a row behind an advert. Those managers' counts are shown as
+  // floors with the reason attached, never as totals.
+  const leagueTx = loadLeagueTransactions(year);
+  const leagueLineups = loadLeagueLineups(year);
+  const partialLog = (leagueTx?.knownIncomplete ?? []).find(
+    (k) => k.manager === slug
+  );
   const editorial = getReviewEditorial(year, slug);
 
   const opponentNames: Record<string, string> = Object.fromEntries(
@@ -283,6 +296,7 @@ export default async function ManagerReviewPage({
             <TurnoverPanel
               turnover={turnover}
               transactions={managerSeason.transactions}
+              incomplete={partialLog?.reason}
             />
           </section>
         )}
@@ -352,6 +366,8 @@ export default async function ManagerReviewPage({
             review.source,
             managerSeason.source,
             ...(playerStats ? [playerStats.source] : []),
+            ...(leagueTx ? [leagueTx.source] : []),
+            ...(leagueLineups ? [leagueLineups.source] : []),
           ]}
         />
       </Container>

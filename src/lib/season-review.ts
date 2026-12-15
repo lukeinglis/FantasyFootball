@@ -423,6 +423,87 @@ export function transactionsForManager(
   return manager?.transactions ?? [];
 }
 
+/**
+ * A manager's season, assembled from whatever has been captured.
+ *
+ * Nearly all of 2026 was captured league-wide — one draft board, one
+ * transaction log, one set of matchup screens, one player list carrying the
+ * ownership column — so eleven of the twelve managers need no file of their
+ * own. This composes the same shape a per-manager file has, so everything
+ * downstream works without caring which way the data arrived.
+ *
+ * Returns null when there are no weekly lineups. The week-by-week record is
+ * the spine of a review, and without it the page is a headline over a row of
+ * empty sections, which reads as a finished review of a season in which
+ * nothing happened.
+ */
+export function buildManagerSeason(
+  year: number,
+  slug: string
+): ManagerSeason | null {
+  // The slug reaches here from a URL segment.
+  if (!/^[a-z0-9-]+$/.test(slug)) return null;
+
+  const own = loadManagerSeason(year, slug);
+  const lineups = lineupsForManager(year, slug, own);
+  if (lineups.length === 0) return null;
+
+  // The ownership column in the player list is a roster, so a manager nobody
+  // transcribed still has one. It carries no lineup slot — these are the
+  // players he finished with, not a starting eleven — so the slot is the
+  // player's own position.
+  const roster: ReviewRosterSpot[] =
+    own && own.roster.length > 0
+      ? own.roster
+      : rosterFromPlayerStats(loadPlayerSeasonStats(year), slug).map((p) => ({
+          player: p.player,
+          position: p.position,
+          slot: p.position,
+        }));
+
+  return {
+    season: year,
+    manager: slug,
+    source: own?.source ?? "",
+    draft: draftForManager(year, slug, own),
+    roster,
+    transactions: transactionsForManager(year, slug, own),
+    lineups,
+  };
+}
+
+/**
+ * Whether a manager can be reviewed: the data is captured, and his season is
+ * actually over.
+ *
+ * A manager still alive in the playoffs has not finished, so a page headed
+ * "2026 in review" would be reviewing half a season and saying nothing about
+ * the half that decides it. Non-playoff managers are done the moment the
+ * regular season ends, which is why they go first. Once playoffs.json lands,
+ * everyone becomes reviewable at once with no further change here.
+ */
+export function hasReviewableSeason(year: number, slug: string): boolean {
+  if (buildManagerSeason(year, slug) === null) return false;
+  if (existsSync(join(yearDir(year), "playoffs.json"))) return true;
+
+  const standing = loadSeasonReview(year)?.standings.find(
+    (s) => s.slug === slug
+  );
+  return standing ? !standing.qualified : true;
+}
+
+/** Every manager who can be reviewed for a season, sorted. */
+export function reviewableManagerSlugs(year: number): string[] {
+  const review = loadSeasonReview(year);
+  const candidates = new Set([
+    ...(review?.standings ?? []).map((s) => s.slug),
+    ...listManagerSlugs(year),
+  ]);
+  return [...candidates]
+    .filter((slug) => hasReviewableSeason(year, slug))
+    .sort();
+}
+
 // ── Lookups ───────────────────────────────────────────────────────
 
 export function getStanding(
@@ -452,7 +533,7 @@ export function getReviewRoster(year: number): ReviewRosterEntry[] {
       ties: s.ties,
       pointsFor: s.pointsFor,
       qualified: s.qualified,
-      hasReview: hasManagerSeason(year, s.slug),
+      hasReview: hasReviewableSeason(year, s.slug),
     }));
 }
 

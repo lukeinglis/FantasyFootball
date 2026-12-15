@@ -188,6 +188,35 @@ describe("optimalLineup", () => {
     return new Set((optimalLineup(pool)?.slots ?? []).map((s) => s.player));
   }
 
+  it("returns the slots in the order a real lineup shows them", () => {
+    // The optimal lineup is read next to the one that was actually set, so
+    // the flex belongs after the tight end as Yahoo renders it, not appended
+    // on the end after the defence.
+    const best = optimalLineup(
+      lineupPool(
+        lineup({
+          starters: [
+            player("Q1", "QB", 10, "QB"),
+            player("R1", "RB", 20, "RB"),
+            player("R2", "RB", 18, "RB"),
+            player("W1", "WR", 9, "WR"),
+            player("W2", "WR", 8, "WR"),
+            player("W3", "WR", 7, "WR"),
+            player("T1", "TE", 6, "TE"),
+            player("R3", "RB", 16, "FLEX"),
+            player("K1", "K", 2, "K"),
+            player("D1", "DEF", 1, "DEF"),
+          ],
+          bench: [],
+        })
+      )
+    );
+
+    expect(best?.slots.map((s) => s.slot)).toEqual([
+      "QB", "RB", "RB", "WR", "WR", "WR", "TE", "FLEX", "K", "DEF",
+    ]);
+  });
+
   it("gives the flex to a running back when the backs are deepest", () => {
     const pool = lineupPool(
       lineup({

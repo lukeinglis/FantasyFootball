@@ -371,6 +371,40 @@ export function optimalLineup(
     return { slots, total };
   };
 
+  /**
+   * Put the flex where the real lineup puts it, rather than on the end.
+   *
+   * Yahoo renders the flex directly after the last base slot it could have
+   * been filled from — for 2026 that is after the tight end, giving QB, RB,
+   * RB, WR, WR, WR, TE, FLEX, K, DEF. The optimal lineup is shown next to a
+   * real one, so a different order reads as a different kind of lineup
+   * rather than the same lineup chosen better. The position is derived from
+   * the shape, so a league that flexed a quarterback would order correctly
+   * too.
+   */
+  const inLineupOrder = (slots: OptimalSlot[]): OptimalSlot[] => {
+    const lastFlexEligible = shape.base
+      .map((b) => b.position)
+      .lastIndexOf(
+        [...shape.base]
+          .reverse()
+          .find((b) => shape.flex.positions.includes(b.position))?.position ??
+          ""
+      );
+    if (lastFlexEligible < 0) return slots;
+
+    const after = new Set(
+      shape.base.slice(lastFlexEligible + 1).map((b) => b.position)
+    );
+    const flex = slots.filter((s) => s.slot === "FLEX");
+    const rest = slots.filter((s) => s.slot !== "FLEX");
+    return [
+      ...rest.filter((s) => !after.has(s.slot)),
+      ...flex,
+      ...rest.filter((s) => after.has(s.slot)),
+    ];
+  };
+
   const flexEligible = pool.filter((c) =>
     shape.flex.positions.includes(c.position)
   );
@@ -406,7 +440,9 @@ export function optimalLineup(
     }
   }
 
-  return best ? { total: round2(best.total), slots: best.slots } : null;
+  return best
+    ? { total: round2(best.total), slots: inLineupOrder(best.slots) }
+    : null;
 }
 
 /** The official score: what the starters actually put up. */
