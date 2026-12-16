@@ -274,7 +274,44 @@ export interface GradedPick extends LeagueDraftPick {
   delta: number;
   grade: Grade | null;
   unresolved?: string;
+  /**
+   * The best player at the same position taken in the next ALTERNATIVE_WINDOW
+   * picks who outscored him — someone demonstrably still on the board.
+   * Absent when nobody in that window did better, which is not an omission:
+   * it means the pick was defensible given what was actually there.
+   */
+  alternative?: PickAlternative;
 }
+
+/** A player who was still available and did better. */
+export interface PickAlternative {
+  player: string;
+  /** Overall pick where he actually went. */
+  pick: number;
+  /** How many picks later than the one being judged. */
+  picksLater: number;
+  manager: string;
+  fantasyPoints: number;
+  /** Points he scored above the player actually taken. */
+  pointsGained: number;
+  finishedAtPosition: number;
+}
+
+/**
+ * How far past a pick we will look for an alternative. Twelve is one full
+ * round in this league, so a player taken inside that window was on the board
+ * when the pick was made — this is availability as a matter of record, not an
+ * opinion about pre-draft rankings.
+ *
+ * Keepers are excluded as alternatives: they occupy a pick number but were
+ * never available to anybody else.
+ *
+ * Alternatives are always at the SAME position. Across positions there is no
+ * honest comparison to make: a position rank does not translate (TE15 is not
+ * "better" than RB19) and raw points do not either, since a quarterback
+ * outscores a tight end by construction rather than by merit.
+ */
+const ALTERNATIVE_WINDOW = 12;
 
 /**
  * Grade boundaries for a pick, in places gained or lost against draft slot.
@@ -376,7 +413,56 @@ export function gradeDraft(
     }
   }
 
-  return graded.sort((a, b) => a.pick - b.pick);
+  const ordered = graded.sort((a, b) => a.pick - b.pick);
+  attachAlternatives(ordered, points);
+  return ordered;
+}
+
+/**
+ * For each graded pick, find the best same-position player taken in the next
+ * ALTERNATIVE_WINDOW picks who outscored him.
+ *
+ * Mutates in place, because every pick needs the finished-position numbers
+ * the main pass has already worked out. A pick we could not grade gets no
+ * alternative: with no points for the player actually taken there is nothing
+ * to compare against, and a guess would read exactly like a finding.
+ */
+function attachAlternatives(
+  picks: GradedPick[],
+  points: Map<string, { posRank: number; fantasyPoints: number }>
+): void {
+  const finishedAt = new Map(picks.map((p) => [p.player, p.finishedAtPosition]));
+
+  for (let i = 0; i < picks.length; i += 1) {
+    const pick = picks[i];
+    if (pick.grade === null) continue;
+
+    let best: GradedPick | null = null;
+    for (let j = i + 1; j < picks.length; j += 1) {
+      const later = picks[j];
+      if (later.pick - pick.pick > ALTERNATIVE_WINDOW) break;
+      if (later.position !== pick.position) continue;
+      // A keeper was never on the board. He occupies a slot in the draft
+      // order for accounting, but no other manager could have taken him, so
+      // offering him as the move that "made more sense" would be fiction.
+      if (later.keeper) continue;
+      if (!points.has(later.player)) continue;
+      if (later.fantasyPoints <= pick.fantasyPoints) continue;
+      if (!best || later.fantasyPoints > best.fantasyPoints) best = later;
+    }
+
+    if (!best) continue;
+    pick.alternative = {
+      player: best.player,
+      pick: best.pick,
+      picksLater: best.pick - pick.pick,
+      manager: best.manager,
+      fantasyPoints: best.fantasyPoints,
+      pointsGained:
+        Math.round((best.fantasyPoints - pick.fantasyPoints) * 100) / 100,
+      finishedAtPosition: finishedAt.get(best.player) ?? best.finishedAtPosition,
+    };
+  }
 }
 
 /** One manager's graded picks, in draft order. */

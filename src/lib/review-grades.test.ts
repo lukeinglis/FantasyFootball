@@ -262,6 +262,133 @@ describe("grading a draft", () => {
   });
 });
 
+describe("the realistic alternative to a weak pick", () => {
+  /** p(n) builds one pick; everything is an RB unless told otherwise. */
+  function p(
+    pick: number,
+    player: string,
+    manager = "a",
+    opts: { position?: string; keeper?: boolean } = {}
+  ) {
+    return {
+      manager,
+      round: Math.ceil(pick / 12),
+      pick,
+      slot: ((pick - 1) % 12) + 1,
+      player,
+      position: opts.position ?? "RB",
+      keeper: opts.keeper ?? false,
+    };
+  }
+  const mk = (picks: ReturnType<typeof p>[]) =>
+    ({ season: 2026, source: "test", rounds: 16, picks }) as unknown as LeagueDraft;
+  const stat = (player: string, fantasyPoints: number, position = "RB") => ({
+    player,
+    position,
+    nflTeam: "LAR",
+    posRank: 1,
+    fantasyPoints,
+    rosteredBy: "a",
+  });
+  const mkStats = (players: ReturnType<typeof stat>[]) =>
+    ({ season: 2026, asOf: "2026-12-15", source: "test", players }) as unknown as PlayerSeasonStats;
+
+  it("offers the best same-position player taken in the next twelve picks", () => {
+    const graded = gradeDraft(
+      mk([p(1, "Taken"), p(5, "Good"), p(9, "Best")]),
+      mkStats([stat("Taken", 50), stat("Good", 100), stat("Best", 200)])
+    );
+    const alt = graded.find((x) => x.player === "Taken")!.alternative!;
+    expect(alt.player).toBe("Best");
+    expect(alt.picksLater).toBe(8);
+    expect(alt.pointsGained).toBe(150);
+  });
+
+  it("will not reach past twelve picks for a better player", () => {
+    // Thirteen picks later is the next manager's turn come round again; he was
+    // not necessarily on the board.
+    const graded = gradeDraft(
+      mk([p(1, "Taken"), p(14, "TooLate")]),
+      mkStats([stat("Taken", 50), stat("TooLate", 500)])
+    );
+    expect(graded.find((x) => x.player === "Taken")!.alternative).toBeUndefined();
+  });
+
+  it("takes the twelfth pick after, but not the thirteenth", () => {
+    const inside = gradeDraft(
+      mk([p(1, "Taken"), p(13, "Edge")]),
+      mkStats([stat("Taken", 50), stat("Edge", 500)])
+    );
+    expect(inside.find((x) => x.player === "Taken")!.alternative?.player).toBe("Edge");
+  });
+
+  it("never crosses positions, because the ranks do not compare", () => {
+    const graded = gradeDraft(
+      mk([p(1, "Taken"), p(3, "BigQB", "b", { position: "QB" })]),
+      mkStats([stat("Taken", 50), stat("BigQB", 600, "QB")])
+    );
+    expect(graded.find((x) => x.player === "Taken")!.alternative).toBeUndefined();
+  });
+
+  it("never offers another manager's keeper, who was never on the board", () => {
+    // The bug this guards: Rob's pick 4 was being told it could have had
+    // Jahmyr Gibbs, who was Tyler's keeper at pick 11 and unavailable to
+    // everyone.
+    const graded = gradeDraft(
+      mk([p(1, "Taken"), p(6, "TheirKeeper", "b", { keeper: true })]),
+      mkStats([stat("Taken", 50), stat("TheirKeeper", 600)])
+    );
+    expect(graded.find((x) => x.player === "Taken")!.alternative).toBeUndefined();
+  });
+
+  it("stays quiet when nobody in the window did better", () => {
+    const graded = gradeDraft(
+      mk([p(1, "Taken"), p(4, "Worse")]),
+      mkStats([stat("Taken", 300), stat("Worse", 10)])
+    );
+    expect(graded.find((x) => x.player === "Taken")!.alternative).toBeUndefined();
+  });
+
+  it("offers nothing for a pick it could not grade", () => {
+    const graded = gradeDraft(
+      mk([p(1, "NoStats"), p(4, "Fine")]),
+      mkStats([stat("Fine", 300)])
+    );
+    const miss = graded.find((x) => x.player === "NoStats")!;
+    expect(miss.grade).toBeNull();
+    expect(miss.alternative).toBeUndefined();
+  });
+
+  it("names a real alternative on the committed 2026 board", () => {
+    const graded = gradeDraft(committedDraft, committedStats);
+    // Courtland Sutton at 93 finished 70.5; Matthew Golden went one pick later
+    // on 286.3, and was not a keeper.
+    const sutton = graded.find((x) => x.player === "Courtland Sutton")!;
+    expect(sutton.alternative?.player).toBe("Matthew Golden");
+    expect(sutton.alternative?.picksLater).toBe(1);
+  });
+
+  it("offers no keeper anywhere on the committed 2026 board", () => {
+    const graded = gradeDraft(committedDraft, committedStats);
+    const keepers = new Set(
+      committedDraft.picks.filter((x) => x.keeper).map((x) => x.player)
+    );
+    const offered = graded
+      .map((x) => x.alternative?.player)
+      .filter((name): name is string => Boolean(name));
+    expect(offered.length).toBeGreaterThan(50);
+    expect(offered.filter((name) => keepers.has(name))).toEqual([]);
+  });
+
+  it("leaves a defensible pick alone", () => {
+    const graded = gradeDraft(committedDraft, committedStats);
+    // Austin kept Bijan Robinson at 6 and no better back went in the next
+    // twelve picks, so there is nothing to suggest.
+    const bijan = graded.find((x) => x.player === "Bijan Robinson")!;
+    expect(bijan.alternative).toBeUndefined();
+  });
+});
+
 describe("the committed 2026 season", () => {
   it("grades every pick on the board or says why not", () => {
     const graded = gradeDraft(committedDraft, committedStats);

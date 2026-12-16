@@ -177,7 +177,11 @@ for (const slug of slugs) {
           const g = pickGrades.find((x) => x.pick === r.pick);
           if (!g) return "";
           if (!g.grade) return "   -  (ungraded)";
-          return `   ${g.grade}  ${g.position}${g.takenAtPosition}->${g.position}${g.finishedAtPosition} (${g.delta > 0 ? "+" : ""}${g.delta})`;
+          const verdict = `   ${g.grade}  ${g.position}${g.takenAtPosition}->${g.position}${g.finishedAtPosition} (${g.delta > 0 ? "+" : ""}${g.delta})`;
+          if (!["C", "D", "F"].includes(g.grade)) return verdict;
+          if (!g.alternative) return `${verdict}  [nothing better was there]`;
+          const a = g.alternative;
+          return `${verdict}  [${a.player} went ${a.picksLater} later, +${n(a.pointsGained, 1)}]`;
         })()
     );
   }

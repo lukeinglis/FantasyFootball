@@ -101,6 +101,15 @@ export default function DraftPanel({
                     Keeper
                   </span>
                 )}
+                {/* Only shown where the pick came in at C or worse and somebody
+                    better at the same position went inside the next twelve
+                    picks. No line means no better player was actually there,
+                    which is a defence of the pick rather than a gap. */}
+                {alternativeFor(byPick.get(row.pick)) && (
+                  <span className="mt-0.5 block font-[family-name:var(--wire-mono)] text-[10px] leading-tight text-ink-faint">
+                    {alternativeFor(byPick.get(row.pick))}
+                  </span>
+                )}
               </td>
               {/* Where the pick finished league-wide. Blank, not zero, when
                   the player was not in the supplied season-finish data: an
@@ -146,6 +155,22 @@ export default function DraftPanel({
 }
 
 /** Plain-English note explaining a pick's grade, shown on hover. */
+/**
+ * "Chuba Hubbard went 4 picks later, +358.4" — the best player at the same
+ * position taken inside the next twelve picks, which is to say one he could
+ * actually have had.
+ *
+ * Shown only for C, D and F. A pick graded A or B does not need second-
+ * guessing, and a pick with no alternative is left silent on purpose.
+ */
+function alternativeFor(pick?: GradedPick): string | undefined {
+  if (!pick?.alternative || !pick.grade) return undefined;
+  if (!["C", "D", "F"].includes(pick.grade)) return undefined;
+  const { player, picksLater, pointsGained } = pick.alternative;
+  const later = picksLater === 1 ? "1 pick later" : `${picksLater} picks later`;
+  return `${player} went ${later}, +${pointsGained.toFixed(1)}`;
+}
+
 function gradeTitle(pick?: GradedPick): string | undefined {
   if (!pick) return undefined;
   if (!pick.grade) return pick.unresolved;
