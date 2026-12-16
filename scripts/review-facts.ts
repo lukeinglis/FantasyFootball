@@ -16,6 +16,7 @@ import {
   loadPlayerSeasonStats,
   indexPlayerStats,
   loadLeagueDraft,
+  loadLeagueLineups,
   loadLeagueTransactions,
   reviewableManagerSlugs,
   getStanding,
@@ -29,6 +30,12 @@ import {
   computeTurnover,
 } from "@/lib/season-metrics";
 import { getManagerSeasonBreakdowns } from "@/lib/manager-stats";
+import {
+  gradeManagerDraft,
+  gradeManagerMoves,
+  standoutMoves,
+  standoutPicks,
+} from "@/lib/review-grades";
 
 const year = Number(process.argv[2] ?? 2026);
 const review = loadSeasonReview(year);
@@ -41,8 +48,10 @@ const asked = process.argv.slice(3);
 const slugs = asked.length > 0 ? asked : reviewableManagerSlugs(year);
 
 const byPlayer = indexPlayerStats(loadPlayerSeasonStats(year));
+const playerStats = loadPlayerSeasonStats(year);
 const draft = loadLeagueDraft(year);
 const tx = loadLeagueTransactions(year);
+const leagueLineups = loadLeagueLineups(year);
 const names = Object.fromEntries(review.standings.map((s) => [s.slug, s.manager]));
 const n = (v: number | null | undefined, d = 2) =>
   v === null || v === undefined ? "—" : v.toFixed(d);
@@ -125,6 +134,8 @@ for (const slug of slugs) {
     continue;
   }
   const partial = (tx?.knownIncomplete ?? []).find((k) => k.manager === slug);
+  const pickGrades = gradeManagerDraft(slug, draft, playerStats);
+  const moveGrades = gradeManagerMoves(slug, leagueLineups, tx);
 
   console.log(`\n\n${"=".repeat(76)}`);
   console.log(`### ${m.manager.toUpperCase()} (${slug}) — ${st.team}`);
@@ -161,9 +172,20 @@ for (const slug of slugs) {
     const board = draft?.picks.find((p) => p.manager === slug && p.pick === r.pick);
     console.log(
       `  rd${String(r.round).padStart(2)} pk${String(r.pick).padStart(3)} ${r.position.padEnd(3)} ${r.player.padEnd(22)}` +
-        `${r.keeper ? " KEEPER" : "       "} ${r.posRank !== null ? `${r.position}${r.posRank}`.padEnd(7) : "unranked"} ${n(r.fantasyPoints, 1).padStart(6)}  ${r.retained ? "HELD" : "GONE"}${board?.nflTeam ? `  ${board.nflTeam}` : ""}`
+        `${r.keeper ? " KEEPER" : "       "} ${r.posRank !== null ? `${r.position}${r.posRank}`.padEnd(7) : "unranked"} ${n(r.fantasyPoints, 1).padStart(6)}  ${r.retained ? "HELD" : "GONE"}${board?.nflTeam ? `  ${board.nflTeam}` : ""}` +
+        (() => {
+          const g = pickGrades.find((x) => x.pick === r.pick);
+          if (!g) return "";
+          if (!g.grade) return "   -  (ungraded)";
+          return `   ${g.grade}  ${g.position}${g.takenAtPosition}->${g.position}${g.finishedAtPosition} (${g.delta > 0 ? "+" : ""}${g.delta})`;
+        })()
     );
   }
+  const bestPick = standoutPicks(pickGrades);
+  if (bestPick.best)
+    console.log(`  BEST PICK:  ${bestPick.best.player} (+${bestPick.best.delta} places, grade ${bestPick.best.grade})`);
+  if (bestPick.worst)
+    console.log(`  WORST PICK: ${bestPick.worst.player} (${bestPick.worst.delta} places, grade ${bestPick.worst.grade})`);
 
   console.log(
     `\nROSTER  ${rv.startable.length} top-${review.standings.length} finishes, ${rv.known}/${rv.total} priced`
@@ -179,10 +201,18 @@ for (const slug of slugs) {
     `\nTURNOVER  ${partial ? "≥" : ""}${to.loggedMoves} logged, ${partial ? "≥" : ""}${to.adds} adds (${to.waiverClaims} waiver, ${to.freeAgentAdds} FA), ${to.drops} drops, ${to.addsRetained}/${to.adds} adds held`
   );
   if (partial) console.log(`  PARTIAL CAPTURE: ${partial.reason}`);
-  for (const t of [...ms.transactions].sort((a, b) => b.date.localeCompare(a.date)))
-    console.log(
-      `  ${t.date} ${t.type.padEnd(7)} ${t.added ? "+" + t.added : ""}${t.added && t.dropped ? " / " : ""}${t.dropped ? "-" + t.dropped : ""}`
-    );
+  for (const g of moveGrades) {
+    const move = `${g.added ? "+" + g.added : ""}${g.added && g.dropped ? " / " : ""}${g.dropped ? "-" + g.dropped : ""}`;
+    const verdict = g.grade
+      ? `${g.grade}  net ${g.net > 0 ? "+" : ""}${n(g.net, 1)} (gained ${n(g.gained, 1)}, lost ${n(g.lost, 1)})`
+      : `-  ${g.unresolved ?? "ungraded"}`;
+    console.log(`  ${g.date} ${g.type.padEnd(7)} ${move.padEnd(44)} ${verdict}`);
+  }
+  const bestMove = standoutMoves(moveGrades);
+  if (bestMove.best)
+    console.log(`  BEST MOVE:  +${bestMove.best.added} (net +${n(bestMove.best.net, 1)}, grade ${bestMove.best.grade})`);
+  if (bestMove.worst)
+    console.log(`  WORST MOVE: ${bestMove.worst.dropped ? "-" + bestMove.worst.dropped : "+" + bestMove.worst.added} (net ${n(bestMove.worst.net, 1)}, grade ${bestMove.worst.grade})`);
 
   console.log("\nCAREER");
   for (const s of getManagerSeasonBreakdowns(slug))

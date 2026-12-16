@@ -1,5 +1,7 @@
 import type { DraftRetention } from "@/lib/season-metrics";
+import type { GradedPick } from "@/lib/review-grades";
 import { POS_COLORS } from "@/lib/positions";
+import GradeBadge from "@/components/reviews/GradeBadge";
 
 /**
  * The draft board and what survived it.
@@ -8,8 +10,23 @@ import { POS_COLORS } from "@/lib/positions";
  * choice at that slot — the round it occupies is a cost, not a selection — so
  * counting it as a pick that worked out would flatter every manager who kept
  * anybody.
+ *
+ * The grade asks a narrower question than the finish does: not how good the
+ * player turned out to be, but how he did against the players taken around him
+ * at his position. A keeper is graded like anything else and still carries its
+ * tag, because a round-16 keeper slot is a league rule rather than a price, and
+ * keepers do grade high as a group.
  */
-export default function DraftPanel({ retention }: { retention: DraftRetention }) {
+export default function DraftPanel({
+  retention,
+  grades,
+}: {
+  retention: DraftRetention;
+  /** Graded picks for this manager, matched to the board by overall pick. */
+  grades?: GradedPick[];
+}) {
+  const byPick = new Map((grades ?? []).map((g) => [g.pick, g]));
+
   return (
     <div className="border border-rule bg-surface">
       <div className="grid grid-cols-3 border-b border-rule">
@@ -52,6 +69,11 @@ export default function DraftPanel({ retention }: { retention: DraftRetention })
             <th scope="col" className="px-3 py-2 text-right font-[family-name:var(--wire-mono)] text-[10px] uppercase tracking-[0.1em] text-ink-muted">
               Status
             </th>
+            {byPick.size > 0 && (
+              <th scope="col" className="px-3 py-2 text-right font-[family-name:var(--wire-mono)] text-[10px] uppercase tracking-[0.1em] text-ink-muted">
+                Grade
+              </th>
+            )}
           </tr>
         </thead>
         <tbody>
@@ -107,12 +129,33 @@ export default function DraftPanel({ retention }: { retention: DraftRetention })
               >
                 {row.retained ? "Held" : "Gone"}
               </td>
+              {byPick.size > 0 && (
+                <td className="px-3 py-1.5 text-right">
+                  <GradeBadge
+                    grade={byPick.get(row.pick)?.grade ?? null}
+                    title={gradeTitle(byPick.get(row.pick))}
+                  />
+                </td>
+              )}
             </tr>
           ))}
         </tbody>
       </table>
     </div>
   );
+}
+
+/** Plain-English note explaining a pick's grade, shown on hover. */
+function gradeTitle(pick?: GradedPick): string | undefined {
+  if (!pick) return undefined;
+  if (!pick.grade) return pick.unresolved;
+  const places =
+    pick.delta === 0
+      ? "finished exactly where he was taken"
+      : pick.delta > 0
+        ? `beat his draft slot by ${pick.delta} ${pick.delta === 1 ? "place" : "places"}`
+        : `missed his draft slot by ${-pick.delta} ${pick.delta === -1 ? "place" : "places"}`;
+  return `${pick.position}${pick.takenAtPosition} off the board, finished ${pick.position}${pick.finishedAtPosition} of those drafted — ${places}.`;
 }
 
 function Figure({ label, value, note }: { label: string; value: string; note?: string }) {

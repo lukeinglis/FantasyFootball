@@ -4,7 +4,6 @@ import { notFound } from "next/navigation";
 import PageHeader from "@/components/PageHeader";
 import Container from "@/components/Container";
 import SectionHeading from "@/components/SectionHeading";
-import SourceNote from "@/components/reviews/SourceNote";
 import { formatPoints } from "@/lib/format";
 import { computeAllSeasonMetrics } from "@/lib/season-metrics";
 import type { SeasonMetrics } from "@/lib/season-metrics";
@@ -97,7 +96,6 @@ export default async function SeasonReviewHubPage({
           <LuckTable metrics={metrics} />
         </section>
 
-        <SourceNote sources={[review.source]} />
       </Container>
     </>
   );

@@ -1,5 +1,7 @@
 import type { ReviewTransaction } from "@/lib/season-review";
 import type { TurnoverSummary } from "@/lib/season-metrics";
+import type { GradedMove } from "@/lib/review-grades";
+import GradeBadge from "@/components/reviews/GradeBadge";
 
 /**
  * Roster churn.
@@ -15,18 +17,30 @@ import type { TurnoverSummary } from "@/lib/season-metrics";
  * a row an advert covered — `incomplete` carries the reason. The count then
  * reads as a floor rather than a total, because the alternative is a number
  * that quietly understates a manager and looks authoritative doing it.
+ *
+ * Each move is graded on what followed it: the points the new man went on to
+ * score in this manager's starting lineup, less the points the dropped man
+ * went on to score in somebody else's. A move nobody can place against a
+ * weekly roster shows a dash, never an F.
  */
 export default function TurnoverPanel({
   turnover,
   transactions,
+  grades,
   incomplete,
 }: {
   turnover: TurnoverSummary;
   transactions: ReviewTransaction[];
+  /** Graded moves for this manager. Falls back to the plain log when absent. */
+  grades?: GradedMove[];
   /** Why this log is known to be partial, if it is. */
   incomplete?: string;
 }) {
-  const ordered = [...transactions].sort((a, b) => b.date.localeCompare(a.date));
+  const ordered: (ReviewTransaction & Partial<GradedMove>)[] =
+    grades && grades.length > 0
+      ? grades
+      : [...transactions].sort((a, b) => b.date.localeCompare(a.date));
+  const graded = Boolean(grades && grades.length > 0);
 
   return (
     <div className="border border-rule bg-surface">
@@ -78,7 +92,18 @@ export default function TurnoverPanel({
             <span className="w-14 shrink-0 font-[family-name:var(--wire-mono)] text-[10px] uppercase tracking-[0.1em] text-ink-faint">
               {t.type}
             </span>
-            <span className="min-w-0">
+            {/* On a phone the grade finishes the date line and the names take
+                a line of their own: squeezed into one row, two long surnames
+                and a badge wrap into an unreadable stack. */}
+            {graded && (
+              <span className="order-3 ml-auto flex shrink-0 items-baseline gap-2 sm:order-4">
+                <span className="font-[family-name:var(--wire-mono)] text-[10px] tabular-nums text-ink-faint">
+                  {t.grade ? netLabel(t.net ?? 0) : ""}
+                </span>
+                <GradeBadge grade={t.grade ?? null} title={moveTitle(t)} />
+              </span>
+            )}
+            <span className="order-4 w-full min-w-0 sm:order-3 sm:w-auto sm:flex-1">
               {t.added && <span className="text-money">+ {t.added}</span>}
               {t.added && t.dropped && <span className="mx-2 text-ink-faint">/</span>}
               {t.dropped && <span className="text-result">&minus; {t.dropped}</span>}
@@ -88,6 +113,26 @@ export default function TurnoverPanel({
       </ul>
     </div>
   );
+}
+
+/** The net, signed, or a dash when it is exactly nothing. */
+function netLabel(net: number): string {
+  if (Math.abs(net) < 0.05) return "\u00b10";
+  return `${net > 0 ? "+" : "\u2212"}${Math.abs(net).toFixed(1)}`;
+}
+
+/** Plain-English note explaining a move's grade, shown on hover. */
+function moveTitle(move: Partial<GradedMove>): string | undefined {
+  if (!move.grade) return move.unresolved;
+  const parts: string[] = [];
+  if (move.added) parts.push(`${move.added} scored ${(move.gained ?? 0).toFixed(1)} in this lineup`);
+  if (move.dropped)
+    parts.push(
+      (move.lost ?? 0) > 0
+        ? `${move.dropped} went on to score ${(move.lost ?? 0).toFixed(1)} for a rival`
+        : `${move.dropped} never started for anyone else afterwards`
+    );
+  return parts.join("; ") + ".";
 }
 
 function Figure({ label, value, note }: { label: string; value: string; note?: string }) {

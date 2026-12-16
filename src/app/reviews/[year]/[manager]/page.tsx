@@ -16,11 +16,11 @@ import DraftPanel from "@/components/reviews/DraftPanel";
 import TurnoverPanel from "@/components/reviews/TurnoverPanel";
 import RosterValuePanel from "@/components/reviews/RosterValuePanel";
 import CareerContext from "@/components/reviews/CareerContext";
-import SourceNote from "@/components/reviews/SourceNote";
 
 import { formatPoints } from "@/lib/format";
 import { getManagerSeasonBreakdowns } from "@/lib/manager-stats";
 import { getReviewEditorial } from "@/lib/season-review-editorial";
+import { gradeManagerDraft, gradeManagerMoves } from "@/lib/review-grades";
 import {
   analyzeLineups,
   computeDraftRetention,
@@ -34,6 +34,7 @@ import {
   hasReviewableSeason,
   indexPlayerStats,
   listReviewYears,
+  loadLeagueDraft,
   loadLeagueLineups,
   loadLeagueTransactions,
   loadPlayerSeasonStats,
@@ -159,7 +160,11 @@ export default async function ManagerReviewPage({
   // second page, a row behind an advert. Those managers' counts are shown as
   // floors with the reason attached, never as totals.
   const leagueTx = loadLeagueTransactions(year);
-  const leagueLineups = loadLeagueLineups(year);
+
+  // Grading needs the whole league, not this manager: a move is only worth
+  // what the player went on to do, and he may have done it for somebody else.
+  const moveGrades = gradeManagerMoves(slug, loadLeagueLineups(year), leagueTx);
+  const pickGrades = gradeManagerDraft(slug, loadLeagueDraft(year), playerStats);
   const partialLog = (leagueTx?.knownIncomplete ?? []).find(
     (k) => k.manager === slug
   );
@@ -284,7 +289,7 @@ export default async function ManagerReviewPage({
               title="The draft"
               note="Picks, keepers and what is still on the roster"
             />
-            <DraftPanel retention={retention} />
+            <DraftPanel retention={retention} grades={pickGrades} />
           </section>
         )}
 
@@ -311,6 +316,7 @@ export default async function ManagerReviewPage({
             <TurnoverPanel
               turnover={turnover}
               transactions={managerSeason.transactions}
+              grades={moveGrades}
               incomplete={partialLog?.reason}
             />
           </section>
@@ -376,15 +382,6 @@ export default async function ManagerReviewPage({
           </section>
         )}
 
-        <SourceNote
-          sources={[
-            review.source,
-            managerSeason.source,
-            ...(playerStats ? [playerStats.source] : []),
-            ...(leagueTx ? [leagueTx.source] : []),
-            ...(leagueLineups ? [leagueLineups.source] : []),
-          ]}
-        />
       </Container>
     </>
   );
