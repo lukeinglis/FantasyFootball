@@ -36,18 +36,20 @@ export default function CareerContext({
     <div className="overflow-hidden border border-rule bg-surface">
       <table className="w-full border-collapse text-left">
         <caption className="sr-only">
-          Season by season, with the season under review marked
+          Season by season, with the season under review marked. Reg. rank is
+          where the manager finished the regular season; Finish is where the
+          season actually ended, after the playoffs.
         </caption>
         <thead>
           <tr className="border-b-2 border-ink">
             <Th>Year</Th>
             <Th hideOnMobile>Team</Th>
             <Th align="center">Record</Th>
-            <Th align="center">Finish</Th>
+            <Th align="center">Reg. rank</Th>
             <Th align="right" hideOnMobile>
               Points for
             </Th>
-            <Th align="right">Result</Th>
+            <Th align="right">Finish</Th>
           </tr>
         </thead>
         <tbody>
