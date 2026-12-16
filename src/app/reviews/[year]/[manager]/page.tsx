@@ -118,7 +118,22 @@ export default async function ManagerReviewPage({
   const metrics = review ? computeSeasonMetrics(review, slug) : null;
   const standing = review ? getStanding(review, slug) : null;
 
-  if (!review || !managerSeason || !metrics || !standing) notFound();
+  // The data guard is not the release guard. Every manager in the league has
+  // lineups, finishes and a standings row, so these four are non-null for all
+  // twelve of them — including the six still playing and any whose verdict is
+  // written but not yet out. Without hasReviewableSeason the page renders in
+  // full at a guessable URL while the hub still says "review pending" and the
+  // tab title says "Review not found": unlinked, uncounted and completely
+  // readable. It is the same gate the hub and generateMetadata use.
+  if (
+    !review ||
+    !managerSeason ||
+    !metrics ||
+    !standing ||
+    !hasReviewableSeason(year, slug)
+  ) {
+    notFound();
+  }
 
   const lineups = analyzeLineups(
     managerSeason,

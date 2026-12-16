@@ -24,6 +24,17 @@ export interface ReviewEditorial {
   verdict?: string;
   author?: string;
   date?: string;
+  /**
+   * Whether this review has been released.
+   *
+   * Reviews are published by hand, one at a time, so that each one gets its own
+   * moment in the group chat instead of six landing at once. A file arriving on
+   * main is the release; `published: false` is how a finished review waits its
+   * turn in the repo without being readable. Absent means published, so a new
+   * season's copy goes live the moment it is pushed and nobody has to remember
+   * a flag to make that happen.
+   */
+  published: boolean;
   content: string;
 }
 
@@ -58,12 +69,25 @@ export function getReviewEditorial(
       verdict: str(data.verdict),
       author: str(data.author),
       date: str(data.date) ?? (data.date instanceof Date ? data.date.toISOString().slice(0, 10) : undefined),
+      published: data.published !== false,
       content,
     };
   } catch (err) {
     logger.error({ file, err }, "failed to parse review frontmatter");
     return null;
   }
+}
+
+/**
+ * Whether a manager's review is written *and* released.
+ *
+ * A missing editorial file counts as unreleased. The review page renders its
+ * seven computed sections straight from the dataset, so without this check a
+ * manager's page would go live the moment the data landed — readable, complete
+ * and entirely unannounced, days before anyone meant to publish it.
+ */
+export function isReviewPublished(year: number, slug: string): boolean {
+  return getReviewEditorial(year, slug)?.published === true;
 }
 
 /** Manager slugs with editorial copy written for a given year. */

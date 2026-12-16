@@ -17,8 +17,10 @@ test.describe("Season Reviews", () => {
     await page.goto("/reviews/2026/rob");
 
     // The record and the finish are the two facts the page exists to deliver.
-    await expect(page.getByText("4–10")).toBeVisible();
-    await expect(page.getByText("2327.24")).toBeVisible();
+    // Both appear more than once by design — the headline strip, the career
+    // table and the luck table all carry them — so these match the first.
+    await expect(page.getByText("4–10").first()).toBeVisible();
+    await expect(page.getByText("2327.24").first()).toBeVisible();
     await expect(
       page.getByRole("heading", { name: "The season, week by week" })
     ).toBeVisible();
@@ -35,9 +37,22 @@ test.describe("Season Reviews", () => {
     ).toHaveCount(0);
   });
 
-  test("404s a manager whose review has not been written", async ({ page }) => {
+  test("404s a review that is written but not yet released", async ({ page }) => {
+    // Austin's verdict is finished and committed with `published: false`. The
+    // page must 404 outright, not merely go unlinked: the data alone renders a
+    // complete review, so a guessable URL is a published review.
     const response = await page.goto("/reviews/2026/austin");
     expect(response?.status()).toBe(404);
+    await expect(page.getByText("The Year After 13-1")).toHaveCount(0);
+  });
+
+  test("404s a manager who is still playing", async ({ page }) => {
+    // Ross finished first and is alive in the playoffs. His review does not
+    // exist and his season is not over, but every input the page reads — the
+    // standings row, the lineups, the finishes — is already in the repository.
+    const response = await page.goto("/reviews/2026/ross");
+    expect(response?.status()).toBe(404);
+    await expect(page.getByText("2876.07")).toHaveCount(0);
   });
 
   test("links a manager profile to the review", async ({ page }) => {

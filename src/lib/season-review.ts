@@ -1,6 +1,7 @@
 import { existsSync, readdirSync, readFileSync } from "fs";
 import { join } from "path";
 import logger from "@/lib/logger";
+import { isReviewPublished } from "@/lib/season-review-editorial";
 
 /**
  * Season Reviews data layer.
@@ -167,6 +168,13 @@ export function listManagerSlugs(year: number): string[] {
   }
 }
 
+/**
+ * Whether a manager has a file of his own under `managers/`.
+ *
+ * This asks about the capture, not about the review: most managers are built
+ * from the league-wide files and have no file here at all. Use
+ * `hasReviewableSeason` to decide whether a review exists or may be shown.
+ */
 export function hasManagerSeason(year: number, slug: string): boolean {
   if (!/^[a-z0-9-]+$/.test(slug)) return false;
   return existsSync(join(yearDir(year), "managers", `${slug}.json`));
@@ -481,9 +489,16 @@ export function buildManagerSeason(
  * the half that decides it. Non-playoff managers are done the moment the
  * regular season ends, which is why they go first. Once playoffs.json lands,
  * everyone becomes reviewable at once with no further change here.
+ *
+ * The verdict also has to be released. This is the single gate the whole
+ * section reads from — the 404, the static params, the hub's link and the
+ * count on the index all come through here — so holding a review back here
+ * holds it back everywhere, rather than leaving a page that is unlinked but
+ * still sitting at a guessable URL.
  */
 export function hasReviewableSeason(year: number, slug: string): boolean {
   if (buildManagerSeason(year, slug) === null) return false;
+  if (!isReviewPublished(year, slug)) return false;
   if (existsSync(join(yearDir(year), "playoffs.json"))) return true;
 
   const standing = loadSeasonReview(year)?.standings.find(
@@ -570,7 +585,15 @@ export function getManagerGames(
   return games.sort((a, b) => a.week - b.week);
 }
 
-/** Review years in which this manager has a written review, newest first. */
+/**
+ * Review years in which this manager has a published review, newest first.
+ *
+ * Deliberately the same gate the review page uses. Keying this off the
+ * transcription file instead would put a "2026 Season Review" link on a
+ * manager's profile pointing at a page that 404s, and would miss every manager
+ * whose season was built from the league-wide captures rather than a file of
+ * his own.
+ */
 export function findReviewYearsForManager(slug: string): number[] {
-  return listReviewYears().filter((year) => hasManagerSeason(year, slug));
+  return listReviewYears().filter((year) => hasReviewableSeason(year, slug));
 }

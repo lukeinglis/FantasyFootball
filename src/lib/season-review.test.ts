@@ -1,4 +1,16 @@
+import { readFileSync } from "node:fs";
+import { join } from "node:path";
 import { describe, it, expect } from "vitest";
+import {
+  findReviewYearsForManager,
+  getReviewRoster,
+  hasReviewableSeason,
+  reviewableManagerSlugs,
+} from "./season-review";
+import {
+  getReviewEditorial,
+  listEditorialSlugs,
+} from "./season-review-editorial";
 import type {
   LeagueDraft,
   LeagueLineups,
@@ -536,5 +548,92 @@ describe("the committed weekly lineups", () => {
     expect(
       issues.some((i) => i.message.includes("disagree with rob.json"))
     ).toBe(true);
+  });
+});
+
+
+/**
+ * Reviews are released one at a time, by hand, over several days. These tests
+ * are about the gate itself rather than about who happens to be published
+ * today: an assertion naming this afternoon's running order would fail on every
+ * release, which is the one time nobody wants a red suite.
+ */
+describe("the release gate", () => {
+  const year = 2026;
+  const finished = review.standings
+    .filter((s) => !s.qualified)
+    .map((s) => s.slug)
+    .sort();
+
+  it("has copy written for every manager whose season is over", () => {
+    const written = listEditorialSlugs(year);
+    expect(finished.filter((slug) => !written.includes(slug))).toEqual([]);
+  });
+
+  it("holds back a review whose copy is marked unpublished", () => {
+    const held = listEditorialSlugs(year).filter(
+      (slug) => getReviewEditorial(year, slug)?.published === false
+    );
+    for (const slug of held) {
+      expect(hasReviewableSeason(year, slug), `${slug} is held back`).toBe(
+        false
+      );
+      expect(reviewableManagerSlugs(year), `${slug} is not a built page`).not.toContain(slug);
+      expect(findReviewYearsForManager(slug), `${slug} has no profile link`).not.toContain(year);
+    }
+  });
+
+  it("releases a review whose copy does not hold it back", () => {
+    const out = listEditorialSlugs(year).filter(
+      (slug) =>
+        getReviewEditorial(year, slug)?.published === true &&
+        finished.includes(slug)
+    );
+    for (const slug of out) {
+      expect(hasReviewableSeason(year, slug), `${slug} is released`).toBe(true);
+      expect(findReviewYearsForManager(slug), `${slug} links from his profile`).toContain(year);
+    }
+  });
+
+  it("keeps a held-back review in the repository, written and unreadable", () => {
+    // The copy is finished and committed; only the flag is withholding it. If
+    // this ever failed the other way, a release would mean writing the review
+    // rather than flipping a line, which is not the workflow.
+    for (const slug of listEditorialSlugs(year)) {
+      const editorial = getReviewEditorial(year, slug);
+      expect(editorial, slug).not.toBeNull();
+      expect(editorial!.headline, `${slug} headline`).toBeTruthy();
+      expect(editorial!.verdict, `${slug} verdict`).toBeTruthy();
+      expect(editorial!.content.trim().length, `${slug} body`).toBeGreaterThan(400);
+    }
+  });
+
+  it("spells the flag as a real boolean, so a typo cannot release early", () => {
+    // `published: no` is the trap. js-yaml reads YAML 1.2, where `no` is the
+    // string "no" rather than false — and any non-false value publishes. A
+    // review would go live days early and look entirely intentional.
+    for (const slug of listEditorialSlugs(year)) {
+      const raw = readFileSync(
+        join(process.cwd(), "src", "content", "reviews", String(year), `${slug}.mdx`),
+        "utf-8"
+      );
+      const line = raw.split(/\r?\n/).find((l) => l.startsWith("published:"));
+      if (line !== undefined) {
+        expect(line, `${slug} flag`).toMatch(/^published: (true|false)$/);
+      }
+    }
+  });
+
+  it("tells the hub exactly what it tells the review page", () => {
+    const roster = getReviewRoster(year);
+    for (const entry of roster) {
+      expect(entry.hasReview, `${entry.slug} on the hub`).toBe(
+        hasReviewableSeason(year, entry.slug)
+      );
+    }
+    // Anyone still alive in the playoffs is pending whatever his copy says.
+    for (const entry of roster.filter((r) => r.qualified)) {
+      expect(entry.hasReview, `${entry.slug} is still playing`).toBe(false);
+    }
   });
 });
