@@ -1,0 +1,1927 @@
+{
+  "season": 2026,
+  "source": "Yahoo draft results page, screenshotted by the commissioner on 15 December 2026 (6 screens, 16 rounds, 192 picks). Snake order verified against every pick's own team label, and Rob's 16 picks are identical to his independently transcribed draft.",
+  "rounds": 16,
+  "picks": [
+    {
+      "manager": "ross",
+      "round": 1,
+      "pick": 1,
+      "slot": 1,
+      "player": "Jonathan Taylor",
+      "position": "RB",
+      "nflTeam": "Ind",
+      "keeper": false
+    },
+    {
+      "manager": "greg",
+      "round": 1,
+      "pick": 2,
+      "slot": 2,
+      "player": "Amon-Ra St. Brown",
+      "position": "WR",
+      "nflTeam": "Det",
+      "keeper": false
+    },
+    {
+      "manager": "patrick",
+      "round": 1,
+      "pick": 3,
+      "slot": 3,
+      "player": "Drake London",
+      "position": "WR",
+      "nflTeam": "Atl",
+      "keeper": false
+    },
+    {
+      "manager": "rob",
+      "round": 1,
+      "pick": 4,
+      "slot": 4,
+      "player": "Omarion Hampton",
+      "position": "RB",
+      "nflTeam": "LAC",
+      "keeper": false
+    },
+    {
+      "manager": "trey",
+      "round": 1,
+      "pick": 5,
+      "slot": 5,
+      "player": "Brock Bowers",
+      "position": "TE",
+      "nflTeam": "LV",
+      "keeper": false
+    },
+    {
+      "manager": "austin",
+      "round": 1,
+      "pick": 6,
+      "slot": 6,
+      "player": "Bijan Robinson",
+      "position": "RB",
+      "nflTeam": "Atl",
+      "keeper": true
+    },
+    {
+      "manager": "luke",
+      "round": 1,
+      "pick": 7,
+      "slot": 7,
+      "player": "Kenneth Walker III",
+      "position": "RB",
+      "nflTeam": "KC",
+      "keeper": false
+    },
+    {
+      "manager": "damaso",
+      "round": 1,
+      "pick": 8,
+      "slot": 8,
+      "player": "Ashton Jeanty",
+      "position": "RB",
+      "nflTeam": "LV",
+      "keeper": false
+    },
+    {
+      "manager": "cody",
+      "round": 1,
+      "pick": 9,
+      "slot": 9,
+      "player": "CeeDee Lamb",
+      "position": "WR",
+      "nflTeam": "Dal",
+      "keeper": false
+    },
+    {
+      "manager": "phil",
+      "round": 1,
+      "pick": 10,
+      "slot": 10,
+      "player": "Chase Brown",
+      "position": "RB",
+      "nflTeam": "Cin",
+      "keeper": false
+    },
+    {
+      "manager": "tyler",
+      "round": 1,
+      "pick": 11,
+      "slot": 11,
+      "player": "Jahmyr Gibbs",
+      "position": "RB",
+      "nflTeam": "Det",
+      "keeper": true
+    },
+    {
+      "manager": "zach",
+      "round": 1,
+      "pick": 12,
+      "slot": 12,
+      "player": "Saquon Barkley",
+      "position": "RB",
+      "nflTeam": "Phi",
+      "keeper": true
+    },
+    {
+      "manager": "zach",
+      "round": 2,
+      "pick": 13,
+      "slot": 1,
+      "player": "A.J. Brown",
+      "position": "WR",
+      "nflTeam": "NE",
+      "keeper": false
+    },
+    {
+      "manager": "tyler",
+      "round": 2,
+      "pick": 14,
+      "slot": 2,
+      "player": "George Pickens",
+      "position": "WR",
+      "nflTeam": "Dal",
+      "keeper": false
+    },
+    {
+      "manager": "phil",
+      "round": 2,
+      "pick": 15,
+      "slot": 3,
+      "player": "Tee Higgins",
+      "position": "WR",
+      "nflTeam": "Cin",
+      "keeper": true
+    },
+    {
+      "manager": "cody",
+      "round": 2,
+      "pick": 16,
+      "slot": 4,
+      "player": "Chris Olave",
+      "position": "WR",
+      "nflTeam": "NO",
+      "keeper": false
+    },
+    {
+      "manager": "damaso",
+      "round": 2,
+      "pick": 17,
+      "slot": 5,
+      "player": "DeVonta Smith",
+      "position": "WR",
+      "nflTeam": "Phi",
+      "keeper": false
+    },
+    {
+      "manager": "luke",
+      "round": 2,
+      "pick": 18,
+      "slot": 6,
+      "player": "Jeremiah Love",
+      "position": "RB",
+      "nflTeam": "Ari",
+      "keeper": false
+    },
+    {
+      "manager": "austin",
+      "round": 2,
+      "pick": 19,
+      "slot": 7,
+      "player": "Rashee Rice",
+      "position": "WR",
+      "nflTeam": "KC",
+      "keeper": false
+    },
+    {
+      "manager": "trey",
+      "round": 2,
+      "pick": 20,
+      "slot": 8,
+      "player": "Breece Hall",
+      "position": "RB",
+      "nflTeam": "NYJ",
+      "keeper": false
+    },
+    {
+      "manager": "rob",
+      "round": 2,
+      "pick": 21,
+      "slot": 9,
+      "player": "Travis Etienne Jr.",
+      "position": "RB",
+      "nflTeam": "NO",
+      "keeper": false
+    },
+    {
+      "manager": "patrick",
+      "round": 2,
+      "pick": 22,
+      "slot": 10,
+      "player": "James Cook III",
+      "position": "RB",
+      "nflTeam": "Buf",
+      "keeper": true
+    },
+    {
+      "manager": "greg",
+      "round": 2,
+      "pick": 23,
+      "slot": 11,
+      "player": "Trey McBride",
+      "position": "TE",
+      "nflTeam": "Ari",
+      "keeper": false
+    },
+    {
+      "manager": "ross",
+      "round": 2,
+      "pick": 24,
+      "slot": 12,
+      "player": "Jaxon Smith-Njigba",
+      "position": "WR",
+      "nflTeam": "Sea",
+      "keeper": true
+    },
+    {
+      "manager": "ross",
+      "round": 3,
+      "pick": 25,
+      "slot": 1,
+      "player": "Cam Skattebo",
+      "position": "RB",
+      "nflTeam": "NYG",
+      "keeper": false
+    },
+    {
+      "manager": "greg",
+      "round": 3,
+      "pick": 26,
+      "slot": 2,
+      "player": "Garrett Wilson",
+      "position": "WR",
+      "nflTeam": "NYJ",
+      "keeper": false
+    },
+    {
+      "manager": "patrick",
+      "round": 3,
+      "pick": 27,
+      "slot": 3,
+      "player": "Zay Flowers",
+      "position": "WR",
+      "nflTeam": "Bal",
+      "keeper": false
+    },
+    {
+      "manager": "rob",
+      "round": 3,
+      "pick": 28,
+      "slot": 4,
+      "player": "Jaylen Waddle",
+      "position": "WR",
+      "nflTeam": "Den",
+      "keeper": false
+    },
+    {
+      "manager": "trey",
+      "round": 3,
+      "pick": 29,
+      "slot": 5,
+      "player": "Josh Allen",
+      "position": "QB",
+      "nflTeam": "Buf",
+      "keeper": false
+    },
+    {
+      "manager": "austin",
+      "round": 3,
+      "pick": 30,
+      "slot": 6,
+      "player": "Ladd McConkey",
+      "position": "WR",
+      "nflTeam": "LAC",
+      "keeper": false
+    },
+    {
+      "manager": "luke",
+      "round": 3,
+      "pick": 31,
+      "slot": 7,
+      "player": "Emeka Egbuka",
+      "position": "WR",
+      "nflTeam": "TB",
+      "keeper": false
+    },
+    {
+      "manager": "damaso",
+      "round": 3,
+      "pick": 32,
+      "slot": 8,
+      "player": "Terry McLaurin",
+      "position": "WR",
+      "nflTeam": "Was",
+      "keeper": false
+    },
+    {
+      "manager": "cody",
+      "round": 3,
+      "pick": 33,
+      "slot": 9,
+      "player": "Jadarian Price",
+      "position": "RB",
+      "nflTeam": "Sea",
+      "keeper": false
+    },
+    {
+      "manager": "phil",
+      "round": 3,
+      "pick": 34,
+      "slot": 10,
+      "player": "Tetairoa McMillan",
+      "position": "WR",
+      "nflTeam": "Car",
+      "keeper": false
+    },
+    {
+      "manager": "tyler",
+      "round": 3,
+      "pick": 35,
+      "slot": 11,
+      "player": "Bhayshul Tuten",
+      "position": "RB",
+      "nflTeam": "Jax",
+      "keeper": false
+    },
+    {
+      "manager": "zach",
+      "round": 3,
+      "pick": 36,
+      "slot": 12,
+      "player": "David Montgomery",
+      "position": "RB",
+      "nflTeam": "Hou",
+      "keeper": false
+    },
+    {
+      "manager": "zach",
+      "round": 4,
+      "pick": 37,
+      "slot": 1,
+      "player": "Davante Adams",
+      "position": "WR",
+      "nflTeam": "LAR",
+      "keeper": false
+    },
+    {
+      "manager": "tyler",
+      "round": 4,
+      "pick": 38,
+      "slot": 2,
+      "player": "Colston Loveland",
+      "position": "TE",
+      "nflTeam": "Chi",
+      "keeper": false
+    },
+    {
+      "manager": "phil",
+      "round": 4,
+      "pick": 39,
+      "slot": 3,
+      "player": "Jaylen Warren",
+      "position": "RB",
+      "nflTeam": "Pit",
+      "keeper": false
+    },
+    {
+      "manager": "cody",
+      "round": 4,
+      "pick": 40,
+      "slot": 4,
+      "player": "Jonathon Brooks",
+      "position": "RB",
+      "nflTeam": "Car",
+      "keeper": false
+    },
+    {
+      "manager": "damaso",
+      "round": 4,
+      "pick": 41,
+      "slot": 5,
+      "player": "Rome Odunze",
+      "position": "WR",
+      "nflTeam": "Chi",
+      "keeper": false
+    },
+    {
+      "manager": "luke",
+      "round": 4,
+      "pick": 42,
+      "slot": 6,
+      "player": "Malik Nabers",
+      "position": "WR",
+      "nflTeam": "NYG",
+      "keeper": true
+    },
+    {
+      "manager": "austin",
+      "round": 4,
+      "pick": 43,
+      "slot": 7,
+      "player": "Luther Burden III",
+      "position": "WR",
+      "nflTeam": "Chi",
+      "keeper": false
+    },
+    {
+      "manager": "trey",
+      "round": 4,
+      "pick": 44,
+      "slot": 8,
+      "player": "DJ Moore",
+      "position": "WR",
+      "nflTeam": "Buf",
+      "keeper": false
+    },
+    {
+      "manager": "rob",
+      "round": 4,
+      "pick": 45,
+      "slot": 9,
+      "player": "Tyler Warren",
+      "position": "TE",
+      "nflTeam": "Ind",
+      "keeper": false
+    },
+    {
+      "manager": "patrick",
+      "round": 4,
+      "pick": 46,
+      "slot": 10,
+      "player": "Parker Washington",
+      "position": "WR",
+      "nflTeam": "Jax",
+      "keeper": false
+    },
+    {
+      "manager": "greg",
+      "round": 4,
+      "pick": 47,
+      "slot": 11,
+      "player": "TreVeyon Henderson",
+      "position": "RB",
+      "nflTeam": "NE",
+      "keeper": false
+    },
+    {
+      "manager": "ross",
+      "round": 4,
+      "pick": 48,
+      "slot": 12,
+      "player": "Carnell Tate",
+      "position": "WR",
+      "nflTeam": "Ten",
+      "keeper": false
+    },
+    {
+      "manager": "ross",
+      "round": 5,
+      "pick": 49,
+      "slot": 1,
+      "player": "Chimere Dike",
+      "position": "WR",
+      "nflTeam": "Ten",
+      "keeper": false
+    },
+    {
+      "manager": "greg",
+      "round": 5,
+      "pick": 50,
+      "slot": 2,
+      "player": "Josh Jacobs",
+      "position": "RB",
+      "nflTeam": "GB",
+      "keeper": false
+    },
+    {
+      "manager": "patrick",
+      "round": 5,
+      "pick": 51,
+      "slot": 3,
+      "player": "Drake Maye",
+      "position": "QB",
+      "nflTeam": "NE",
+      "keeper": false
+    },
+    {
+      "manager": "rob",
+      "round": 5,
+      "pick": 52,
+      "slot": 4,
+      "player": "Dak Prescott",
+      "position": "QB",
+      "nflTeam": "Dal",
+      "keeper": false
+    },
+    {
+      "manager": "trey",
+      "round": 5,
+      "pick": 53,
+      "slot": 5,
+      "player": "D'Andre Swift",
+      "position": "RB",
+      "nflTeam": "Chi",
+      "keeper": true
+    },
+    {
+      "manager": "austin",
+      "round": 5,
+      "pick": 54,
+      "slot": 6,
+      "player": "Lamar Jackson",
+      "position": "QB",
+      "nflTeam": "Bal",
+      "keeper": false
+    },
+    {
+      "manager": "luke",
+      "round": 5,
+      "pick": 55,
+      "slot": 7,
+      "player": "Marvin Harrison Jr.",
+      "position": "WR",
+      "nflTeam": "Hou",
+      "keeper": false
+    },
+    {
+      "manager": "damaso",
+      "round": 5,
+      "pick": 56,
+      "slot": 8,
+      "player": "Tony Pollard",
+      "position": "RB",
+      "nflTeam": "Ten",
+      "keeper": false
+    },
+    {
+      "manager": "cody",
+      "round": 5,
+      "pick": 57,
+      "slot": 9,
+      "player": "Jameson Williams",
+      "position": "WR",
+      "nflTeam": "Det",
+      "keeper": false
+    },
+    {
+      "manager": "phil",
+      "round": 5,
+      "pick": 58,
+      "slot": 10,
+      "player": "Mike Evans",
+      "position": "WR",
+      "nflTeam": "SF",
+      "keeper": false
+    },
+    {
+      "manager": "tyler",
+      "round": 5,
+      "pick": 59,
+      "slot": 11,
+      "player": "Christian Watson",
+      "position": "WR",
+      "nflTeam": "GB",
+      "keeper": false
+    },
+    {
+      "manager": "zach",
+      "round": 5,
+      "pick": 60,
+      "slot": 12,
+      "player": "Joe Burrow",
+      "position": "QB",
+      "nflTeam": "Cin",
+      "keeper": false
+    },
+    {
+      "manager": "zach",
+      "round": 6,
+      "pick": 61,
+      "slot": 1,
+      "player": "Rhamondre Stevenson",
+      "position": "RB",
+      "nflTeam": "NE",
+      "keeper": false
+    },
+    {
+      "manager": "tyler",
+      "round": 6,
+      "pick": 62,
+      "slot": 2,
+      "player": "Brian Thomas Jr.",
+      "position": "WR",
+      "nflTeam": "Jax",
+      "keeper": false
+    },
+    {
+      "manager": "phil",
+      "round": 6,
+      "pick": 63,
+      "slot": 3,
+      "player": "Tucker Kraft",
+      "position": "TE",
+      "nflTeam": "GB",
+      "keeper": false
+    },
+    {
+      "manager": "cody",
+      "round": 6,
+      "pick": 64,
+      "slot": 4,
+      "player": "Bo Nix",
+      "position": "QB",
+      "nflTeam": "Den",
+      "keeper": false
+    },
+    {
+      "manager": "damaso",
+      "round": 6,
+      "pick": 65,
+      "slot": 5,
+      "player": "Harold Fannin Jr.",
+      "position": "TE",
+      "nflTeam": "Cle",
+      "keeper": false
+    },
+    {
+      "manager": "luke",
+      "round": 6,
+      "pick": 66,
+      "slot": 6,
+      "player": "Sam LaPorta",
+      "position": "TE",
+      "nflTeam": "Det",
+      "keeper": false
+    },
+    {
+      "manager": "austin",
+      "round": 6,
+      "pick": 67,
+      "slot": 7,
+      "player": "MarShawn Lloyd",
+      "position": "RB",
+      "nflTeam": "GB",
+      "keeper": false
+    },
+    {
+      "manager": "trey",
+      "round": 6,
+      "pick": 68,
+      "slot": 8,
+      "player": "Blake Corum",
+      "position": "RB",
+      "nflTeam": "LAR",
+      "keeper": false
+    },
+    {
+      "manager": "rob",
+      "round": 6,
+      "pick": 69,
+      "slot": 9,
+      "player": "KC Concepcion Jr.",
+      "position": "WR",
+      "nflTeam": "Cle",
+      "keeper": false
+    },
+    {
+      "manager": "patrick",
+      "round": 6,
+      "pick": 70,
+      "slot": 10,
+      "player": "Kyle Pitts Sr.",
+      "position": "TE",
+      "nflTeam": "Atl",
+      "keeper": false
+    },
+    {
+      "manager": "greg",
+      "round": 6,
+      "pick": 71,
+      "slot": 11,
+      "player": "Jayden Daniels",
+      "position": "QB",
+      "nflTeam": "Was",
+      "keeper": false
+    },
+    {
+      "manager": "ross",
+      "round": 6,
+      "pick": 72,
+      "slot": 12,
+      "player": "Caleb Williams",
+      "position": "QB",
+      "nflTeam": "Chi",
+      "keeper": false
+    },
+    {
+      "manager": "ross",
+      "round": 7,
+      "pick": 73,
+      "slot": 1,
+      "player": "Isaiah Likely",
+      "position": "TE",
+      "nflTeam": "NYG",
+      "keeper": false
+    },
+    {
+      "manager": "greg",
+      "round": 7,
+      "pick": 74,
+      "slot": 2,
+      "player": "Quentin Johnston",
+      "position": "WR",
+      "nflTeam": "LAC",
+      "keeper": false
+    },
+    {
+      "manager": "patrick",
+      "round": 7,
+      "pick": 75,
+      "slot": 3,
+      "player": "J.K. Dobbins",
+      "position": "RB",
+      "nflTeam": "Jax",
+      "keeper": false
+    },
+    {
+      "manager": "rob",
+      "round": 7,
+      "pick": 76,
+      "slot": 4,
+      "player": "Nico Collins",
+      "position": "WR",
+      "nflTeam": "Hou",
+      "keeper": true
+    },
+    {
+      "manager": "trey",
+      "round": 7,
+      "pick": 77,
+      "slot": 5,
+      "player": "KaVontae Turpin",
+      "position": "WR",
+      "nflTeam": "Dal",
+      "keeper": false
+    },
+    {
+      "manager": "austin",
+      "round": 7,
+      "pick": 78,
+      "slot": 6,
+      "player": "Michael Wilson",
+      "position": "WR",
+      "nflTeam": "Ari",
+      "keeper": false
+    },
+    {
+      "manager": "luke",
+      "round": 7,
+      "pick": 79,
+      "slot": 7,
+      "player": "Trevor Lawrence",
+      "position": "QB",
+      "nflTeam": "Jax",
+      "keeper": false
+    },
+    {
+      "manager": "damaso",
+      "round": 7,
+      "pick": 80,
+      "slot": 8,
+      "player": "Jalen Hurts",
+      "position": "QB",
+      "nflTeam": "Phi",
+      "keeper": false
+    },
+    {
+      "manager": "cody",
+      "round": 7,
+      "pick": 81,
+      "slot": 9,
+      "player": "DK Metcalf",
+      "position": "WR",
+      "nflTeam": "Pit",
+      "keeper": false
+    },
+    {
+      "manager": "phil",
+      "round": 7,
+      "pick": 82,
+      "slot": 10,
+      "player": "Matthew Stafford",
+      "position": "QB",
+      "nflTeam": "LAR",
+      "keeper": false
+    },
+    {
+      "manager": "tyler",
+      "round": 7,
+      "pick": 83,
+      "slot": 11,
+      "player": "Jayden Reed",
+      "position": "WR",
+      "nflTeam": "GB",
+      "keeper": false
+    },
+    {
+      "manager": "zach",
+      "round": 7,
+      "pick": 84,
+      "slot": 12,
+      "player": "Jordan Mason",
+      "position": "RB",
+      "nflTeam": "Min",
+      "keeper": false
+    },
+    {
+      "manager": "zach",
+      "round": 8,
+      "pick": 85,
+      "slot": 1,
+      "player": "Chris Godwin Jr.",
+      "position": "WR",
+      "nflTeam": "TB",
+      "keeper": false
+    },
+    {
+      "manager": "tyler",
+      "round": 8,
+      "pick": 86,
+      "slot": 2,
+      "player": "Justin Herbert",
+      "position": "QB",
+      "nflTeam": "LAC",
+      "keeper": true
+    },
+    {
+      "manager": "phil",
+      "round": 8,
+      "pick": 87,
+      "slot": 3,
+      "player": "Jacory Croskey-Merritt",
+      "position": "RB",
+      "nflTeam": "Was",
+      "keeper": false
+    },
+    {
+      "manager": "cody",
+      "round": 8,
+      "pick": 88,
+      "slot": 4,
+      "player": "George Kittle",
+      "position": "TE",
+      "nflTeam": "SF",
+      "keeper": false
+    },
+    {
+      "manager": "damaso",
+      "round": 8,
+      "pick": 89,
+      "slot": 5,
+      "player": "Javonte Williams",
+      "position": "RB",
+      "nflTeam": "Dal",
+      "keeper": true
+    },
+    {
+      "manager": "luke",
+      "round": 8,
+      "pick": 90,
+      "slot": 6,
+      "player": "Alec Pierce",
+      "position": "WR",
+      "nflTeam": "Ind",
+      "keeper": false
+    },
+    {
+      "manager": "austin",
+      "round": 8,
+      "pick": 91,
+      "slot": 7,
+      "player": "RJ Harvey",
+      "position": "RB",
+      "nflTeam": "Den",
+      "keeper": false
+    },
+    {
+      "manager": "trey",
+      "round": 8,
+      "pick": 92,
+      "slot": 8,
+      "player": "Stefon Diggs",
+      "position": "WR",
+      "nflTeam": "Was",
+      "keeper": false
+    },
+    {
+      "manager": "rob",
+      "round": 8,
+      "pick": 93,
+      "slot": 9,
+      "player": "Courtland Sutton",
+      "position": "WR",
+      "nflTeam": "Den",
+      "keeper": false
+    },
+    {
+      "manager": "patrick",
+      "round": 8,
+      "pick": 94,
+      "slot": 10,
+      "player": "Matthew Golden",
+      "position": "WR",
+      "nflTeam": "GB",
+      "keeper": false
+    },
+    {
+      "manager": "greg",
+      "round": 8,
+      "pick": 95,
+      "slot": 11,
+      "player": "Chuba Hubbard",
+      "position": "RB",
+      "nflTeam": "Car",
+      "keeper": false
+    },
+    {
+      "manager": "ross",
+      "round": 8,
+      "pick": 96,
+      "slot": 12,
+      "player": "Aaron Jones Sr.",
+      "position": "RB",
+      "nflTeam": "Min",
+      "keeper": false
+    },
+    {
+      "manager": "ross",
+      "round": 9,
+      "pick": 97,
+      "slot": 1,
+      "player": "Kaden Wetjen",
+      "position": "WR",
+      "nflTeam": "Pit",
+      "keeper": false
+    },
+    {
+      "manager": "greg",
+      "round": 9,
+      "pick": 98,
+      "slot": 2,
+      "player": "Makai Lemon",
+      "position": "WR",
+      "nflTeam": "Phi",
+      "keeper": false
+    },
+    {
+      "manager": "patrick",
+      "round": 9,
+      "pick": 99,
+      "slot": 3,
+      "player": "Jordan Addison",
+      "position": "WR",
+      "nflTeam": "Min",
+      "keeper": false
+    },
+    {
+      "manager": "rob",
+      "round": 9,
+      "pick": 100,
+      "slot": 4,
+      "player": "Tank Bigsby",
+      "position": "RB",
+      "nflTeam": "Phi",
+      "keeper": false
+    },
+    {
+      "manager": "trey",
+      "round": 9,
+      "pick": 101,
+      "slot": 5,
+      "player": "Jared Goff",
+      "position": "QB",
+      "nflTeam": "Det",
+      "keeper": true
+    },
+    {
+      "manager": "austin",
+      "round": 9,
+      "pick": 102,
+      "slot": 6,
+      "player": "Kenny Gainwell",
+      "position": "RB",
+      "nflTeam": "TB",
+      "keeper": false
+    },
+    {
+      "manager": "luke",
+      "round": 9,
+      "pick": 103,
+      "slot": 7,
+      "player": "Kyle Monangai",
+      "position": "RB",
+      "nflTeam": "Chi",
+      "keeper": false
+    },
+    {
+      "manager": "damaso",
+      "round": 9,
+      "pick": 104,
+      "slot": 8,
+      "player": "Josh Downs",
+      "position": "WR",
+      "nflTeam": "KC",
+      "keeper": false
+    },
+    {
+      "manager": "cody",
+      "round": 9,
+      "pick": 105,
+      "slot": 9,
+      "player": "De'Zhaun Stribling",
+      "position": "WR",
+      "nflTeam": "SF",
+      "keeper": false
+    },
+    {
+      "manager": "phil",
+      "round": 9,
+      "pick": 106,
+      "slot": 10,
+      "player": "Michael Pittman Jr.",
+      "position": "WR",
+      "nflTeam": "Pit",
+      "keeper": false
+    },
+    {
+      "manager": "tyler",
+      "round": 9,
+      "pick": 107,
+      "slot": 11,
+      "player": "Rachaad White",
+      "position": "RB",
+      "nflTeam": "Was",
+      "keeper": false
+    },
+    {
+      "manager": "zach",
+      "round": 9,
+      "pick": 108,
+      "slot": 12,
+      "player": "Dalton Kincaid",
+      "position": "TE",
+      "nflTeam": "Buf",
+      "keeper": false
+    },
+    {
+      "manager": "zach",
+      "round": 10,
+      "pick": 109,
+      "slot": 1,
+      "player": "Wan'Dale Robinson",
+      "position": "WR",
+      "nflTeam": "Ten",
+      "keeper": false
+    },
+    {
+      "manager": "tyler",
+      "round": 10,
+      "pick": 110,
+      "slot": 2,
+      "player": "Chris Rodriguez Jr.",
+      "position": "RB",
+      "nflTeam": "Jax",
+      "keeper": false
+    },
+    {
+      "manager": "phil",
+      "round": 10,
+      "pick": 111,
+      "slot": 3,
+      "player": "Jalen Coker",
+      "position": "WR",
+      "nflTeam": "Car",
+      "keeper": false
+    },
+    {
+      "manager": "cody",
+      "round": 10,
+      "pick": 112,
+      "slot": 4,
+      "player": "Brock Purdy",
+      "position": "QB",
+      "nflTeam": "SF",
+      "keeper": false
+    },
+    {
+      "manager": "damaso",
+      "round": 10,
+      "pick": 113,
+      "slot": 5,
+      "player": "Dallas Goedert",
+      "position": "TE",
+      "nflTeam": "Phi",
+      "keeper": false
+    },
+    {
+      "manager": "luke",
+      "round": 10,
+      "pick": 114,
+      "slot": 6,
+      "player": "Brandon Aubrey",
+      "position": "K",
+      "nflTeam": "Dal",
+      "keeper": false
+    },
+    {
+      "manager": "austin",
+      "round": 10,
+      "pick": 115,
+      "slot": 7,
+      "player": "Mark Andrews",
+      "position": "TE",
+      "nflTeam": "Bal",
+      "keeper": false
+    },
+    {
+      "manager": "trey",
+      "round": 10,
+      "pick": 116,
+      "slot": 8,
+      "player": "Rashid Shaheed",
+      "position": "WR",
+      "nflTeam": "Sea",
+      "keeper": false
+    },
+    {
+      "manager": "rob",
+      "round": 10,
+      "pick": 117,
+      "slot": 9,
+      "player": "Patrick Mahomes",
+      "position": "QB",
+      "nflTeam": "KC",
+      "keeper": false
+    },
+    {
+      "manager": "patrick",
+      "round": 10,
+      "pick": 118,
+      "slot": 10,
+      "player": "Texans",
+      "position": "DEF",
+      "nflTeam": "Hou",
+      "keeper": false
+    },
+    {
+      "manager": "greg",
+      "round": 10,
+      "pick": 119,
+      "slot": 11,
+      "player": "Jaxson Dart",
+      "position": "QB",
+      "nflTeam": "NYG",
+      "keeper": false
+    },
+    {
+      "manager": "ross",
+      "round": 10,
+      "pick": 120,
+      "slot": 12,
+      "player": "Malik Washington",
+      "position": "WR",
+      "nflTeam": "Mia",
+      "keeper": false
+    },
+    {
+      "manager": "ross",
+      "round": 11,
+      "pick": 121,
+      "slot": 1,
+      "player": "Rams",
+      "position": "DEF",
+      "nflTeam": "LAR",
+      "keeper": false
+    },
+    {
+      "manager": "greg",
+      "round": 11,
+      "pick": 122,
+      "slot": 2,
+      "player": "Travis Kelce",
+      "position": "TE",
+      "nflTeam": "KC",
+      "keeper": false
+    },
+    {
+      "manager": "patrick",
+      "round": 11,
+      "pick": 123,
+      "slot": 3,
+      "player": "Ka'imi Fairbairn",
+      "position": "K",
+      "nflTeam": "Hou",
+      "keeper": false
+    },
+    {
+      "manager": "rob",
+      "round": 11,
+      "pick": 124,
+      "slot": 4,
+      "player": "Romeo Doubs",
+      "position": "WR",
+      "nflTeam": "NE",
+      "keeper": false
+    },
+    {
+      "manager": "trey",
+      "round": 11,
+      "pick": 125,
+      "slot": 5,
+      "player": "Eli Heidenreich",
+      "position": "RB",
+      "nflTeam": "Pit",
+      "keeper": false
+    },
+    {
+      "manager": "austin",
+      "round": 11,
+      "pick": 126,
+      "slot": 6,
+      "player": "Jordyn Tyson",
+      "position": "WR",
+      "nflTeam": "NO",
+      "keeper": false
+    },
+    {
+      "manager": "luke",
+      "round": 11,
+      "pick": 127,
+      "slot": 7,
+      "player": "Ja'Kobi Lane",
+      "position": "WR",
+      "nflTeam": "Bal",
+      "keeper": false
+    },
+    {
+      "manager": "damaso",
+      "round": 11,
+      "pick": 128,
+      "slot": 8,
+      "player": "Mike Washington Jr.",
+      "position": "RB",
+      "nflTeam": "LV",
+      "keeper": false
+    },
+    {
+      "manager": "cody",
+      "round": 11,
+      "pick": 129,
+      "slot": 9,
+      "player": "Jakobi Meyers",
+      "position": "WR",
+      "nflTeam": "Jax",
+      "keeper": false
+    },
+    {
+      "manager": "phil",
+      "round": 11,
+      "pick": 130,
+      "slot": 10,
+      "player": "Jason Myers",
+      "position": "K",
+      "nflTeam": "Sea",
+      "keeper": false
+    },
+    {
+      "manager": "tyler",
+      "round": 11,
+      "pick": 131,
+      "slot": 11,
+      "player": "Khalil Shakir",
+      "position": "WR",
+      "nflTeam": "Buf",
+      "keeper": false
+    },
+    {
+      "manager": "zach",
+      "round": 11,
+      "pick": 132,
+      "slot": 12,
+      "player": "Woody Marks",
+      "position": "RB",
+      "nflTeam": "Hou",
+      "keeper": false
+    },
+    {
+      "manager": "zach",
+      "round": 12,
+      "pick": 133,
+      "slot": 1,
+      "player": "Broncos",
+      "position": "DEF",
+      "nflTeam": "Den",
+      "keeper": false
+    },
+    {
+      "manager": "tyler",
+      "round": 12,
+      "pick": 134,
+      "slot": 2,
+      "player": "Tyjae Spears",
+      "position": "RB",
+      "nflTeam": "Ten",
+      "keeper": false
+    },
+    {
+      "manager": "phil",
+      "round": 12,
+      "pick": 135,
+      "slot": 3,
+      "player": "Seahawks",
+      "position": "DEF",
+      "nflTeam": "Sea",
+      "keeper": false
+    },
+    {
+      "manager": "cody",
+      "round": 12,
+      "pick": 136,
+      "slot": 4,
+      "player": "Keaton Mitchell",
+      "position": "RB",
+      "nflTeam": "LAC",
+      "keeper": false
+    },
+    {
+      "manager": "damaso",
+      "round": 12,
+      "pick": 137,
+      "slot": 5,
+      "player": "Tyler Allgeier",
+      "position": "RB",
+      "nflTeam": "Ari",
+      "keeper": false
+    },
+    {
+      "manager": "luke",
+      "round": 12,
+      "pick": 138,
+      "slot": 6,
+      "player": "Bucky Irving",
+      "position": "RB",
+      "nflTeam": "TB",
+      "keeper": true
+    },
+    {
+      "manager": "austin",
+      "round": 12,
+      "pick": 139,
+      "slot": 7,
+      "player": "Eagles",
+      "position": "DEF",
+      "nflTeam": "Phi",
+      "keeper": false
+    },
+    {
+      "manager": "trey",
+      "round": 12,
+      "pick": 140,
+      "slot": 8,
+      "player": "Camden Brown",
+      "position": "WR",
+      "nflTeam": "Dal",
+      "keeper": false
+    },
+    {
+      "manager": "rob",
+      "round": 12,
+      "pick": 141,
+      "slot": 9,
+      "player": "Cameron Dicker",
+      "position": "K",
+      "nflTeam": "LAC",
+      "keeper": false
+    },
+    {
+      "manager": "patrick",
+      "round": 12,
+      "pick": 142,
+      "slot": 10,
+      "player": "Kaelon Black",
+      "position": "RB",
+      "nflTeam": "SF",
+      "keeper": false
+    },
+    {
+      "manager": "greg",
+      "round": 12,
+      "pick": 143,
+      "slot": 11,
+      "player": "Patriots",
+      "position": "DEF",
+      "nflTeam": "NE",
+      "keeper": false
+    },
+    {
+      "manager": "ross",
+      "round": 12,
+      "pick": 144,
+      "slot": 12,
+      "player": "Quinshon Judkins",
+      "position": "RB",
+      "nflTeam": "Cle",
+      "keeper": true
+    },
+    {
+      "manager": "ross",
+      "round": 13,
+      "pick": 145,
+      "slot": 1,
+      "player": "Devin Duvernay",
+      "position": "WR",
+      "nflTeam": "Bal",
+      "keeper": false
+    },
+    {
+      "manager": "greg",
+      "round": 13,
+      "pick": 146,
+      "slot": 2,
+      "player": "Xavier Worthy",
+      "position": "WR",
+      "nflTeam": "KC",
+      "keeper": false
+    },
+    {
+      "manager": "patrick",
+      "round": 13,
+      "pick": 147,
+      "slot": 3,
+      "player": "Baker Mayfield",
+      "position": "QB",
+      "nflTeam": "TB",
+      "keeper": false
+    },
+    {
+      "manager": "rob",
+      "round": 13,
+      "pick": 148,
+      "slot": 4,
+      "player": "Vikings",
+      "position": "DEF",
+      "nflTeam": "Min",
+      "keeper": false
+    },
+    {
+      "manager": "trey",
+      "round": 13,
+      "pick": 149,
+      "slot": 5,
+      "player": "Myles Price",
+      "position": "WR",
+      "nflTeam": "Min",
+      "keeper": false
+    },
+    {
+      "manager": "austin",
+      "round": 13,
+      "pick": 150,
+      "slot": 6,
+      "player": "Jake Ferguson",
+      "position": "TE",
+      "nflTeam": "Dal",
+      "keeper": false
+    },
+    {
+      "manager": "luke",
+      "round": 13,
+      "pick": 151,
+      "slot": 7,
+      "player": "Jonah Coleman",
+      "position": "RB",
+      "nflTeam": "Den",
+      "keeper": false
+    },
+    {
+      "manager": "damaso",
+      "round": 13,
+      "pick": 152,
+      "slot": 8,
+      "player": "Tyler Loop",
+      "position": "K",
+      "nflTeam": "Bal",
+      "keeper": false
+    },
+    {
+      "manager": "cody",
+      "round": 13,
+      "pick": 153,
+      "slot": 9,
+      "player": "Juwan Johnson",
+      "position": "TE",
+      "nflTeam": "NO",
+      "keeper": false
+    },
+    {
+      "manager": "phil",
+      "round": 13,
+      "pick": 154,
+      "slot": 10,
+      "player": "Kyle Williams",
+      "position": "WR",
+      "nflTeam": "NE",
+      "keeper": false
+    },
+    {
+      "manager": "tyler",
+      "round": 13,
+      "pick": 155,
+      "slot": 11,
+      "player": "Ray Davis",
+      "position": "RB",
+      "nflTeam": "Buf",
+      "keeper": false
+    },
+    {
+      "manager": "zach",
+      "round": 13,
+      "pick": 156,
+      "slot": 12,
+      "player": "Deebo Samuel Sr.",
+      "position": "WR",
+      "nflTeam": "SF",
+      "keeper": false
+    },
+    {
+      "manager": "zach",
+      "round": 14,
+      "pick": 157,
+      "slot": 1,
+      "player": "Cam Little",
+      "position": "K",
+      "nflTeam": "Jax",
+      "keeper": false
+    },
+    {
+      "manager": "tyler",
+      "round": 14,
+      "pick": 158,
+      "slot": 2,
+      "player": "Lions",
+      "position": "DEF",
+      "nflTeam": "Det",
+      "keeper": false
+    },
+    {
+      "manager": "phil",
+      "round": 14,
+      "pick": 159,
+      "slot": 3,
+      "player": "De'Von Achane",
+      "position": "RB",
+      "nflTeam": "Mia",
+      "keeper": true
+    },
+    {
+      "manager": "cody",
+      "round": 14,
+      "pick": 160,
+      "slot": 4,
+      "player": "Kyler Murray",
+      "position": "QB",
+      "nflTeam": "Min",
+      "keeper": false
+    },
+    {
+      "manager": "damaso",
+      "round": 14,
+      "pick": 161,
+      "slot": 5,
+      "player": "Chargers",
+      "position": "DEF",
+      "nflTeam": "LAC",
+      "keeper": false
+    },
+    {
+      "manager": "luke",
+      "round": 14,
+      "pick": 162,
+      "slot": 6,
+      "player": "Jalen McMillan",
+      "position": "WR",
+      "nflTeam": "TB",
+      "keeper": false
+    },
+    {
+      "manager": "austin",
+      "round": 14,
+      "pick": 163,
+      "slot": 7,
+      "player": "Brian Robinson Jr.",
+      "position": "RB",
+      "nflTeam": "Atl",
+      "keeper": false
+    },
+    {
+      "manager": "trey",
+      "round": 14,
+      "pick": 164,
+      "slot": 8,
+      "player": "Zach Charbonnet",
+      "position": "RB",
+      "nflTeam": "Sea",
+      "keeper": false
+    },
+    {
+      "manager": "rob",
+      "round": 14,
+      "pick": 165,
+      "slot": 9,
+      "player": "Kyren Williams",
+      "position": "RB",
+      "nflTeam": "LAR",
+      "keeper": true
+    },
+    {
+      "manager": "patrick",
+      "round": 14,
+      "pick": 166,
+      "slot": 10,
+      "player": "Dontayvion Wicks",
+      "position": "WR",
+      "nflTeam": "Phi",
+      "keeper": false
+    },
+    {
+      "manager": "greg",
+      "round": 14,
+      "pick": 167,
+      "slot": 11,
+      "player": "Will Reichard",
+      "position": "K",
+      "nflTeam": "Min",
+      "keeper": false
+    },
+    {
+      "manager": "ross",
+      "round": 14,
+      "pick": 168,
+      "slot": 12,
+      "player": "Zachariah Branch",
+      "position": "WR",
+      "nflTeam": "Atl",
+      "keeper": false
+    },
+    {
+      "manager": "ross",
+      "round": 15,
+      "pick": 169,
+      "slot": 1,
+      "player": "Tyler Shough",
+      "position": "QB",
+      "nflTeam": "NO",
+      "keeper": false
+    },
+    {
+      "manager": "greg",
+      "round": 15,
+      "pick": 170,
+      "slot": 2,
+      "player": "Puka Nacua",
+      "position": "WR",
+      "nflTeam": "LAR",
+      "keeper": true
+    },
+    {
+      "manager": "patrick",
+      "round": 15,
+      "pick": 171,
+      "slot": 3,
+      "player": "Dalton Schultz",
+      "position": "TE",
+      "nflTeam": "Hou",
+      "keeper": false
+    },
+    {
+      "manager": "rob",
+      "round": 15,
+      "pick": 172,
+      "slot": 4,
+      "player": "Alvin Kamara",
+      "position": "RB",
+      "nflTeam": "NO",
+      "keeper": false
+    },
+    {
+      "manager": "trey",
+      "round": 15,
+      "pick": 173,
+      "slot": 5,
+      "player": "Evan McPherson",
+      "position": "K",
+      "nflTeam": "Cin",
+      "keeper": false
+    },
+    {
+      "manager": "austin",
+      "round": 15,
+      "pick": 174,
+      "slot": 6,
+      "player": "Eddy Pineiro",
+      "position": "K",
+      "nflTeam": "SF",
+      "keeper": false
+    },
+    {
+      "manager": "luke",
+      "round": 15,
+      "pick": 175,
+      "slot": 7,
+      "player": "Kayshon Boutte",
+      "position": "WR",
+      "nflTeam": "Hou",
+      "keeper": false
+    },
+    {
+      "manager": "damaso",
+      "round": 15,
+      "pick": 176,
+      "slot": 8,
+      "player": "Jordan Love",
+      "position": "QB",
+      "nflTeam": "GB",
+      "keeper": false
+    },
+    {
+      "manager": "cody",
+      "round": 15,
+      "pick": 177,
+      "slot": 9,
+      "player": "Jaguars",
+      "position": "DEF",
+      "nflTeam": "Jax",
+      "keeper": false
+    },
+    {
+      "manager": "phil",
+      "round": 15,
+      "pick": 178,
+      "slot": 10,
+      "player": "Samaje Perine",
+      "position": "RB",
+      "nflTeam": "Cin",
+      "keeper": false
+    },
+    {
+      "manager": "tyler",
+      "round": 15,
+      "pick": 179,
+      "slot": 11,
+      "player": "Harrison Mevis",
+      "position": "K",
+      "nflTeam": "LAR",
+      "keeper": false
+    },
+    {
+      "manager": "zach",
+      "round": 15,
+      "pick": 180,
+      "slot": 12,
+      "player": "C.J. Stroud",
+      "position": "QB",
+      "nflTeam": "Hou",
+      "keeper": false
+    },
+    {
+      "manager": "zach",
+      "round": 16,
+      "pick": 181,
+      "slot": 1,
+      "player": "Justin Jefferson",
+      "position": "WR",
+      "nflTeam": "Min",
+      "keeper": true
+    },
+    {
+      "manager": "tyler",
+      "round": 16,
+      "pick": 182,
+      "slot": 2,
+      "player": "Braelon Allen",
+      "position": "RB",
+      "nflTeam": "NYJ",
+      "keeper": false
+    },
+    {
+      "manager": "phil",
+      "round": 16,
+      "pick": 183,
+      "slot": 3,
+      "player": "Dylan Sampson",
+      "position": "RB",
+      "nflTeam": "Cle",
+      "keeper": false
+    },
+    {
+      "manager": "cody",
+      "round": 16,
+      "pick": 184,
+      "slot": 4,
+      "player": "Cairo Santos",
+      "position": "K",
+      "nflTeam": "Chi",
+      "keeper": false
+    },
+    {
+      "manager": "damaso",
+      "round": 16,
+      "pick": 185,
+      "slot": 5,
+      "player": "Ja'Marr Chase",
+      "position": "WR",
+      "nflTeam": "Cin",
+      "keeper": true
+    },
+    {
+      "manager": "luke",
+      "round": 16,
+      "pick": 186,
+      "slot": 6,
+      "player": "James Conner",
+      "position": "RB",
+      "nflTeam": "Ari",
+      "keeper": false
+    },
+    {
+      "manager": "austin",
+      "round": 16,
+      "pick": 187,
+      "slot": 7,
+      "player": "Christian McCaffrey",
+      "position": "RB",
+      "nflTeam": "SF",
+      "keeper": true
+    },
+    {
+      "manager": "trey",
+      "round": 16,
+      "pick": 188,
+      "slot": 8,
+      "player": "Steelers",
+      "position": "DEF",
+      "nflTeam": "Pit",
+      "keeper": false
+    },
+    {
+      "manager": "rob",
+      "round": 16,
+      "pick": 189,
+      "slot": 9,
+      "player": "Hunter Henry",
+      "position": "TE",
+      "nflTeam": "NE",
+      "keeper": false
+    },
+    {
+      "manager": "patrick",
+      "round": 16,
+      "pick": 190,
+      "slot": 10,
+      "player": "Rico Dowdle",
+      "position": "RB",
+      "nflTeam": "Pit",
+      "keeper": true
+    },
+    {
+      "manager": "greg",
+      "round": 16,
+      "pick": 191,
+      "slot": 11,
+      "player": "Derrick Henry",
+      "position": "RB",
+      "nflTeam": "Bal",
+      "keeper": true
+    },
+    {
+      "manager": "ross",
+      "round": 16,
+      "pick": 192,
+      "slot": 12,
+      "player": "Jake Bates",
+      "position": "K",
+      "nflTeam": "Det",
+      "keeper": false
+    }
+  ]
+}

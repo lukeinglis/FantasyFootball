@@ -1,0 +1,3359 @@
+{
+  "season": 2026,
+  "asOf": "2026-12-15",
+  "source": "Yahoo Player List screenshots supplied by the commissioner, 15 December 2026: season-total fantasy points, position rank and the fantasy team holding each player. Pages captured reach QB50, RB100, WR150, TE50, and every kicker and defense, which covers the whole rostered pool — all 12 teams resolve to 16 or 17 players. Players outside those ranks are absent rather than estimated. Ranks are as of that date and will move if the scoring period is still open. Rob's 16 derived here match his independently transcribed roster exactly.",
+  "players": [
+    {
+      "player": "Joe Burrow",
+      "position": "QB",
+      "nflTeam": "Cin",
+      "posRank": 1,
+      "fantasyPoints": 718.5,
+      "rosteredBy": "zach"
+    },
+    {
+      "player": "Dak Prescott",
+      "position": "QB",
+      "nflTeam": "Dal",
+      "posRank": 2,
+      "fantasyPoints": 637.33,
+      "rosteredBy": "rob"
+    },
+    {
+      "player": "C.J. Stroud",
+      "position": "QB",
+      "nflTeam": "Hou",
+      "posRank": 3,
+      "fantasyPoints": 615.23,
+      "rosteredBy": "zach"
+    },
+    {
+      "player": "Jared Goff",
+      "position": "QB",
+      "nflTeam": "Det",
+      "posRank": 4,
+      "fantasyPoints": 609.9,
+      "rosteredBy": "trey"
+    },
+    {
+      "player": "Josh Allen",
+      "position": "QB",
+      "nflTeam": "Buf",
+      "posRank": 5,
+      "fantasyPoints": 605.2,
+      "rosteredBy": "trey"
+    },
+    {
+      "player": "Jordan Love",
+      "position": "QB",
+      "nflTeam": "GB",
+      "posRank": 6,
+      "fantasyPoints": 603.63,
+      "rosteredBy": "damaso"
+    },
+    {
+      "player": "Brock Purdy",
+      "position": "QB",
+      "nflTeam": "SF",
+      "posRank": 7,
+      "fantasyPoints": 583.43,
+      "rosteredBy": "cody"
+    },
+    {
+      "player": "Patrick Mahomes",
+      "position": "QB",
+      "nflTeam": "KC",
+      "posRank": 8,
+      "fantasyPoints": 581.4,
+      "rosteredBy": "rob"
+    },
+    {
+      "player": "Bryce Young",
+      "position": "QB",
+      "nflTeam": "Car",
+      "posRank": 9,
+      "fantasyPoints": 573.1,
+      "rosteredBy": "tyler"
+    },
+    {
+      "player": "Kirk Cousins",
+      "position": "QB",
+      "nflTeam": "Min",
+      "posRank": 10,
+      "fantasyPoints": 572.47,
+      "rosteredBy": "austin"
+    },
+    {
+      "player": "Trevor Lawrence",
+      "position": "QB",
+      "nflTeam": "Jax",
+      "posRank": 11,
+      "fantasyPoints": 529.33,
+      "rosteredBy": "luke"
+    },
+    {
+      "player": "Matthew Stafford",
+      "position": "QB",
+      "nflTeam": "LAR",
+      "posRank": 12,
+      "fantasyPoints": 491.83,
+      "rosteredBy": "phil"
+    },
+    {
+      "player": "Cam Ward",
+      "position": "QB",
+      "nflTeam": "Ten",
+      "posRank": 13,
+      "fantasyPoints": 485.43,
+      "rosteredBy": "phil"
+    },
+    {
+      "player": "Tyler Shough",
+      "position": "QB",
+      "nflTeam": "NO",
+      "posRank": 14,
+      "fantasyPoints": 458.83,
+      "rosteredBy": null
+    },
+    {
+      "player": "Jacoby Brissett",
+      "position": "QB",
+      "nflTeam": "Bal",
+      "posRank": 15,
+      "fantasyPoints": 450.2,
+      "rosteredBy": "greg"
+    },
+    {
+      "player": "Bo Nix",
+      "position": "QB",
+      "nflTeam": "Den",
+      "posRank": 16,
+      "fantasyPoints": 445.73,
+      "rosteredBy": "ross"
+    },
+    {
+      "player": "Caleb Williams",
+      "position": "QB",
+      "nflTeam": "Chi",
+      "posRank": 17,
+      "fantasyPoints": 439.93,
+      "rosteredBy": "ross"
+    },
+    {
+      "player": "Geno Smith",
+      "position": "QB",
+      "nflTeam": "NYJ",
+      "posRank": 18,
+      "fantasyPoints": 437.43,
+      "rosteredBy": "patrick"
+    },
+    {
+      "player": "Drake Maye",
+      "position": "QB",
+      "nflTeam": "NE",
+      "posRank": 19,
+      "fantasyPoints": 403.83,
+      "rosteredBy": "patrick"
+    },
+    {
+      "player": "Deshaun Watson",
+      "position": "QB",
+      "nflTeam": "Cle",
+      "posRank": 20,
+      "fantasyPoints": 399.9,
+      "rosteredBy": null
+    },
+    {
+      "player": "Jayden Daniels",
+      "position": "QB",
+      "nflTeam": "Was",
+      "posRank": 21,
+      "fantasyPoints": 396.73,
+      "rosteredBy": "greg"
+    },
+    {
+      "player": "Justin Herbert",
+      "position": "QB",
+      "nflTeam": "LAC",
+      "posRank": 22,
+      "fantasyPoints": 360.03,
+      "rosteredBy": "patrick"
+    },
+    {
+      "player": "Aaron Rodgers",
+      "position": "QB",
+      "nflTeam": "Pit",
+      "posRank": 23,
+      "fantasyPoints": 354.0,
+      "rosteredBy": null
+    },
+    {
+      "player": "Baker Mayfield",
+      "position": "QB",
+      "nflTeam": "TB",
+      "posRank": 24,
+      "fantasyPoints": 331.57,
+      "rosteredBy": null
+    },
+    {
+      "player": "Sam Darnold",
+      "position": "QB",
+      "nflTeam": "Sea",
+      "posRank": 25,
+      "fantasyPoints": 322.93,
+      "rosteredBy": "cody"
+    },
+    {
+      "player": "Michael Penix Jr.",
+      "position": "QB",
+      "nflTeam": "Atl",
+      "posRank": 26,
+      "fantasyPoints": 271.6,
+      "rosteredBy": null
+    },
+    {
+      "player": "Daniel Jones",
+      "position": "QB",
+      "nflTeam": "Atl",
+      "posRank": 27,
+      "fantasyPoints": 263.9,
+      "rosteredBy": null
+    },
+    {
+      "player": "J.J. McCarthy",
+      "position": "QB",
+      "nflTeam": "NYG",
+      "posRank": 28,
+      "fantasyPoints": 240.03,
+      "rosteredBy": "damaso"
+    },
+    {
+      "player": "Malik Willis",
+      "position": "QB",
+      "nflTeam": "Mia",
+      "posRank": 29,
+      "fantasyPoints": 227.77,
+      "rosteredBy": null
+    },
+    {
+      "player": "Jameis Winston",
+      "position": "QB",
+      "nflTeam": "NYG",
+      "posRank": 30,
+      "fantasyPoints": 199.83,
+      "rosteredBy": null
+    },
+    {
+      "player": "Jalen Hurts",
+      "position": "QB",
+      "nflTeam": "Phi",
+      "posRank": 31,
+      "fantasyPoints": 173.9,
+      "rosteredBy": null
+    },
+    {
+      "player": "Kyler Murray",
+      "position": "QB",
+      "nflTeam": "Min",
+      "posRank": 32,
+      "fantasyPoints": 172.33,
+      "rosteredBy": null
+    },
+    {
+      "player": "Lamar Jackson",
+      "position": "QB",
+      "nflTeam": "Bal",
+      "posRank": 33,
+      "fantasyPoints": 169.37,
+      "rosteredBy": "austin"
+    },
+    {
+      "player": "Joe Milton",
+      "position": "QB",
+      "nflTeam": "Phi",
+      "posRank": 34,
+      "fantasyPoints": 150.57,
+      "rosteredBy": "patrick"
+    },
+    {
+      "player": "Kyle McCord",
+      "position": "QB",
+      "nflTeam": "Mia",
+      "posRank": 35,
+      "fantasyPoints": 146.77,
+      "rosteredBy": null
+    },
+    {
+      "player": "Drew Lock",
+      "position": "QB",
+      "nflTeam": "Sea",
+      "posRank": 36,
+      "fantasyPoints": 139.2,
+      "rosteredBy": null
+    },
+    {
+      "player": "Fernando Mendoza",
+      "position": "QB",
+      "nflTeam": "LV",
+      "posRank": 37,
+      "fantasyPoints": 135.8,
+      "rosteredBy": null
+    },
+    {
+      "player": "Shedeur Sanders",
+      "position": "QB",
+      "nflTeam": "Cle",
+      "posRank": 38,
+      "fantasyPoints": 135.63,
+      "rosteredBy": "luke"
+    },
+    {
+      "player": "Tyler Huntley",
+      "position": "QB",
+      "nflTeam": "Bal",
+      "posRank": 39,
+      "fantasyPoints": 128.07,
+      "rosteredBy": null
+    },
+    {
+      "player": "Tommy DeVito",
+      "position": "QB",
+      "nflTeam": "NE",
+      "posRank": 40,
+      "fantasyPoints": 116.57,
+      "rosteredBy": null
+    },
+    {
+      "player": "Marcus Mariota",
+      "position": "QB",
+      "nflTeam": "Was",
+      "posRank": 41,
+      "fantasyPoints": 108.17,
+      "rosteredBy": null
+    },
+    {
+      "player": "Tanner McKee",
+      "position": "QB",
+      "nflTeam": "Phi",
+      "posRank": 42,
+      "fantasyPoints": 94.77,
+      "rosteredBy": null
+    },
+    {
+      "player": "Spencer Rattler",
+      "position": "QB",
+      "nflTeam": "NO",
+      "posRank": 43,
+      "fantasyPoints": 92.7,
+      "rosteredBy": null
+    },
+    {
+      "player": "Anthony Richardson Sr.",
+      "position": "QB",
+      "nflTeam": "Ind",
+      "posRank": 44,
+      "fantasyPoints": 90.93,
+      "rosteredBy": null
+    },
+    {
+      "player": "Jalon Daniels",
+      "position": "QB",
+      "nflTeam": "TB",
+      "posRank": 45,
+      "fantasyPoints": 90.4,
+      "rosteredBy": null
+    },
+    {
+      "player": "Mason Rudolph",
+      "position": "QB",
+      "nflTeam": "Pit",
+      "posRank": 46,
+      "fantasyPoints": 81.87,
+      "rosteredBy": null
+    },
+    {
+      "player": "Kedon Slovis",
+      "position": "QB",
+      "nflTeam": "Ari",
+      "posRank": 47,
+      "fantasyPoints": 69.53,
+      "rosteredBy": null
+    },
+    {
+      "player": "Andy Dalton",
+      "position": "QB",
+      "nflTeam": "Atl",
+      "posRank": 48,
+      "fantasyPoints": 67.33,
+      "rosteredBy": null
+    },
+    {
+      "player": "Gardner Minshew II",
+      "position": "QB",
+      "nflTeam": "Ari",
+      "posRank": 49,
+      "fantasyPoints": 61.5,
+      "rosteredBy": null
+    },
+    {
+      "player": "Carson Wentz",
+      "position": "QB",
+      "nflTeam": "Min",
+      "posRank": 50,
+      "fantasyPoints": 59.73,
+      "rosteredBy": null
+    },
+    {
+      "player": "Jahmyr Gibbs",
+      "position": "RB",
+      "nflTeam": "Det",
+      "posRank": 1,
+      "fantasyPoints": 602.9,
+      "rosteredBy": "tyler"
+    },
+    {
+      "player": "Chuba Hubbard",
+      "position": "RB",
+      "nflTeam": "Car",
+      "posRank": 2,
+      "fantasyPoints": 501.0,
+      "rosteredBy": "greg"
+    },
+    {
+      "player": "James Cook III",
+      "position": "RB",
+      "nflTeam": "Buf",
+      "posRank": 3,
+      "fantasyPoints": 462.8,
+      "rosteredBy": "patrick"
+    },
+    {
+      "player": "Bijan Robinson",
+      "position": "RB",
+      "nflTeam": "Atl",
+      "posRank": 4,
+      "fantasyPoints": 431.1,
+      "rosteredBy": "austin"
+    },
+    {
+      "player": "Bucky Irving",
+      "position": "RB",
+      "nflTeam": "TB",
+      "posRank": 5,
+      "fantasyPoints": 421.9,
+      "rosteredBy": "luke"
+    },
+    {
+      "player": "Kenneth Walker III",
+      "position": "RB",
+      "nflTeam": "KC",
+      "posRank": 6,
+      "fantasyPoints": 394.9,
+      "rosteredBy": "luke"
+    },
+    {
+      "player": "Javonte Williams",
+      "position": "RB",
+      "nflTeam": "Dal",
+      "posRank": 7,
+      "fantasyPoints": 387.8,
+      "rosteredBy": "damaso"
+    },
+    {
+      "player": "Christian McCaffrey",
+      "position": "RB",
+      "nflTeam": "SF",
+      "posRank": 8,
+      "fantasyPoints": 380.2,
+      "rosteredBy": "austin"
+    },
+    {
+      "player": "Jonathan Taylor",
+      "position": "RB",
+      "nflTeam": "Ind",
+      "posRank": 9,
+      "fantasyPoints": 369.0,
+      "rosteredBy": "ross"
+    },
+    {
+      "player": "Tony Pollard",
+      "position": "RB",
+      "nflTeam": "Ten",
+      "posRank": 10,
+      "fantasyPoints": 361.1,
+      "rosteredBy": "damaso"
+    },
+    {
+      "player": "Derrick Henry",
+      "position": "RB",
+      "nflTeam": "Bal",
+      "posRank": 11,
+      "fantasyPoints": 335.5,
+      "rosteredBy": "greg"
+    },
+    {
+      "player": "Jaylen Warren",
+      "position": "RB",
+      "nflTeam": "Pit",
+      "posRank": 12,
+      "fantasyPoints": 314.5,
+      "rosteredBy": "phil"
+    },
+    {
+      "player": "D'Andre Swift",
+      "position": "RB",
+      "nflTeam": "Chi",
+      "posRank": 13,
+      "fantasyPoints": 302.9,
+      "rosteredBy": "trey"
+    },
+    {
+      "player": "Ashton Jeanty",
+      "position": "RB",
+      "nflTeam": "LV",
+      "posRank": 14,
+      "fantasyPoints": 297.03,
+      "rosteredBy": "damaso"
+    },
+    {
+      "player": "Braelon Corum",
+      "position": "RB",
+      "nflTeam": "LAR",
+      "posRank": 15,
+      "fantasyPoints": 291.6,
+      "rosteredBy": "trey"
+    },
+    {
+      "player": "Emmett Johnson",
+      "position": "RB",
+      "nflTeam": "KC",
+      "posRank": 16,
+      "fantasyPoints": 288.7,
+      "rosteredBy": "austin"
+    },
+    {
+      "player": "Bhayshul Tuten",
+      "position": "RB",
+      "nflTeam": "Jax",
+      "posRank": 17,
+      "fantasyPoints": 268.7,
+      "rosteredBy": "tyler"
+    },
+    {
+      "player": "Rhamondre Stevenson",
+      "position": "RB",
+      "nflTeam": "NE",
+      "posRank": 18,
+      "fantasyPoints": 268.3,
+      "rosteredBy": "tyler"
+    },
+    {
+      "player": "Kyren Williams",
+      "position": "RB",
+      "nflTeam": "LAR",
+      "posRank": 19,
+      "fantasyPoints": 267.3,
+      "rosteredBy": "rob"
+    },
+    {
+      "player": "Braelon Allen",
+      "position": "RB",
+      "nflTeam": "NYJ",
+      "posRank": 20,
+      "fantasyPoints": 253.2,
+      "rosteredBy": null
+    },
+    {
+      "player": "Omarion Hampton",
+      "position": "RB",
+      "nflTeam": "LAC",
+      "posRank": 21,
+      "fantasyPoints": 249.7,
+      "rosteredBy": "rob"
+    },
+    {
+      "player": "Chase Brown",
+      "position": "RB",
+      "nflTeam": "Cin",
+      "posRank": 22,
+      "fantasyPoints": 249.6,
+      "rosteredBy": "phil"
+    },
+    {
+      "player": "Aaron Jones Sr.",
+      "position": "RB",
+      "nflTeam": "Min",
+      "posRank": 23,
+      "fantasyPoints": 249.2,
+      "rosteredBy": "ross"
+    },
+    {
+      "player": "Ollie Gordon II",
+      "position": "RB",
+      "nflTeam": "Mia",
+      "posRank": 24,
+      "fantasyPoints": 230.2,
+      "rosteredBy": "luke"
+    },
+    {
+      "player": "Tyler Allgeier",
+      "position": "RB",
+      "nflTeam": "Ari",
+      "posRank": 25,
+      "fantasyPoints": 228.3,
+      "rosteredBy": "phil"
+    },
+    {
+      "player": "Seth McGowan",
+      "position": "RB",
+      "nflTeam": "Ind",
+      "posRank": 26,
+      "fantasyPoints": 211.9,
+      "rosteredBy": null
+    },
+    {
+      "player": "Jonah Coleman",
+      "position": "RB",
+      "nflTeam": "Den",
+      "posRank": 27,
+      "fantasyPoints": 211.9,
+      "rosteredBy": "luke"
+    },
+    {
+      "player": "Cam Skattebo",
+      "position": "RB",
+      "nflTeam": "NYG",
+      "posRank": 28,
+      "fantasyPoints": 203.9,
+      "rosteredBy": "ross"
+    },
+    {
+      "player": "Quinshon Judkins",
+      "position": "RB",
+      "nflTeam": "Cle",
+      "posRank": 29,
+      "fantasyPoints": 202.2,
+      "rosteredBy": "ross"
+    },
+    {
+      "player": "Woody Marks",
+      "position": "RB",
+      "nflTeam": "Hou",
+      "posRank": 30,
+      "fantasyPoints": 189.1,
+      "rosteredBy": "zach"
+    },
+    {
+      "player": "Kyle Monangai",
+      "position": "RB",
+      "nflTeam": "Chi",
+      "posRank": 31,
+      "fantasyPoints": 175.5,
+      "rosteredBy": "luke"
+    },
+    {
+      "player": "Corey Kiner",
+      "position": "RB",
+      "nflTeam": "NE",
+      "posRank": 32,
+      "fantasyPoints": 174.4,
+      "rosteredBy": null
+    },
+    {
+      "player": "Jaylen Wright",
+      "position": "RB",
+      "nflTeam": "Mia",
+      "posRank": 33,
+      "fantasyPoints": 174.3,
+      "rosteredBy": "rob"
+    },
+    {
+      "player": "Jacory Croskey-Merritt",
+      "position": "RB",
+      "nflTeam": "Was",
+      "posRank": 34,
+      "fantasyPoints": 174.1,
+      "rosteredBy": "phil"
+    },
+    {
+      "player": "Emanuel Wilson",
+      "position": "RB",
+      "nflTeam": "Sea",
+      "posRank": 35,
+      "fantasyPoints": 170.7,
+      "rosteredBy": "cody"
+    },
+    {
+      "player": "Saquon Barkley",
+      "position": "RB",
+      "nflTeam": "Phi",
+      "posRank": 36,
+      "fantasyPoints": 169.8,
+      "rosteredBy": "zach"
+    },
+    {
+      "player": "Breece Hall",
+      "position": "RB",
+      "nflTeam": "NYJ",
+      "posRank": 37,
+      "fantasyPoints": 168.4,
+      "rosteredBy": "trey"
+    },
+    {
+      "player": "Kenny Gainwell",
+      "position": "RB",
+      "nflTeam": "TB",
+      "posRank": 38,
+      "fantasyPoints": 167.4,
+      "rosteredBy": "phil"
+    },
+    {
+      "player": "Rachaad White",
+      "position": "RB",
+      "nflTeam": "Was",
+      "posRank": 39,
+      "fantasyPoints": 165.0,
+      "rosteredBy": null
+    },
+    {
+      "player": "Dylan Laube",
+      "position": "RB",
+      "nflTeam": "LV",
+      "posRank": 40,
+      "fantasyPoints": 161.1,
+      "rosteredBy": null
+    },
+    {
+      "player": "Justice Hill",
+      "position": "RB",
+      "nflTeam": "Bal",
+      "posRank": 41,
+      "fantasyPoints": 151.9,
+      "rosteredBy": "cody"
+    },
+    {
+      "player": "RJ Harvey",
+      "position": "RB",
+      "nflTeam": "Den",
+      "posRank": 42,
+      "fantasyPoints": 142.6,
+      "rosteredBy": "austin"
+    },
+    {
+      "player": "Travis Etienne Jr.",
+      "position": "RB",
+      "nflTeam": "NO",
+      "posRank": 43,
+      "fantasyPoints": 142.1,
+      "rosteredBy": "rob"
+    },
+    {
+      "player": "Samaje Perine",
+      "position": "RB",
+      "nflTeam": "Cin",
+      "posRank": 44,
+      "fantasyPoints": 138.4,
+      "rosteredBy": "cody"
+    },
+    {
+      "player": "Zach Charbonnet",
+      "position": "RB",
+      "nflTeam": "Sea",
+      "posRank": 45,
+      "fantasyPoints": 137.3,
+      "rosteredBy": "trey"
+    },
+    {
+      "player": "Ameer Abdullah",
+      "position": "RB",
+      "nflTeam": "Jax",
+      "posRank": 46,
+      "fantasyPoints": 135.9,
+      "rosteredBy": "tyler"
+    },
+    {
+      "player": "David Montgomery",
+      "position": "RB",
+      "nflTeam": "Hou",
+      "posRank": 47,
+      "fantasyPoints": 134.7,
+      "rosteredBy": "zach"
+    },
+    {
+      "player": "Keaton Mitchell",
+      "position": "RB",
+      "nflTeam": "LAC",
+      "posRank": 48,
+      "fantasyPoints": 132.5,
+      "rosteredBy": null
+    },
+    {
+      "player": "Anthony Tyus III",
+      "position": "RB",
+      "nflTeam": "Car",
+      "posRank": 49,
+      "fantasyPoints": 129.5,
+      "rosteredBy": null
+    },
+    {
+      "player": "Kaelon Black",
+      "position": "RB",
+      "nflTeam": "SF",
+      "posRank": 50,
+      "fantasyPoints": 129.0,
+      "rosteredBy": "patrick"
+    },
+    {
+      "player": "Alvin Kamara",
+      "position": "RB",
+      "nflTeam": "NO",
+      "posRank": 51,
+      "fantasyPoints": 128.1,
+      "rosteredBy": "rob"
+    },
+    {
+      "player": "Jordan Mason",
+      "position": "RB",
+      "nflTeam": "Min",
+      "posRank": 52,
+      "fantasyPoints": 128.0,
+      "rosteredBy": "zach"
+    },
+    {
+      "player": "J.K. Dobbins",
+      "position": "RB",
+      "nflTeam": "Jax",
+      "posRank": 53,
+      "fantasyPoints": 127.2,
+      "rosteredBy": "ross"
+    },
+    {
+      "player": "Chris Rodriguez Jr.",
+      "position": "RB",
+      "nflTeam": "Jax",
+      "posRank": 54,
+      "fantasyPoints": 126.0,
+      "rosteredBy": "zach"
+    },
+    {
+      "player": "Kimani Vidal",
+      "position": "RB",
+      "nflTeam": "LAC",
+      "posRank": 55,
+      "fantasyPoints": 119.1,
+      "rosteredBy": null
+    },
+    {
+      "player": "Raheim Sanders",
+      "position": "RB",
+      "nflTeam": "Cle",
+      "posRank": 56,
+      "fantasyPoints": 114.5,
+      "rosteredBy": null
+    },
+    {
+      "player": "Khalil Herbert",
+      "position": "RB",
+      "nflTeam": "Atl",
+      "posRank": 57,
+      "fantasyPoints": 112.4,
+      "rosteredBy": null
+    },
+    {
+      "player": "Ray Davis",
+      "position": "RB",
+      "nflTeam": "Buf",
+      "posRank": 58,
+      "fantasyPoints": 111.4,
+      "rosteredBy": null
+    },
+    {
+      "player": "Josh Jacobs",
+      "position": "RB",
+      "nflTeam": "GB",
+      "posRank": 59,
+      "fantasyPoints": 109.1,
+      "rosteredBy": "greg"
+    },
+    {
+      "player": "Rico Dowdle",
+      "position": "RB",
+      "nflTeam": "Pit",
+      "posRank": 60,
+      "fantasyPoints": 106.1,
+      "rosteredBy": "patrick"
+    },
+    {
+      "player": "Mike Washington Jr.",
+      "position": "RB",
+      "nflTeam": "LV",
+      "posRank": 61,
+      "fantasyPoints": 105.7,
+      "rosteredBy": "damaso"
+    },
+    {
+      "player": "Dylan Sampson",
+      "position": "RB",
+      "nflTeam": "Cle",
+      "posRank": 62,
+      "fantasyPoints": 103.7,
+      "rosteredBy": "tyler"
+    },
+    {
+      "player": "Brian Robinson Jr.",
+      "position": "RB",
+      "nflTeam": "Atl",
+      "posRank": 63,
+      "fantasyPoints": 98.9,
+      "rosteredBy": null
+    },
+    {
+      "player": "Trevor Etienne",
+      "position": "RB",
+      "nflTeam": "Car",
+      "posRank": 64,
+      "fantasyPoints": 98.8,
+      "rosteredBy": null
+    },
+    {
+      "player": "Austin Ekeler",
+      "position": "RB",
+      "nflTeam": "Was",
+      "posRank": 65,
+      "fantasyPoints": 98.7,
+      "rosteredBy": null
+    },
+    {
+      "player": "Jordan James",
+      "position": "RB",
+      "nflTeam": "SF",
+      "posRank": 66,
+      "fantasyPoints": 92.7,
+      "rosteredBy": null
+    },
+    {
+      "player": "MarShawn Lloyd",
+      "position": "RB",
+      "nflTeam": "GB",
+      "posRank": 67,
+      "fantasyPoints": 92.3,
+      "rosteredBy": "phil"
+    },
+    {
+      "player": "Jeremiah Love",
+      "position": "RB",
+      "nflTeam": "Ari",
+      "posRank": 68,
+      "fantasyPoints": 91.4,
+      "rosteredBy": "luke"
+    },
+    {
+      "player": "Devin Singletary",
+      "position": "RB",
+      "nflTeam": "NYG",
+      "posRank": 69,
+      "fantasyPoints": 89.8,
+      "rosteredBy": "ross"
+    },
+    {
+      "player": "Tyler Goodson",
+      "position": "RB",
+      "nflTeam": "Dal",
+      "posRank": 70,
+      "fantasyPoints": 89.4,
+      "rosteredBy": null
+    },
+    {
+      "player": "Jadarian Price",
+      "position": "RB",
+      "nflTeam": "Sea",
+      "posRank": 71,
+      "fantasyPoints": 89.1,
+      "rosteredBy": "cody"
+    },
+    {
+      "player": "Audric Estime",
+      "position": "RB",
+      "nflTeam": "NO",
+      "posRank": 72,
+      "fantasyPoints": 84.5,
+      "rosteredBy": null
+    },
+    {
+      "player": "Sean Tucker",
+      "position": "RB",
+      "nflTeam": "TB",
+      "posRank": 73,
+      "fantasyPoints": 81.2,
+      "rosteredBy": null
+    },
+    {
+      "player": "Kendre Miller",
+      "position": "RB",
+      "nflTeam": "Dal",
+      "posRank": 74,
+      "fantasyPoints": 81.0,
+      "rosteredBy": null
+    },
+    {
+      "player": "Will Shipley",
+      "position": "RB",
+      "nflTeam": "Phi",
+      "posRank": 75,
+      "fantasyPoints": 80.7,
+      "rosteredBy": null
+    },
+    {
+      "player": "Jacob Saylors",
+      "position": "RB",
+      "nflTeam": "Det",
+      "posRank": 76,
+      "fantasyPoints": 80.5,
+      "rosteredBy": null
+    },
+    {
+      "player": "Sione Vaki",
+      "position": "RB",
+      "nflTeam": "Det",
+      "posRank": 77,
+      "fantasyPoints": 79.8,
+      "rosteredBy": "luke"
+    },
+    {
+      "player": "George Holani",
+      "position": "RB",
+      "nflTeam": "Sea",
+      "posRank": 78,
+      "fantasyPoints": 79.4,
+      "rosteredBy": null
+    },
+    {
+      "player": "Kene Nwangwu",
+      "position": "RB",
+      "nflTeam": "NYJ",
+      "posRank": 79,
+      "fantasyPoints": 75.1,
+      "rosteredBy": null
+    },
+    {
+      "player": "Ronnie Rivers",
+      "position": "RB",
+      "nflTeam": "LAR",
+      "posRank": 80,
+      "fantasyPoints": 73.1,
+      "rosteredBy": null
+    },
+    {
+      "player": "Tyrone Tracy Jr.",
+      "position": "RB",
+      "nflTeam": "NYG",
+      "posRank": 81,
+      "fantasyPoints": 71.6,
+      "rosteredBy": null
+    },
+    {
+      "player": "Kaleb Johnson",
+      "position": "RB",
+      "nflTeam": "GB",
+      "posRank": 82,
+      "fantasyPoints": 70.5,
+      "rosteredBy": null
+    },
+    {
+      "player": "Tyler Badie",
+      "position": "RB",
+      "nflTeam": "Den",
+      "posRank": 83,
+      "fantasyPoints": 70.5,
+      "rosteredBy": null
+    },
+    {
+      "player": "Max Hurleman",
+      "position": "RB",
+      "nflTeam": "Pit",
+      "posRank": 84,
+      "fantasyPoints": 68.2,
+      "rosteredBy": "ross"
+    },
+    {
+      "player": "Ty Johnson",
+      "position": "RB",
+      "nflTeam": "Buf",
+      "posRank": 85,
+      "fantasyPoints": 65.7,
+      "rosteredBy": null
+    },
+    {
+      "player": "Isaiah Davis",
+      "position": "RB",
+      "nflTeam": "NYJ",
+      "posRank": 86,
+      "fantasyPoints": 64.6,
+      "rosteredBy": null
+    },
+    {
+      "player": "Bam Knight",
+      "position": "RB",
+      "nflTeam": "Ari",
+      "posRank": 87,
+      "fantasyPoints": 61.9,
+      "rosteredBy": null
+    },
+    {
+      "player": "TreVeyon Henderson",
+      "position": "RB",
+      "nflTeam": "NE",
+      "posRank": 88,
+      "fantasyPoints": 59.8,
+      "rosteredBy": "greg"
+    },
+    {
+      "player": "Rasheen Ali",
+      "position": "RB",
+      "nflTeam": "Bal",
+      "posRank": 89,
+      "fantasyPoints": 57.3,
+      "rosteredBy": null
+    },
+    {
+      "player": "Dameon Pierce",
+      "position": "RB",
+      "nflTeam": "Chi",
+      "posRank": 90,
+      "fantasyPoints": 54.6,
+      "rosteredBy": null
+    },
+    {
+      "player": "Julius Chestnut",
+      "position": "RB",
+      "nflTeam": "Ten",
+      "posRank": 91,
+      "fantasyPoints": 52.2,
+      "rosteredBy": null
+    },
+    {
+      "player": "Jaydon Blue",
+      "position": "RB",
+      "nflTeam": "Phi",
+      "posRank": 92,
+      "fantasyPoints": 49.0,
+      "rosteredBy": null
+    },
+    {
+      "player": "Roschon Johnson",
+      "position": "RB",
+      "nflTeam": "Chi",
+      "posRank": 93,
+      "fantasyPoints": 48.4,
+      "rosteredBy": null
+    },
+    {
+      "player": "Jaleel McLaughlin",
+      "position": "RB",
+      "nflTeam": "LAC",
+      "posRank": 94,
+      "fantasyPoints": 45.8,
+      "rosteredBy": null
+    },
+    {
+      "player": "Kaytron Allen",
+      "position": "RB",
+      "nflTeam": "Mia",
+      "posRank": 95,
+      "fantasyPoints": 45.3,
+      "rosteredBy": null
+    },
+    {
+      "player": "Tyjae Spears",
+      "position": "RB",
+      "nflTeam": "Ten",
+      "posRank": 96,
+      "fantasyPoints": 41.9,
+      "rosteredBy": null
+    },
+    {
+      "player": "De'Von Achane",
+      "position": "RB",
+      "nflTeam": "Mia",
+      "posRank": 97,
+      "fantasyPoints": 41.6,
+      "rosteredBy": null
+    },
+    {
+      "player": "Kyle Juszczyk",
+      "position": "RB",
+      "nflTeam": "SF",
+      "posRank": 98,
+      "fantasyPoints": 41.4,
+      "rosteredBy": null
+    },
+    {
+      "player": "Chris Brooks",
+      "position": "RB",
+      "nflTeam": "GB",
+      "posRank": 99,
+      "fantasyPoints": 40.2,
+      "rosteredBy": null
+    },
+    {
+      "player": "Lan Larison",
+      "position": "RB",
+      "nflTeam": "NE",
+      "posRank": 100,
+      "fantasyPoints": 39.3,
+      "rosteredBy": null
+    },
+    {
+      "player": "Jaxon Smith-Njigba",
+      "position": "WR",
+      "nflTeam": "Sea",
+      "posRank": 1,
+      "fantasyPoints": 439.63,
+      "rosteredBy": "ross"
+    },
+    {
+      "player": "CeeDee Lamb",
+      "position": "WR",
+      "nflTeam": "Dal",
+      "posRank": 2,
+      "fantasyPoints": 354.5,
+      "rosteredBy": "cody"
+    },
+    {
+      "player": "Ja'Marr Chase",
+      "position": "WR",
+      "nflTeam": "Cin",
+      "posRank": 3,
+      "fantasyPoints": 298.6,
+      "rosteredBy": "damaso"
+    },
+    {
+      "player": "Amon-Ra St. Brown",
+      "position": "WR",
+      "nflTeam": "Det",
+      "posRank": 4,
+      "fantasyPoints": 291.6,
+      "rosteredBy": "greg"
+    },
+    {
+      "player": "Christian Watson",
+      "position": "WR",
+      "nflTeam": "GB",
+      "posRank": 5,
+      "fantasyPoints": 287.2,
+      "rosteredBy": "tyler"
+    },
+    {
+      "player": "Matthew Golden",
+      "position": "WR",
+      "nflTeam": "GB",
+      "posRank": 6,
+      "fantasyPoints": 286.3,
+      "rosteredBy": "patrick"
+    },
+    {
+      "player": "Dohnte Meyers",
+      "position": "WR",
+      "nflTeam": "Cin",
+      "posRank": 7,
+      "fantasyPoints": 276.7,
+      "rosteredBy": "tyler"
+    },
+    {
+      "player": "Chris Olave",
+      "position": "WR",
+      "nflTeam": "NO",
+      "posRank": 8,
+      "fantasyPoints": 276.0,
+      "rosteredBy": "cody"
+    },
+    {
+      "player": "Chimere Dike",
+      "position": "WR",
+      "nflTeam": "Ten",
+      "posRank": 9,
+      "fantasyPoints": 272.2,
+      "rosteredBy": "ross"
+    },
+    {
+      "player": "Drake London",
+      "position": "WR",
+      "nflTeam": "Atl",
+      "posRank": 10,
+      "fantasyPoints": 255.7,
+      "rosteredBy": "patrick"
+    },
+    {
+      "player": "Myles Price",
+      "position": "WR",
+      "nflTeam": "Min",
+      "posRank": 11,
+      "fantasyPoints": 251.7,
+      "rosteredBy": "trey"
+    },
+    {
+      "player": "Zay Flowers",
+      "position": "WR",
+      "nflTeam": "Bal",
+      "posRank": 12,
+      "fantasyPoints": 251.1,
+      "rosteredBy": "patrick"
+    },
+    {
+      "player": "Malik Nabers",
+      "position": "WR",
+      "nflTeam": "NYG",
+      "posRank": 13,
+      "fantasyPoints": 225.7,
+      "rosteredBy": "luke"
+    },
+    {
+      "player": "Tetairoa McMillan",
+      "position": "WR",
+      "nflTeam": "Car",
+      "posRank": 14,
+      "fantasyPoints": 224.3,
+      "rosteredBy": "phil"
+    },
+    {
+      "player": "Tee Higgins",
+      "position": "WR",
+      "nflTeam": "Cin",
+      "posRank": 15,
+      "fantasyPoints": 221.3,
+      "rosteredBy": "phil"
+    },
+    {
+      "player": "George Pickens",
+      "position": "WR",
+      "nflTeam": "Dal",
+      "posRank": 16,
+      "fantasyPoints": 219.1,
+      "rosteredBy": "tyler"
+    },
+    {
+      "player": "Justin Jefferson",
+      "position": "WR",
+      "nflTeam": "Min",
+      "posRank": 17,
+      "fantasyPoints": 217.9,
+      "rosteredBy": "zach"
+    },
+    {
+      "player": "Puka Nacua",
+      "position": "WR",
+      "nflTeam": "LAR",
+      "posRank": 18,
+      "fantasyPoints": 207.1,
+      "rosteredBy": "greg"
+    },
+    {
+      "player": "Carnell Tate",
+      "position": "WR",
+      "nflTeam": "Ten",
+      "posRank": 19,
+      "fantasyPoints": 207.1,
+      "rosteredBy": "ross"
+    },
+    {
+      "player": "Jameson Williams",
+      "position": "WR",
+      "nflTeam": "Det",
+      "posRank": 20,
+      "fantasyPoints": 204.9,
+      "rosteredBy": "cody"
+    },
+    {
+      "player": "KaVontae Turpin",
+      "position": "WR",
+      "nflTeam": "Dal",
+      "posRank": 21,
+      "fantasyPoints": 193.5,
+      "rosteredBy": "trey"
+    },
+    {
+      "player": "Parker Washington",
+      "position": "WR",
+      "nflTeam": "Jax",
+      "posRank": 22,
+      "fantasyPoints": 192.0,
+      "rosteredBy": "patrick"
+    },
+    {
+      "player": "Nico Collins",
+      "position": "WR",
+      "nflTeam": "Hou",
+      "posRank": 23,
+      "fantasyPoints": 187.8,
+      "rosteredBy": "rob"
+    },
+    {
+      "player": "Garrett Wilson",
+      "position": "WR",
+      "nflTeam": "NYJ",
+      "posRank": 24,
+      "fantasyPoints": 187.2,
+      "rosteredBy": "greg"
+    },
+    {
+      "player": "Luther Burden III",
+      "position": "WR",
+      "nflTeam": "Chi",
+      "posRank": 25,
+      "fantasyPoints": 184.7,
+      "rosteredBy": "austin"
+    },
+    {
+      "player": "Rashid Shaheed",
+      "position": "WR",
+      "nflTeam": "Sea",
+      "posRank": 26,
+      "fantasyPoints": 182.4,
+      "rosteredBy": "luke"
+    },
+    {
+      "player": "Rome Odunze",
+      "position": "WR",
+      "nflTeam": "Chi",
+      "posRank": 27,
+      "fantasyPoints": 174.2,
+      "rosteredBy": "damaso"
+    },
+    {
+      "player": "Deebo Samuel Sr.",
+      "position": "WR",
+      "nflTeam": "SF",
+      "posRank": 28,
+      "fantasyPoints": 173.0,
+      "rosteredBy": "zach"
+    },
+    {
+      "player": "KC Concepcion Jr.",
+      "position": "WR",
+      "nflTeam": "Cle",
+      "posRank": 29,
+      "fantasyPoints": 168.8,
+      "rosteredBy": "rob"
+    },
+    {
+      "player": "Jalen Coker",
+      "position": "WR",
+      "nflTeam": "Car",
+      "posRank": 30,
+      "fantasyPoints": 168.1,
+      "rosteredBy": "phil"
+    },
+    {
+      "player": "DeVonta Smith",
+      "position": "WR",
+      "nflTeam": "Phi",
+      "posRank": 31,
+      "fantasyPoints": 167.1,
+      "rosteredBy": "damaso"
+    },
+    {
+      "player": "Tre Tucker",
+      "position": "WR",
+      "nflTeam": "LV",
+      "posRank": 32,
+      "fantasyPoints": 162.3,
+      "rosteredBy": "rob"
+    },
+    {
+      "player": "Khalil Shakir",
+      "position": "WR",
+      "nflTeam": "Buf",
+      "posRank": 33,
+      "fantasyPoints": 160.7,
+      "rosteredBy": "tyler"
+    },
+    {
+      "player": "Barion Brown",
+      "position": "WR",
+      "nflTeam": "NO",
+      "posRank": 34,
+      "fantasyPoints": 159.0,
+      "rosteredBy": null
+    },
+    {
+      "player": "Mike Evans",
+      "position": "WR",
+      "nflTeam": "SF",
+      "posRank": 35,
+      "fantasyPoints": 150.0,
+      "rosteredBy": "phil"
+    },
+    {
+      "player": "Kaden Wetjen",
+      "position": "WR",
+      "nflTeam": "Pit",
+      "posRank": 36,
+      "fantasyPoints": 148.7,
+      "rosteredBy": null
+    },
+    {
+      "player": "Jakobi Meyers",
+      "position": "WR",
+      "nflTeam": "Jax",
+      "posRank": 37,
+      "fantasyPoints": 148.6,
+      "rosteredBy": "cody"
+    },
+    {
+      "player": "Zavion Thomas",
+      "position": "WR",
+      "nflTeam": "Chi",
+      "posRank": 38,
+      "fantasyPoints": 147.7,
+      "rosteredBy": "luke"
+    },
+    {
+      "player": "Stefon Diggs",
+      "position": "WR",
+      "nflTeam": "Was",
+      "posRank": 39,
+      "fantasyPoints": 147.5,
+      "rosteredBy": "trey"
+    },
+    {
+      "player": "DJ Moore",
+      "position": "WR",
+      "nflTeam": "Buf",
+      "posRank": 40,
+      "fantasyPoints": 146.0,
+      "rosteredBy": "trey"
+    },
+    {
+      "player": "Malik Washington",
+      "position": "WR",
+      "nflTeam": "Mia",
+      "posRank": 41,
+      "fantasyPoints": 142.47,
+      "rosteredBy": null
+    },
+    {
+      "player": "DK Metcalf",
+      "position": "WR",
+      "nflTeam": "Pit",
+      "posRank": 42,
+      "fantasyPoints": 139.6,
+      "rosteredBy": "cody"
+    },
+    {
+      "player": "Josh Cameron",
+      "position": "WR",
+      "nflTeam": "Jax",
+      "posRank": 43,
+      "fantasyPoints": 138.0,
+      "rosteredBy": "patrick"
+    },
+    {
+      "player": "Devaughn Vele",
+      "position": "WR",
+      "nflTeam": "NO",
+      "posRank": 44,
+      "fantasyPoints": 137.3,
+      "rosteredBy": null
+    },
+    {
+      "player": "Jaylin Noel",
+      "position": "WR",
+      "nflTeam": "Hou",
+      "posRank": 45,
+      "fantasyPoints": 134.1,
+      "rosteredBy": null
+    },
+    {
+      "player": "Xavier Hutchinson",
+      "position": "WR",
+      "nflTeam": "Hou",
+      "posRank": 46,
+      "fantasyPoints": 133.9,
+      "rosteredBy": "rob"
+    },
+    {
+      "player": "Jaylen Waddle",
+      "position": "WR",
+      "nflTeam": "Den",
+      "posRank": 47,
+      "fantasyPoints": 133.7,
+      "rosteredBy": "rob"
+    },
+    {
+      "player": "DeMario Douglas",
+      "position": "WR",
+      "nflTeam": "NE",
+      "posRank": 48,
+      "fantasyPoints": 133.0,
+      "rosteredBy": null
+    },
+    {
+      "player": "Michael Wilson",
+      "position": "WR",
+      "nflTeam": "Ari",
+      "posRank": 49,
+      "fantasyPoints": 132.87,
+      "rosteredBy": null
+    },
+    {
+      "player": "Greg Dortch",
+      "position": "WR",
+      "nflTeam": "Buf",
+      "posRank": 50,
+      "fantasyPoints": 131.7,
+      "rosteredBy": null
+    },
+    {
+      "player": "Keenan Allen",
+      "position": "WR",
+      "nflTeam": "SF",
+      "posRank": 51,
+      "fantasyPoints": 131.1,
+      "rosteredBy": null
+    },
+    {
+      "player": "Isaiah Williams",
+      "position": "WR",
+      "nflTeam": "NYJ",
+      "posRank": 52,
+      "fantasyPoints": 130.4,
+      "rosteredBy": null
+    },
+    {
+      "player": "Josh Downs",
+      "position": "WR",
+      "nflTeam": "KC",
+      "posRank": 53,
+      "fantasyPoints": 129.8,
+      "rosteredBy": "damaso"
+    },
+    {
+      "player": "Emeka Egbuka",
+      "position": "WR",
+      "nflTeam": "TB",
+      "posRank": 54,
+      "fantasyPoints": 123.3,
+      "rosteredBy": "luke"
+    },
+    {
+      "player": "Ladd McConkey",
+      "position": "WR",
+      "nflTeam": "LAC",
+      "posRank": 55,
+      "fantasyPoints": 123.3,
+      "rosteredBy": "austin"
+    },
+    {
+      "player": "Kalif Raymond",
+      "position": "WR",
+      "nflTeam": "Chi",
+      "posRank": 56,
+      "fantasyPoints": 122.1,
+      "rosteredBy": null
+    },
+    {
+      "player": "Davante Adams",
+      "position": "WR",
+      "nflTeam": "LAR",
+      "posRank": 57,
+      "fantasyPoints": 122.0,
+      "rosteredBy": "zach"
+    },
+    {
+      "player": "Pat Bryant",
+      "position": "WR",
+      "nflTeam": "Den",
+      "posRank": 58,
+      "fantasyPoints": 121.8,
+      "rosteredBy": null
+    },
+    {
+      "player": "Nikko Remigio",
+      "position": "WR",
+      "nflTeam": "Hou",
+      "posRank": 59,
+      "fantasyPoints": 121.3,
+      "rosteredBy": null
+    },
+    {
+      "player": "Skyy Moore",
+      "position": "WR",
+      "nflTeam": "GB",
+      "posRank": 60,
+      "fantasyPoints": 119.0,
+      "rosteredBy": null
+    },
+    {
+      "player": "Xavier Gipson",
+      "position": "WR",
+      "nflTeam": "NYG",
+      "posRank": 61,
+      "fantasyPoints": 118.5,
+      "rosteredBy": "tyler"
+    },
+    {
+      "player": "Denzel Boston",
+      "position": "WR",
+      "nflTeam": "Cle",
+      "posRank": 62,
+      "fantasyPoints": 117.0,
+      "rosteredBy": "damaso"
+    },
+    {
+      "player": "Ryan Flournoy",
+      "position": "WR",
+      "nflTeam": "Dal",
+      "posRank": 63,
+      "fantasyPoints": 114.7,
+      "rosteredBy": "ross"
+    },
+    {
+      "player": "Britain Covey",
+      "position": "WR",
+      "nflTeam": "Phi",
+      "posRank": 64,
+      "fantasyPoints": 113.5,
+      "rosteredBy": "trey"
+    },
+    {
+      "player": "Antonio Williams",
+      "position": "WR",
+      "nflTeam": "Was",
+      "posRank": 65,
+      "fantasyPoints": 112.1,
+      "rosteredBy": "austin"
+    },
+    {
+      "player": "Rashee Rice",
+      "position": "WR",
+      "nflTeam": "KC",
+      "posRank": 66,
+      "fantasyPoints": 109.3,
+      "rosteredBy": "austin"
+    },
+    {
+      "player": "Devontez Walker",
+      "position": "WR",
+      "nflTeam": "Bal",
+      "posRank": 67,
+      "fantasyPoints": 107.9,
+      "rosteredBy": "tyler"
+    },
+    {
+      "player": "Caleb Douglas",
+      "position": "WR",
+      "nflTeam": "Mia",
+      "posRank": 68,
+      "fantasyPoints": 107.0,
+      "rosteredBy": "zach"
+    },
+    {
+      "player": "Malachi Fields",
+      "position": "WR",
+      "nflTeam": "NYG",
+      "posRank": 69,
+      "fantasyPoints": 105.9,
+      "rosteredBy": "zach"
+    },
+    {
+      "player": "Makai Lemon",
+      "position": "WR",
+      "nflTeam": "Phi",
+      "posRank": 70,
+      "fantasyPoints": 105.4,
+      "rosteredBy": "greg"
+    },
+    {
+      "player": "Devin Duvernay",
+      "position": "WR",
+      "nflTeam": "Bal",
+      "posRank": 71,
+      "fantasyPoints": 99.4,
+      "rosteredBy": null
+    },
+    {
+      "player": "Ted Hurst III",
+      "position": "WR",
+      "nflTeam": "TB",
+      "posRank": 72,
+      "fantasyPoints": 95.2,
+      "rosteredBy": null
+    },
+    {
+      "player": "Adonai Mitchell",
+      "position": "WR",
+      "nflTeam": "NYJ",
+      "posRank": 73,
+      "fantasyPoints": 95.0,
+      "rosteredBy": null
+    },
+    {
+      "player": "Quentin Johnston",
+      "position": "WR",
+      "nflTeam": "LAC",
+      "posRank": 74,
+      "fantasyPoints": 93.1,
+      "rosteredBy": null
+    },
+    {
+      "player": "Jalen Brooks",
+      "position": "WR",
+      "nflTeam": "Ari",
+      "posRank": 75,
+      "fantasyPoints": 93.0,
+      "rosteredBy": null
+    },
+    {
+      "player": "Germie Bernard",
+      "position": "WR",
+      "nflTeam": "Pit",
+      "posRank": 76,
+      "fantasyPoints": 93.0,
+      "rosteredBy": "austin"
+    },
+    {
+      "player": "Bo Melton",
+      "position": "WR",
+      "nflTeam": "GB",
+      "posRank": 77,
+      "fantasyPoints": 92.4,
+      "rosteredBy": null
+    },
+    {
+      "player": "Anthony Gould",
+      "position": "WR",
+      "nflTeam": "Ind",
+      "posRank": 78,
+      "fantasyPoints": 91.9,
+      "rosteredBy": null
+    },
+    {
+      "player": "Marvin Mims Jr.",
+      "position": "WR",
+      "nflTeam": "Den",
+      "posRank": 79,
+      "fantasyPoints": 91.4,
+      "rosteredBy": "luke"
+    },
+    {
+      "player": "Cooper Kupp",
+      "position": "WR",
+      "nflTeam": "Sea",
+      "posRank": 80,
+      "fantasyPoints": 91.4,
+      "rosteredBy": "cody"
+    },
+    {
+      "player": "Kyle Williams",
+      "position": "WR",
+      "nflTeam": "NE",
+      "posRank": 81,
+      "fantasyPoints": 91.2,
+      "rosteredBy": null
+    },
+    {
+      "player": "Keon Coleman",
+      "position": "WR",
+      "nflTeam": "Buf",
+      "posRank": 82,
+      "fantasyPoints": 89.7,
+      "rosteredBy": null
+    },
+    {
+      "player": "Elic Ayomanor",
+      "position": "WR",
+      "nflTeam": "Ten",
+      "posRank": 83,
+      "fantasyPoints": 88.3,
+      "rosteredBy": null
+    },
+    {
+      "player": "Omar Cooper Jr.",
+      "position": "WR",
+      "nflTeam": "NYJ",
+      "posRank": 84,
+      "fantasyPoints": 87.5,
+      "rosteredBy": null
+    },
+    {
+      "player": "Xavier Worthy",
+      "position": "WR",
+      "nflTeam": "KC",
+      "posRank": 85,
+      "fantasyPoints": 87.1,
+      "rosteredBy": "greg"
+    },
+    {
+      "player": "Darius Cooper",
+      "position": "WR",
+      "nflTeam": "Phi",
+      "posRank": 86,
+      "fantasyPoints": 86.3,
+      "rosteredBy": null
+    },
+    {
+      "player": "Kayshon Boutte",
+      "position": "WR",
+      "nflTeam": "Hou",
+      "posRank": 87,
+      "fantasyPoints": 84.9,
+      "rosteredBy": null
+    },
+    {
+      "player": "Mack Hollins",
+      "position": "WR",
+      "nflTeam": "NE",
+      "posRank": 88,
+      "fantasyPoints": 83.1,
+      "rosteredBy": null
+    },
+    {
+      "player": "Wan'Dale Robinson",
+      "position": "WR",
+      "nflTeam": "Ten",
+      "posRank": 89,
+      "fantasyPoints": 81.8,
+      "rosteredBy": "patrick"
+    },
+    {
+      "player": "Tre' Harris",
+      "position": "WR",
+      "nflTeam": "LAC",
+      "posRank": 90,
+      "fantasyPoints": 80.2,
+      "rosteredBy": null
+    },
+    {
+      "player": "Jerry Jeudy",
+      "position": "WR",
+      "nflTeam": "Cle",
+      "posRank": 91,
+      "fantasyPoints": 78.9,
+      "rosteredBy": null
+    },
+    {
+      "player": "Chris Godwin Jr.",
+      "position": "WR",
+      "nflTeam": "TB",
+      "posRank": 92,
+      "fantasyPoints": 78.5,
+      "rosteredBy": null
+    },
+    {
+      "player": "Rashod Bateman",
+      "position": "WR",
+      "nflTeam": "Bal",
+      "posRank": 93,
+      "fantasyPoints": 77.3,
+      "rosteredBy": null
+    },
+    {
+      "player": "Zachariah Branch",
+      "position": "WR",
+      "nflTeam": "Atl",
+      "posRank": 94,
+      "fantasyPoints": 76.3,
+      "rosteredBy": null
+    },
+    {
+      "player": "Jahan Dotson",
+      "position": "WR",
+      "nflTeam": "Atl",
+      "posRank": 95,
+      "fantasyPoints": 74.3,
+      "rosteredBy": null
+    },
+    {
+      "player": "Charlie Jones",
+      "position": "WR",
+      "nflTeam": "NYG",
+      "posRank": 96,
+      "fantasyPoints": 73.9,
+      "rosteredBy": null
+    },
+    {
+      "player": "Tank Dell",
+      "position": "WR",
+      "nflTeam": "Hou",
+      "posRank": 97,
+      "fantasyPoints": 72.7,
+      "rosteredBy": "damaso"
+    },
+    {
+      "player": "Tez Johnson",
+      "position": "WR",
+      "nflTeam": "TB",
+      "posRank": 98,
+      "fantasyPoints": 72.5,
+      "rosteredBy": null
+    },
+    {
+      "player": "Jordan Addison",
+      "position": "WR",
+      "nflTeam": "Min",
+      "posRank": 99,
+      "fantasyPoints": 71.5,
+      "rosteredBy": null
+    },
+    {
+      "player": "Romeo Doubs",
+      "position": "WR",
+      "nflTeam": "NE",
+      "posRank": 100,
+      "fantasyPoints": 71.4,
+      "rosteredBy": null
+    },
+    {
+      "player": "Marvin Harrison Jr.",
+      "position": "WR",
+      "nflTeam": "Hou",
+      "posRank": 101,
+      "fantasyPoints": 71.4,
+      "rosteredBy": "trey"
+    },
+    {
+      "player": "Kevin Coleman Jr.",
+      "position": "WR",
+      "nflTeam": "Mia",
+      "posRank": 102,
+      "fantasyPoints": 71.3,
+      "rosteredBy": null
+    },
+    {
+      "player": "Konata Mumpfield",
+      "position": "WR",
+      "nflTeam": "LAR",
+      "posRank": 103,
+      "fantasyPoints": 71.2,
+      "rosteredBy": null
+    },
+    {
+      "player": "Courtland Sutton",
+      "position": "WR",
+      "nflTeam": "Den",
+      "posRank": 104,
+      "fantasyPoints": 70.5,
+      "rosteredBy": null
+    },
+    {
+      "player": "Ashton Dulin",
+      "position": "WR",
+      "nflTeam": "Ind",
+      "posRank": 105,
+      "fantasyPoints": 70.5,
+      "rosteredBy": null
+    },
+    {
+      "player": "Treylon Burks",
+      "position": "WR",
+      "nflTeam": "Was",
+      "posRank": 106,
+      "fantasyPoints": 69.4,
+      "rosteredBy": null
+    },
+    {
+      "player": "Kameron Johnson",
+      "position": "WR",
+      "nflTeam": "TB",
+      "posRank": 108,
+      "fantasyPoints": 67.0,
+      "rosteredBy": null
+    },
+    {
+      "player": "Chris Moore",
+      "position": "WR",
+      "nflTeam": "Bal",
+      "posRank": 109,
+      "fantasyPoints": 66.4,
+      "rosteredBy": null
+    },
+    {
+      "player": "Malachi Corley",
+      "position": "WR",
+      "nflTeam": "Cle",
+      "posRank": 110,
+      "fantasyPoints": 66.3,
+      "rosteredBy": null
+    },
+    {
+      "player": "Jordan Watkins",
+      "position": "WR",
+      "nflTeam": "SF",
+      "posRank": 111,
+      "fantasyPoints": 65.9,
+      "rosteredBy": null
+    },
+    {
+      "player": "Bryce Lance",
+      "position": "WR",
+      "nflTeam": "NO",
+      "posRank": 112,
+      "fantasyPoints": 64.6,
+      "rosteredBy": null
+    },
+    {
+      "player": "Olamide Zaccheaus",
+      "position": "WR",
+      "nflTeam": "Atl",
+      "posRank": 113,
+      "fantasyPoints": 63.9,
+      "rosteredBy": null
+    },
+    {
+      "player": "Roman Wilson",
+      "position": "WR",
+      "nflTeam": "Pit",
+      "posRank": 114,
+      "fantasyPoints": 63.9,
+      "rosteredBy": "ross"
+    },
+    {
+      "player": "Jaylin Lane",
+      "position": "WR",
+      "nflTeam": "Was",
+      "posRank": 115,
+      "fantasyPoints": 62.4,
+      "rosteredBy": null
+    },
+    {
+      "player": "Laquon Treadwell",
+      "position": "WR",
+      "nflTeam": "Ind",
+      "posRank": 116,
+      "fantasyPoints": 61.7,
+      "rosteredBy": null
+    },
+    {
+      "player": "Darnell Mooney",
+      "position": "WR",
+      "nflTeam": "NYG",
+      "posRank": 117,
+      "fantasyPoints": 61.6,
+      "rosteredBy": null
+    },
+    {
+      "player": "Savion Williams",
+      "position": "WR",
+      "nflTeam": "GB",
+      "posRank": 118,
+      "fantasyPoints": 61.6,
+      "rosteredBy": null
+    },
+    {
+      "player": "LaJohntay Wester",
+      "position": "WR",
+      "nflTeam": "NYG",
+      "posRank": 119,
+      "fantasyPoints": 57.0,
+      "rosteredBy": null
+    },
+    {
+      "player": "Tyquan Thornton",
+      "position": "WR",
+      "nflTeam": "KC",
+      "posRank": 120,
+      "fantasyPoints": 54.9,
+      "rosteredBy": null
+    },
+    {
+      "player": "Chris Bell",
+      "position": "WR",
+      "nflTeam": "Mia",
+      "posRank": 121,
+      "fantasyPoints": 54.9,
+      "rosteredBy": null
+    },
+    {
+      "player": "Derius Davis",
+      "position": "WR",
+      "nflTeam": "LAC",
+      "posRank": 122,
+      "fantasyPoints": 54.8,
+      "rosteredBy": null
+    },
+    {
+      "player": "Efton Chism III",
+      "position": "WR",
+      "nflTeam": "NE",
+      "posRank": 123,
+      "fantasyPoints": 54.37,
+      "rosteredBy": null
+    },
+    {
+      "player": "Xavier Smith",
+      "position": "WR",
+      "nflTeam": "LAR",
+      "posRank": 124,
+      "fantasyPoints": 54.0,
+      "rosteredBy": null
+    },
+    {
+      "player": "Harrison Wallace III",
+      "position": "WR",
+      "nflTeam": "Ari",
+      "posRank": 125,
+      "fantasyPoints": 54.0,
+      "rosteredBy": null
+    },
+    {
+      "player": "Isaac TeSlaa",
+      "position": "WR",
+      "nflTeam": "Det",
+      "posRank": 126,
+      "fantasyPoints": 53.5,
+      "rosteredBy": null
+    },
+    {
+      "player": "Dontayvion Wicks",
+      "position": "WR",
+      "nflTeam": "Phi",
+      "posRank": 127,
+      "fantasyPoints": 53.4,
+      "rosteredBy": null
+    },
+    {
+      "player": "Kendrick Bourne",
+      "position": "WR",
+      "nflTeam": "Ari",
+      "posRank": 128,
+      "fantasyPoints": 52.3,
+      "rosteredBy": null
+    },
+    {
+      "player": "Jack Bech",
+      "position": "WR",
+      "nflTeam": "LV",
+      "posRank": 129,
+      "fantasyPoints": 52.2,
+      "rosteredBy": null
+    },
+    {
+      "player": "Brian Thomas Jr.",
+      "position": "WR",
+      "nflTeam": "Jax",
+      "posRank": 130,
+      "fantasyPoints": 52.1,
+      "rosteredBy": null
+    },
+    {
+      "player": "Jordyn Tyson",
+      "position": "WR",
+      "nflTeam": "NO",
+      "posRank": 131,
+      "fantasyPoints": 50.7,
+      "rosteredBy": "austin"
+    },
+    {
+      "player": "Isaiah Bond",
+      "position": "WR",
+      "nflTeam": "Cle",
+      "posRank": 132,
+      "fantasyPoints": 49.5,
+      "rosteredBy": null
+    },
+    {
+      "player": "Dareke Young",
+      "position": "WR",
+      "nflTeam": "LV",
+      "posRank": 133,
+      "fantasyPoints": 49.4,
+      "rosteredBy": null
+    },
+    {
+      "player": "John Metchie III",
+      "position": "WR",
+      "nflTeam": "Car",
+      "posRank": 134,
+      "fantasyPoints": 49.3,
+      "rosteredBy": null
+    },
+    {
+      "player": "Cyrus Allen",
+      "position": "WR",
+      "nflTeam": "KC",
+      "posRank": 135,
+      "fantasyPoints": 49.1,
+      "rosteredBy": null
+    },
+    {
+      "player": "Cody White",
+      "position": "WR",
+      "nflTeam": "Min",
+      "posRank": 136,
+      "fantasyPoints": 46.8,
+      "rosteredBy": null
+    },
+    {
+      "player": "Luke McCaffrey",
+      "position": "WR",
+      "nflTeam": "Was",
+      "posRank": 137,
+      "fantasyPoints": 46.2,
+      "rosteredBy": null
+    },
+    {
+      "player": "Terry McLaurin",
+      "position": "WR",
+      "nflTeam": "Was",
+      "posRank": 138,
+      "fantasyPoints": 46.0,
+      "rosteredBy": null
+    },
+    {
+      "player": "Tai Felton",
+      "position": "WR",
+      "nflTeam": "Min",
+      "posRank": 139,
+      "fantasyPoints": 45.6,
+      "rosteredBy": null
+    },
+    {
+      "player": "Ke'Shawn Williams",
+      "position": "WR",
+      "nflTeam": "Ari",
+      "posRank": 140,
+      "fantasyPoints": 45.1,
+      "rosteredBy": null
+    },
+    {
+      "player": "Jordan Whittington",
+      "position": "WR",
+      "nflTeam": "LAR",
+      "posRank": 141,
+      "fantasyPoints": 44.8,
+      "rosteredBy": null
+    },
+    {
+      "player": "Alex Bachman",
+      "position": "WR",
+      "nflTeam": "LAR",
+      "posRank": 142,
+      "fantasyPoints": 44.5,
+      "rosteredBy": null
+    },
+    {
+      "player": "Reggie Virgil",
+      "position": "WR",
+      "nflTeam": "Ari",
+      "posRank": 143,
+      "fantasyPoints": 43.8,
+      "rosteredBy": null
+    },
+    {
+      "player": "Tory Horton",
+      "position": "WR",
+      "nflTeam": "Sea",
+      "posRank": 144,
+      "fantasyPoints": 43.4,
+      "rosteredBy": null
+    },
+    {
+      "player": "Camden Brown",
+      "position": "WR",
+      "nflTeam": "Dal",
+      "posRank": 145,
+      "fantasyPoints": 42.2,
+      "rosteredBy": null
+    },
+    {
+      "player": "Ja'Kobi Lane",
+      "position": "WR",
+      "nflTeam": "Bal",
+      "posRank": 146,
+      "fantasyPoints": 38.0,
+      "rosteredBy": null
+    },
+    {
+      "player": "J. Michael Sturdivant",
+      "position": "WR",
+      "nflTeam": "GB",
+      "posRank": 147,
+      "fantasyPoints": 37.4,
+      "rosteredBy": null
+    },
+    {
+      "player": "Jalen Nailor",
+      "position": "WR",
+      "nflTeam": "LV",
+      "posRank": 148,
+      "fantasyPoints": 37.4,
+      "rosteredBy": null
+    },
+    {
+      "player": "Calvin Ridley",
+      "position": "WR",
+      "nflTeam": "Ten",
+      "posRank": 149,
+      "fantasyPoints": 34.8,
+      "rosteredBy": null
+    },
+    {
+      "player": "Travis Hunter",
+      "position": "WR",
+      "nflTeam": "Jax",
+      "posRank": 150,
+      "fantasyPoints": 33.8,
+      "rosteredBy": null
+    },
+    {
+      "player": "Trey McBride",
+      "position": "TE",
+      "nflTeam": "Ari",
+      "posRank": 1,
+      "fantasyPoints": 228.9,
+      "rosteredBy": "greg"
+    },
+    {
+      "player": "Isaiah Likely",
+      "position": "TE",
+      "nflTeam": "NYG",
+      "posRank": 2,
+      "fantasyPoints": 213.3,
+      "rosteredBy": "ross"
+    },
+    {
+      "player": "Travis Kelce",
+      "position": "TE",
+      "nflTeam": "KC",
+      "posRank": 3,
+      "fantasyPoints": 190.7,
+      "rosteredBy": "greg"
+    },
+    {
+      "player": "Brock Bowers",
+      "position": "TE",
+      "nflTeam": "LV",
+      "posRank": 4,
+      "fantasyPoints": 188.8,
+      "rosteredBy": "trey"
+    },
+    {
+      "player": "George Kittle",
+      "position": "TE",
+      "nflTeam": "SF",
+      "posRank": 5,
+      "fantasyPoints": 185.4,
+      "rosteredBy": "cody"
+    },
+    {
+      "player": "Harold Fannin Jr.",
+      "position": "TE",
+      "nflTeam": "Cle",
+      "posRank": 6,
+      "fantasyPoints": 167.4,
+      "rosteredBy": "damaso"
+    },
+    {
+      "player": "T.J. Hockenson",
+      "position": "TE",
+      "nflTeam": "Min",
+      "posRank": 7,
+      "fantasyPoints": 146.2,
+      "rosteredBy": "cody"
+    },
+    {
+      "player": "Sam LaPorta",
+      "position": "TE",
+      "nflTeam": "Det",
+      "posRank": 8,
+      "fantasyPoints": 130.9,
+      "rosteredBy": "luke"
+    },
+    {
+      "player": "Dalton Kincaid",
+      "position": "TE",
+      "nflTeam": "Buf",
+      "posRank": 9,
+      "fantasyPoints": 127.9,
+      "rosteredBy": "zach"
+    },
+    {
+      "player": "Pat Freiermuth",
+      "position": "TE",
+      "nflTeam": "Pit",
+      "posRank": 10,
+      "fantasyPoints": 125.1,
+      "rosteredBy": null
+    },
+    {
+      "player": "Hunter Henry",
+      "position": "TE",
+      "nflTeam": "NE",
+      "posRank": 11,
+      "fantasyPoints": 111.7,
+      "rosteredBy": "trey"
+    },
+    {
+      "player": "Michael Mayer",
+      "position": "TE",
+      "nflTeam": "LV",
+      "posRank": 12,
+      "fantasyPoints": 111.5,
+      "rosteredBy": "phil"
+    },
+    {
+      "player": "Tucker Kraft",
+      "position": "TE",
+      "nflTeam": "GB",
+      "posRank": 13,
+      "fantasyPoints": 111.1,
+      "rosteredBy": "phil"
+    },
+    {
+      "player": "Dalton Schultz",
+      "position": "TE",
+      "nflTeam": "Hou",
+      "posRank": 14,
+      "fantasyPoints": 110.8,
+      "rosteredBy": "patrick"
+    },
+    {
+      "player": "Tyler Warren",
+      "position": "TE",
+      "nflTeam": "Ind",
+      "posRank": 15,
+      "fantasyPoints": 110.4,
+      "rosteredBy": "rob"
+    },
+    {
+      "player": "Mike Gesicki",
+      "position": "TE",
+      "nflTeam": "Cin",
+      "posRank": 16,
+      "fantasyPoints": 105.0,
+      "rosteredBy": null
+    },
+    {
+      "player": "Tommy Tremble",
+      "position": "TE",
+      "nflTeam": "Car",
+      "posRank": 17,
+      "fantasyPoints": 103.7,
+      "rosteredBy": null
+    },
+    {
+      "player": "Darren Waller",
+      "position": "TE",
+      "nflTeam": "Car",
+      "posRank": 18,
+      "fantasyPoints": 103.0,
+      "rosteredBy": null
+    },
+    {
+      "player": "Juwan Johnson",
+      "position": "TE",
+      "nflTeam": "NO",
+      "posRank": 19,
+      "fantasyPoints": 98.0,
+      "rosteredBy": "austin"
+    },
+    {
+      "player": "Kyle Pitts Sr.",
+      "position": "TE",
+      "nflTeam": "Atl",
+      "posRank": 20,
+      "fantasyPoints": 97.1,
+      "rosteredBy": "patrick"
+    },
+    {
+      "player": "AJ Barner",
+      "position": "TE",
+      "nflTeam": "Sea",
+      "posRank": 21,
+      "fantasyPoints": 96.9,
+      "rosteredBy": "rob"
+    },
+    {
+      "player": "Brenton Strange",
+      "position": "TE",
+      "nflTeam": "Jax",
+      "posRank": 22,
+      "fantasyPoints": 95.9,
+      "rosteredBy": "tyler"
+    },
+    {
+      "player": "Colston Loveland",
+      "position": "TE",
+      "nflTeam": "Chi",
+      "posRank": 23,
+      "fantasyPoints": 94.7,
+      "rosteredBy": "tyler"
+    },
+    {
+      "player": "Cade Otton",
+      "position": "TE",
+      "nflTeam": "TB",
+      "posRank": 24,
+      "fantasyPoints": 88.2,
+      "rosteredBy": null
+    },
+    {
+      "player": "Greg Dulcich",
+      "position": "TE",
+      "nflTeam": "Mia",
+      "posRank": 25,
+      "fantasyPoints": 85.4,
+      "rosteredBy": null
+    },
+    {
+      "player": "Mark Andrews",
+      "position": "TE",
+      "nflTeam": "Bal",
+      "posRank": 26,
+      "fantasyPoints": 85.2,
+      "rosteredBy": "zach"
+    },
+    {
+      "player": "Tyler Higbee",
+      "position": "TE",
+      "nflTeam": "LAR",
+      "posRank": 27,
+      "fantasyPoints": 83.8,
+      "rosteredBy": null
+    },
+    {
+      "player": "Dallas Goedert",
+      "position": "TE",
+      "nflTeam": "Phi",
+      "posRank": 28,
+      "fantasyPoints": 81.2,
+      "rosteredBy": "damaso"
+    },
+    {
+      "player": "Kenyon Sadiq",
+      "position": "TE",
+      "nflTeam": "NYJ",
+      "posRank": 29,
+      "fantasyPoints": 79.9,
+      "rosteredBy": null
+    },
+    {
+      "player": "Darnell Washington",
+      "position": "TE",
+      "nflTeam": "Pit",
+      "posRank": 30,
+      "fantasyPoints": 77.1,
+      "rosteredBy": null
+    },
+    {
+      "player": "Chig Okonkwo",
+      "position": "TE",
+      "nflTeam": "Was",
+      "posRank": 31,
+      "fantasyPoints": 76.1,
+      "rosteredBy": "austin"
+    },
+    {
+      "player": "Eli Raridon",
+      "position": "TE",
+      "nflTeam": "NE",
+      "posRank": 32,
+      "fantasyPoints": 76.1,
+      "rosteredBy": null
+    },
+    {
+      "player": "Mason Taylor",
+      "position": "TE",
+      "nflTeam": "NYJ",
+      "posRank": 33,
+      "fantasyPoints": 74.6,
+      "rosteredBy": null
+    },
+    {
+      "player": "Gunnar Helm",
+      "position": "TE",
+      "nflTeam": "Ten",
+      "posRank": 34,
+      "fantasyPoints": 66.5,
+      "rosteredBy": null
+    },
+    {
+      "player": "Evan Engram",
+      "position": "TE",
+      "nflTeam": "Den",
+      "posRank": 35,
+      "fantasyPoints": 63.6,
+      "rosteredBy": null
+    },
+    {
+      "player": "Noah Gray",
+      "position": "TE",
+      "nflTeam": "KC",
+      "posRank": 36,
+      "fantasyPoints": 60.9,
+      "rosteredBy": null
+    },
+    {
+      "player": "Mitchell Evans",
+      "position": "TE",
+      "nflTeam": "Car",
+      "posRank": 37,
+      "fantasyPoints": 60.2,
+      "rosteredBy": null
+    },
+    {
+      "player": "Noah Fant",
+      "position": "TE",
+      "nflTeam": "NO",
+      "posRank": 38,
+      "fantasyPoints": 56.4,
+      "rosteredBy": null
+    },
+    {
+      "player": "Josh Cuevas",
+      "position": "TE",
+      "nflTeam": "Bal",
+      "posRank": 39,
+      "fantasyPoints": 56.4,
+      "rosteredBy": null
+    },
+    {
+      "player": "Colby Parkinson",
+      "position": "TE",
+      "nflTeam": "LAR",
+      "posRank": 40,
+      "fantasyPoints": 55.8,
+      "rosteredBy": null
+    },
+    {
+      "player": "Oronde Gadsden",
+      "position": "TE",
+      "nflTeam": "LAC",
+      "posRank": 41,
+      "fantasyPoints": 54.9,
+      "rosteredBy": null
+    },
+    {
+      "player": "Jake Ferguson",
+      "position": "TE",
+      "nflTeam": "Dal",
+      "posRank": 42,
+      "fantasyPoints": 54.6,
+      "rosteredBy": null
+    },
+    {
+      "player": "Brevyn Spann-Ford",
+      "position": "TE",
+      "nflTeam": "Dal",
+      "posRank": 43,
+      "fantasyPoints": 47.7,
+      "rosteredBy": null
+    },
+    {
+      "player": "Davis Allen",
+      "position": "TE",
+      "nflTeam": "LAR",
+      "posRank": 44,
+      "fantasyPoints": 45.9,
+      "rosteredBy": null
+    },
+    {
+      "player": "Nate Boerkircher",
+      "position": "TE",
+      "nflTeam": "Jax",
+      "posRank": 45,
+      "fantasyPoints": 44.6,
+      "rosteredBy": null
+    },
+    {
+      "player": "Elijah Higgins",
+      "position": "TE",
+      "nflTeam": "Ari",
+      "posRank": 46,
+      "fantasyPoints": 41.6,
+      "rosteredBy": null
+    },
+    {
+      "player": "Dawson Knox",
+      "position": "TE",
+      "nflTeam": "Buf",
+      "posRank": 47,
+      "fantasyPoints": 39.8,
+      "rosteredBy": null
+    },
+    {
+      "player": "Foster Moreau",
+      "position": "TE",
+      "nflTeam": "Hou",
+      "posRank": 48,
+      "fantasyPoints": 38.0,
+      "rosteredBy": null
+    },
+    {
+      "player": "Drew Sample",
+      "position": "TE",
+      "nflTeam": "Cin",
+      "posRank": 49,
+      "fantasyPoints": 35.6,
+      "rosteredBy": null
+    },
+    {
+      "player": "Nate Adkins",
+      "position": "TE",
+      "nflTeam": "Den",
+      "posRank": 50,
+      "fantasyPoints": 35.4,
+      "rosteredBy": null
+    },
+    {
+      "player": "Jason Sanders",
+      "position": "K",
+      "nflTeam": "NYJ",
+      "posRank": 1,
+      "fantasyPoints": 141.5,
+      "rosteredBy": null
+    },
+    {
+      "player": "Ka'imi Fairbairn",
+      "position": "K",
+      "nflTeam": "Hou",
+      "posRank": 2,
+      "fantasyPoints": 140.0,
+      "rosteredBy": "patrick"
+    },
+    {
+      "player": "Spencer Shrader",
+      "position": "K",
+      "nflTeam": "Ind",
+      "posRank": 3,
+      "fantasyPoints": 138.0,
+      "rosteredBy": "luke"
+    },
+    {
+      "player": "Cam Little",
+      "position": "K",
+      "nflTeam": "Jax",
+      "posRank": 4,
+      "fantasyPoints": 136.5,
+      "rosteredBy": "tyler"
+    },
+    {
+      "player": "Tyler Bass",
+      "position": "K",
+      "nflTeam": "Buf",
+      "posRank": 5,
+      "fantasyPoints": 134.5,
+      "rosteredBy": "cody"
+    },
+    {
+      "player": "Will Reichard",
+      "position": "K",
+      "nflTeam": "Min",
+      "posRank": 6,
+      "fantasyPoints": 130.5,
+      "rosteredBy": "greg"
+    },
+    {
+      "player": "Matt Gay",
+      "position": "K",
+      "nflTeam": "LV",
+      "posRank": 7,
+      "fantasyPoints": 128.5,
+      "rosteredBy": "ross"
+    },
+    {
+      "player": "Drew Stevens",
+      "position": "K",
+      "nflTeam": "Was",
+      "posRank": 8,
+      "fantasyPoints": 126.0,
+      "rosteredBy": null
+    },
+    {
+      "player": "Chris Boswell",
+      "position": "K",
+      "nflTeam": "Pit",
+      "posRank": 9,
+      "fantasyPoints": 125.0,
+      "rosteredBy": null
+    },
+    {
+      "player": "Cairo Santos",
+      "position": "K",
+      "nflTeam": "Chi",
+      "posRank": 10,
+      "fantasyPoints": 121.5,
+      "rosteredBy": "phil"
+    },
+    {
+      "player": "Evan McPherson",
+      "position": "K",
+      "nflTeam": "Cin",
+      "posRank": 11,
+      "fantasyPoints": 121.0,
+      "rosteredBy": "trey"
+    },
+    {
+      "player": "Andre Szmyt",
+      "position": "K",
+      "nflTeam": "Cle",
+      "posRank": 12,
+      "fantasyPoints": 117.5,
+      "rosteredBy": null
+    },
+    {
+      "player": "Jake Bates",
+      "position": "K",
+      "nflTeam": "Det",
+      "posRank": 13,
+      "fantasyPoints": 117.5,
+      "rosteredBy": "damaso"
+    },
+    {
+      "player": "Brandon Aubrey",
+      "position": "K",
+      "nflTeam": "Dal",
+      "posRank": 14,
+      "fantasyPoints": 116.5,
+      "rosteredBy": null
+    },
+    {
+      "player": "Dominic Zvada",
+      "position": "K",
+      "nflTeam": "NYG",
+      "posRank": 15,
+      "fantasyPoints": 115.0,
+      "rosteredBy": "rob"
+    },
+    {
+      "player": "Chase McLaughlin",
+      "position": "K",
+      "nflTeam": "TB",
+      "posRank": 16,
+      "fantasyPoints": 115.0,
+      "rosteredBy": null
+    },
+    {
+      "player": "Chad Ryland",
+      "position": "K",
+      "nflTeam": "Ari",
+      "posRank": 17,
+      "fantasyPoints": 111.5,
+      "rosteredBy": null
+    },
+    {
+      "player": "Trey Smack",
+      "position": "K",
+      "nflTeam": "GB",
+      "posRank": 18,
+      "fantasyPoints": 109.0,
+      "rosteredBy": null
+    },
+    {
+      "player": "Wil Lutz",
+      "position": "K",
+      "nflTeam": "Den",
+      "posRank": 19,
+      "fantasyPoints": 108.0,
+      "rosteredBy": null
+    },
+    {
+      "player": "Ryan Fitzgerald",
+      "position": "K",
+      "nflTeam": "Car",
+      "posRank": 20,
+      "fantasyPoints": 106.5,
+      "rosteredBy": null
+    },
+    {
+      "player": "Joey Slye",
+      "position": "K",
+      "nflTeam": "Ten",
+      "posRank": 21,
+      "fantasyPoints": 105.0,
+      "rosteredBy": null
+    },
+    {
+      "player": "Jason Myers",
+      "position": "K",
+      "nflTeam": "Sea",
+      "posRank": 22,
+      "fantasyPoints": 104.5,
+      "rosteredBy": "zach"
+    },
+    {
+      "player": "Cameron Dicker",
+      "position": "K",
+      "nflTeam": "LAC",
+      "posRank": 23,
+      "fantasyPoints": 103.0,
+      "rosteredBy": null
+    },
+    {
+      "player": "Andy Borregales",
+      "position": "K",
+      "nflTeam": "NE",
+      "posRank": 24,
+      "fantasyPoints": 94.5,
+      "rosteredBy": null
+    },
+    {
+      "player": "Eddy Pineiro",
+      "position": "K",
+      "nflTeam": "SF",
+      "posRank": 25,
+      "fantasyPoints": 91.5,
+      "rosteredBy": "austin"
+    },
+    {
+      "player": "Harrison Butker",
+      "position": "K",
+      "nflTeam": "KC",
+      "posRank": 26,
+      "fantasyPoints": 85.0,
+      "rosteredBy": null
+    },
+    {
+      "player": "Jake Elliott",
+      "position": "K",
+      "nflTeam": "Phi",
+      "posRank": 27,
+      "fantasyPoints": 81.5,
+      "rosteredBy": null
+    },
+    {
+      "player": "Daniel Carlson",
+      "position": "K",
+      "nflTeam": "Mia",
+      "posRank": 28,
+      "fantasyPoints": 81.0,
+      "rosteredBy": null
+    },
+    {
+      "player": "Tyler Loop",
+      "position": "K",
+      "nflTeam": "Bal",
+      "posRank": 29,
+      "fantasyPoints": 67.0,
+      "rosteredBy": null
+    },
+    {
+      "player": "Brandon McManus",
+      "position": "K",
+      "nflTeam": "LAR",
+      "posRank": 30,
+      "fantasyPoints": 61.5,
+      "rosteredBy": null
+    },
+    {
+      "player": "Nick Folk",
+      "position": "K",
+      "nflTeam": "Atl",
+      "posRank": 31,
+      "fantasyPoints": 61.0,
+      "rosteredBy": null
+    },
+    {
+      "player": "Riley Patterson",
+      "position": "K",
+      "nflTeam": "Bal",
+      "posRank": 32,
+      "fantasyPoints": 54.5,
+      "rosteredBy": null
+    },
+    {
+      "player": "Charlie Smyth",
+      "position": "K",
+      "nflTeam": "NO",
+      "posRank": 33,
+      "fantasyPoints": 44.0,
+      "rosteredBy": null
+    },
+    {
+      "player": "Harrison Mevis",
+      "position": "K",
+      "nflTeam": "LAR",
+      "posRank": 34,
+      "fantasyPoints": 32.0,
+      "rosteredBy": null
+    },
+    {
+      "player": "Zane Gonzalez",
+      "position": "K",
+      "nflTeam": "Mia",
+      "posRank": 35,
+      "fantasyPoints": 30.0,
+      "rosteredBy": null
+    },
+    {
+      "player": "Jake Moody",
+      "position": "K",
+      "nflTeam": "Atl",
+      "posRank": 36,
+      "fantasyPoints": 20.5,
+      "rosteredBy": null
+    },
+    {
+      "player": "Justin Tucker",
+      "position": "K",
+      "nflTeam": "KC",
+      "posRank": 37,
+      "fantasyPoints": 19.0,
+      "rosteredBy": null
+    },
+    {
+      "player": "Blake Grupe",
+      "position": "K",
+      "nflTeam": "LAR",
+      "posRank": 38,
+      "fantasyPoints": 4.0,
+      "rosteredBy": null
+    },
+    {
+      "player": "Vikings",
+      "position": "DEF",
+      "nflTeam": "Min",
+      "posRank": 1,
+      "fantasyPoints": 137.0,
+      "rosteredBy": "rob"
+    },
+    {
+      "player": "Steelers",
+      "position": "DEF",
+      "nflTeam": "Pit",
+      "posRank": 2,
+      "fantasyPoints": 117.0,
+      "rosteredBy": null
+    },
+    {
+      "player": "Buccaneers",
+      "position": "DEF",
+      "nflTeam": "TB",
+      "posRank": 3,
+      "fantasyPoints": 111.0,
+      "rosteredBy": "ross"
+    },
+    {
+      "player": "Seahawks",
+      "position": "DEF",
+      "nflTeam": "Sea",
+      "posRank": 4,
+      "fantasyPoints": 111.0,
+      "rosteredBy": null
+    },
+    {
+      "player": "49ers",
+      "position": "DEF",
+      "nflTeam": "SF",
+      "posRank": 5,
+      "fantasyPoints": 106.0,
+      "rosteredBy": "trey"
+    },
+    {
+      "player": "Bears",
+      "position": "DEF",
+      "nflTeam": "Chi",
+      "posRank": 6,
+      "fantasyPoints": 104.0,
+      "rosteredBy": "luke"
+    },
+    {
+      "player": "Bengals",
+      "position": "DEF",
+      "nflTeam": "Cin",
+      "posRank": 7,
+      "fantasyPoints": 96.0,
+      "rosteredBy": null
+    },
+    {
+      "player": "Chiefs",
+      "position": "DEF",
+      "nflTeam": "KC",
+      "posRank": 8,
+      "fantasyPoints": 93.0,
+      "rosteredBy": "damaso"
+    },
+    {
+      "player": "Jaguars",
+      "position": "DEF",
+      "nflTeam": "Jax",
+      "posRank": 9,
+      "fantasyPoints": 93.0,
+      "rosteredBy": "austin"
+    },
+    {
+      "player": "Broncos",
+      "position": "DEF",
+      "nflTeam": "Den",
+      "posRank": 10,
+      "fantasyPoints": 92.0,
+      "rosteredBy": "tyler"
+    },
+    {
+      "player": "Browns",
+      "position": "DEF",
+      "nflTeam": "Cle",
+      "posRank": 11,
+      "fantasyPoints": 86.0,
+      "rosteredBy": "cody"
+    },
+    {
+      "player": "Packers",
+      "position": "DEF",
+      "nflTeam": "GB",
+      "posRank": 12,
+      "fantasyPoints": 86.0,
+      "rosteredBy": null
+    },
+    {
+      "player": "Texans",
+      "position": "DEF",
+      "nflTeam": "Hou",
+      "posRank": 13,
+      "fantasyPoints": 84.0,
+      "rosteredBy": "patrick"
+    },
+    {
+      "player": "Rams",
+      "position": "DEF",
+      "nflTeam": "LAR",
+      "posRank": 14,
+      "fantasyPoints": 82.0,
+      "rosteredBy": null
+    },
+    {
+      "player": "Patriots",
+      "position": "DEF",
+      "nflTeam": "NE",
+      "posRank": 15,
+      "fantasyPoints": 80.0,
+      "rosteredBy": "greg"
+    },
+    {
+      "player": "Commanders",
+      "position": "DEF",
+      "nflTeam": "Was",
+      "posRank": 16,
+      "fantasyPoints": 80.0,
+      "rosteredBy": null
+    },
+    {
+      "player": "Bills",
+      "position": "DEF",
+      "nflTeam": "Buf",
+      "posRank": 17,
+      "fantasyPoints": 77.0,
+      "rosteredBy": null
+    },
+    {
+      "player": "Lions",
+      "position": "DEF",
+      "nflTeam": "Det",
+      "posRank": 18,
+      "fantasyPoints": 77.0,
+      "rosteredBy": "phil"
+    },
+    {
+      "player": "Panthers",
+      "position": "DEF",
+      "nflTeam": "Car",
+      "posRank": 19,
+      "fantasyPoints": 73.0,
+      "rosteredBy": null
+    },
+    {
+      "player": "Giants",
+      "position": "DEF",
+      "nflTeam": "NYG",
+      "posRank": 20,
+      "fantasyPoints": 71.0,
+      "rosteredBy": "greg"
+    },
+    {
+      "player": "Raiders",
+      "position": "DEF",
+      "nflTeam": "LV",
+      "posRank": 21,
+      "fantasyPoints": 69.0,
+      "rosteredBy": "zach"
+    },
+    {
+      "player": "Jets",
+      "position": "DEF",
+      "nflTeam": "NYJ",
+      "posRank": 22,
+      "fantasyPoints": 69.0,
+      "rosteredBy": null
+    },
+    {
+      "player": "Colts",
+      "position": "DEF",
+      "nflTeam": "Ind",
+      "posRank": 23,
+      "fantasyPoints": 67.0,
+      "rosteredBy": null
+    },
+    {
+      "player": "Ravens",
+      "position": "DEF",
+      "nflTeam": "Bal",
+      "posRank": 24,
+      "fantasyPoints": 62.0,
+      "rosteredBy": null
+    },
+    {
+      "player": "Chargers",
+      "position": "DEF",
+      "nflTeam": "LAC",
+      "posRank": 25,
+      "fantasyPoints": 59.0,
+      "rosteredBy": null
+    },
+    {
+      "player": "Eagles",
+      "position": "DEF",
+      "nflTeam": "Phi",
+      "posRank": 26,
+      "fantasyPoints": 58.0,
+      "rosteredBy": null
+    },
+    {
+      "player": "Saints",
+      "position": "DEF",
+      "nflTeam": "NO",
+      "posRank": 27,
+      "fantasyPoints": 57.0,
+      "rosteredBy": null
+    },
+    {
+      "player": "Falcons",
+      "position": "DEF",
+      "nflTeam": "Atl",
+      "posRank": 28,
+      "fantasyPoints": 55.0,
+      "rosteredBy": null
+    },
+    {
+      "player": "Titans",
+      "position": "DEF",
+      "nflTeam": "Ten",
+      "posRank": 29,
+      "fantasyPoints": 49.0,
+      "rosteredBy": null
+    },
+    {
+      "player": "Dolphins",
+      "position": "DEF",
+      "nflTeam": "Mia",
+      "posRank": 30,
+      "fantasyPoints": 45.0,
+      "rosteredBy": null
+    },
+    {
+      "player": "Cardinals",
+      "position": "DEF",
+      "nflTeam": "Ari",
+      "posRank": 31,
+      "fantasyPoints": 42.0,
+      "rosteredBy": null
+    },
+    {
+      "player": "Cowboys",
+      "position": "DEF",
+      "nflTeam": "Dal",
+      "posRank": 32,
+      "fantasyPoints": 37.0,
+      "rosteredBy": null
+    }
+  ]
+}

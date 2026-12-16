@@ -1,0 +1,741 @@
+{
+  "season": 2026,
+  "regularSeasonWeeks": 14,
+  "source": "Commissioner-provided Yahoo screenshots in ChatGPT. Week 1 scores reconstructed from Week 2 cumulative PF and PA; Luke Week 13 from change in PF. All 12 records and PF totals reconcile to final standings. Matchups exclude playoffs.",
+  "standings": [
+    {
+      "manager": "Ross",
+      "slug": "ross",
+      "team": "Rob’s thumb print",
+      "rank": 1,
+      "wins": 9,
+      "losses": 5,
+      "ties": 0,
+      "pointsFor": 2876.07,
+      "pointsAgainst": 2557.62,
+      "qualified": true
+    },
+    {
+      "manager": "Tyler",
+      "slug": "tyler",
+      "team": "A Guy about a Horse",
+      "rank": 2,
+      "wins": 9,
+      "losses": 5,
+      "ties": 0,
+      "pointsFor": 2867.06,
+      "pointsAgainst": 2633.02,
+      "qualified": true
+    },
+    {
+      "manager": "Trey",
+      "slug": "trey",
+      "team": "BeauxnerSnatchers",
+      "rank": 3,
+      "wins": 8,
+      "losses": 6,
+      "ties": 0,
+      "pointsFor": 2716.62,
+      "pointsAgainst": 2664.53,
+      "qualified": true
+    },
+    {
+      "manager": "Luke",
+      "slug": "luke",
+      "team": "The Glorious Return",
+      "rank": 4,
+      "wins": 8,
+      "losses": 6,
+      "ties": 0,
+      "pointsFor": 2682.56,
+      "pointsAgainst": 2634.3,
+      "qualified": true
+    },
+    {
+      "manager": "Damaso",
+      "slug": "damaso",
+      "team": "Phleshlight Accessories",
+      "rank": 5,
+      "wins": 8,
+      "losses": 6,
+      "ties": 0,
+      "pointsFor": 2678.56,
+      "pointsAgainst": 2455.16,
+      "qualified": true
+    },
+    {
+      "manager": "Cody",
+      "slug": "cody",
+      "team": "Bieg Ballers",
+      "rank": 6,
+      "wins": 8,
+      "losses": 6,
+      "ties": 0,
+      "pointsFor": 2495.86,
+      "pointsAgainst": 2620.07,
+      "qualified": true
+    },
+    {
+      "manager": "Patrick",
+      "slug": "patrick",
+      "team": "King Cakes",
+      "rank": 7,
+      "wins": 7,
+      "losses": 7,
+      "ties": 0,
+      "pointsFor": 2510.77,
+      "pointsAgainst": 2444.13,
+      "qualified": false
+    },
+    {
+      "manager": "Greg",
+      "slug": "greg",
+      "team": "REO Teabagging",
+      "rank": 8,
+      "wins": 6,
+      "losses": 8,
+      "ties": 0,
+      "pointsFor": 2802.12,
+      "pointsAgainst": 2825.36,
+      "qualified": false
+    },
+    {
+      "manager": "Zach",
+      "slug": "zach",
+      "team": "Bend Over And Floss",
+      "rank": 9,
+      "wins": 6,
+      "losses": 8,
+      "ties": 0,
+      "pointsFor": 2419.01,
+      "pointsAgainst": 2441.66,
+      "qualified": false
+    },
+    {
+      "manager": "Phil",
+      "slug": "phil",
+      "team": "The Implication",
+      "rank": 10,
+      "wins": 6,
+      "losses": 8,
+      "ties": 0,
+      "pointsFor": 2375.39,
+      "pointsAgainst": 2582.8,
+      "qualified": false
+    },
+    {
+      "manager": "Austin",
+      "slug": "austin",
+      "team": "Cammy Cam Juice",
+      "rank": 11,
+      "wins": 5,
+      "losses": 9,
+      "ties": 0,
+      "pointsFor": 2322.65,
+      "pointsAgainst": 2502.7,
+      "qualified": false
+    },
+    {
+      "manager": "Rob",
+      "slug": "rob",
+      "team": "Its Da Robbery",
+      "rank": 12,
+      "wins": 4,
+      "losses": 10,
+      "ties": 0,
+      "pointsFor": 2327.24,
+      "pointsAgainst": 2712.56,
+      "qualified": false
+    }
+  ],
+  "matchups": [
+    {
+      "week": 1,
+      "manager1": "ross",
+      "manager2": "tyler",
+      "points1": 226.13,
+      "points2": 189.13
+    },
+    {
+      "week": 1,
+      "manager1": "trey",
+      "manager2": "greg",
+      "points1": 279.77,
+      "points2": 237.93
+    },
+    {
+      "week": 1,
+      "manager1": "luke",
+      "manager2": "austin",
+      "points1": 202.53,
+      "points2": 189.9
+    },
+    {
+      "week": 1,
+      "manager1": "damaso",
+      "manager2": "rob",
+      "points1": 172.93,
+      "points2": 142.17
+    },
+    {
+      "week": 1,
+      "manager1": "cody",
+      "manager2": "zach",
+      "points1": 151.93,
+      "points2": 201.23
+    },
+    {
+      "week": 1,
+      "manager1": "patrick",
+      "manager2": "phil",
+      "points1": 128.47,
+      "points2": 139.23
+    },
+    {
+      "week": 2,
+      "manager1": "luke",
+      "manager2": "tyler",
+      "points1": 151.6,
+      "points2": 127.1
+    },
+    {
+      "week": 2,
+      "manager1": "trey",
+      "manager2": "zach",
+      "points1": 179.13,
+      "points2": 161.1
+    },
+    {
+      "week": 2,
+      "manager1": "austin",
+      "manager2": "damaso",
+      "points1": 128.97,
+      "points2": 172.6
+    },
+    {
+      "week": 2,
+      "manager1": "rob",
+      "manager2": "greg",
+      "points1": 185.3,
+      "points2": 220.5
+    },
+    {
+      "week": 2,
+      "manager1": "ross",
+      "manager2": "patrick",
+      "points1": 209.5,
+      "points2": 167.67
+    },
+    {
+      "week": 2,
+      "manager1": "cody",
+      "manager2": "phil",
+      "points1": 159.53,
+      "points2": 190.9
+    },
+    {
+      "week": 3,
+      "manager1": "luke",
+      "manager2": "patrick",
+      "points1": 168.93,
+      "points2": 191.37
+    },
+    {
+      "week": 3,
+      "manager1": "tyler",
+      "manager2": "austin",
+      "points1": 205.4,
+      "points2": 204.7
+    },
+    {
+      "week": 3,
+      "manager1": "trey",
+      "manager2": "phil",
+      "points1": 159.3,
+      "points2": 163.1
+    },
+    {
+      "week": 3,
+      "manager1": "zach",
+      "manager2": "rob",
+      "points1": 173.2,
+      "points2": 155.8
+    },
+    {
+      "week": 3,
+      "manager1": "damaso",
+      "manager2": "greg",
+      "points1": 197.0,
+      "points2": 209.47
+    },
+    {
+      "week": 3,
+      "manager1": "ross",
+      "manager2": "cody",
+      "points1": 200.83,
+      "points2": 203.4
+    },
+    {
+      "week": 4,
+      "manager1": "luke",
+      "manager2": "cody",
+      "points1": 218.83,
+      "points2": 243.23
+    },
+    {
+      "week": 4,
+      "manager1": "tyler",
+      "manager2": "damaso",
+      "points1": 172.53,
+      "points2": 156.23
+    },
+    {
+      "week": 4,
+      "manager1": "trey",
+      "manager2": "ross",
+      "points1": 141.87,
+      "points2": 209.27
+    },
+    {
+      "week": 4,
+      "manager1": "zach",
+      "manager2": "greg",
+      "points1": 166.33,
+      "points2": 205.87
+    },
+    {
+      "week": 4,
+      "manager1": "austin",
+      "manager2": "patrick",
+      "points1": 156.3,
+      "points2": 152.1
+    },
+    {
+      "week": 4,
+      "manager1": "rob",
+      "manager2": "phil",
+      "points1": 227.63,
+      "points2": 242.33
+    },
+    {
+      "week": 5,
+      "manager1": "luke",
+      "manager2": "trey",
+      "points1": 244.57,
+      "points2": 201.17
+    },
+    {
+      "week": 5,
+      "manager1": "tyler",
+      "manager2": "patrick",
+      "points1": 282.07,
+      "points2": 309.53
+    },
+    {
+      "week": 5,
+      "manager1": "zach",
+      "manager2": "damaso",
+      "points1": 164.17,
+      "points2": 164.47
+    },
+    {
+      "week": 5,
+      "manager1": "austin",
+      "manager2": "cody",
+      "points1": 119.27,
+      "points2": 146.8
+    },
+    {
+      "week": 5,
+      "manager1": "rob",
+      "manager2": "ross",
+      "points1": 143.97,
+      "points2": 173.3
+    },
+    {
+      "week": 5,
+      "manager1": "greg",
+      "manager2": "phil",
+      "points1": 254.87,
+      "points2": 269.33
+    },
+    {
+      "week": 6,
+      "manager1": "luke",
+      "manager2": "rob",
+      "points1": 238.8,
+      "points2": 155.7
+    },
+    {
+      "week": 6,
+      "manager1": "tyler",
+      "manager2": "cody",
+      "points1": 163.67,
+      "points2": 167.0
+    },
+    {
+      "week": 6,
+      "manager1": "trey",
+      "manager2": "austin",
+      "points1": 183.7,
+      "points2": 163.77
+    },
+    {
+      "week": 6,
+      "manager1": "zach",
+      "manager2": "phil",
+      "points1": 134.6,
+      "points2": 123.5
+    },
+    {
+      "week": 6,
+      "manager1": "damaso",
+      "manager2": "patrick",
+      "points1": 146.7,
+      "points2": 192.17
+    },
+    {
+      "week": 6,
+      "manager1": "greg",
+      "manager2": "ross",
+      "points1": 184.4,
+      "points2": 219.3
+    },
+    {
+      "week": 7,
+      "manager1": "luke",
+      "manager2": "greg",
+      "points1": 211.93,
+      "points2": 188.43
+    },
+    {
+      "week": 7,
+      "manager1": "tyler",
+      "manager2": "trey",
+      "points1": 191.37,
+      "points2": 196.4
+    },
+    {
+      "week": 7,
+      "manager1": "zach",
+      "manager2": "ross",
+      "points1": 159.17,
+      "points2": 196.13
+    },
+    {
+      "week": 7,
+      "manager1": "austin",
+      "manager2": "rob",
+      "points1": 169.77,
+      "points2": 174.63
+    },
+    {
+      "week": 7,
+      "manager1": "damaso",
+      "manager2": "phil",
+      "points1": 226.57,
+      "points2": 177.6
+    },
+    {
+      "week": 7,
+      "manager1": "patrick",
+      "manager2": "cody",
+      "points1": 192.6,
+      "points2": 178.8
+    },
+    {
+      "week": 8,
+      "manager1": "luke",
+      "manager2": "zach",
+      "points1": 186.4,
+      "points2": 211.1
+    },
+    {
+      "week": 8,
+      "manager1": "tyler",
+      "manager2": "rob",
+      "points1": 247.93,
+      "points2": 124.6
+    },
+    {
+      "week": 8,
+      "manager1": "trey",
+      "manager2": "patrick",
+      "points1": 200.77,
+      "points2": 137.87
+    },
+    {
+      "week": 8,
+      "manager1": "austin",
+      "manager2": "greg",
+      "points1": 174.5,
+      "points2": 173.07
+    },
+    {
+      "week": 8,
+      "manager1": "damaso",
+      "manager2": "cody",
+      "points1": 204.7,
+      "points2": 119.1
+    },
+    {
+      "week": 8,
+      "manager1": "ross",
+      "manager2": "phil",
+      "points1": 181.37,
+      "points2": 227.17
+    },
+    {
+      "week": 9,
+      "manager1": "luke",
+      "manager2": "phil",
+      "points1": 191.03,
+      "points2": 135.8
+    },
+    {
+      "week": 9,
+      "manager1": "tyler",
+      "manager2": "greg",
+      "points1": 229.0,
+      "points2": 170.27
+    },
+    {
+      "week": 9,
+      "manager1": "trey",
+      "manager2": "cody",
+      "points1": 170.4,
+      "points2": 182.67
+    },
+    {
+      "week": 9,
+      "manager1": "zach",
+      "manager2": "austin",
+      "points1": 163.37,
+      "points2": 180.3
+    },
+    {
+      "week": 9,
+      "manager1": "damaso",
+      "manager2": "ross",
+      "points1": 229.6,
+      "points2": 127.5
+    },
+    {
+      "week": 9,
+      "manager1": "rob",
+      "manager2": "patrick",
+      "points1": 149.43,
+      "points2": 208.53
+    },
+    {
+      "week": 10,
+      "manager1": "luke",
+      "manager2": "ross",
+      "points1": 142.57,
+      "points2": 265.37
+    },
+    {
+      "week": 10,
+      "manager1": "tyler",
+      "manager2": "zach",
+      "points1": 201.13,
+      "points2": 200.87
+    },
+    {
+      "week": 10,
+      "manager1": "trey",
+      "manager2": "damaso",
+      "points1": 194.77,
+      "points2": 184.37
+    },
+    {
+      "week": 10,
+      "manager1": "austin",
+      "manager2": "phil",
+      "points1": 185.6,
+      "points2": 119.0
+    },
+    {
+      "week": 10,
+      "manager1": "rob",
+      "manager2": "cody",
+      "points1": 196.67,
+      "points2": 178.03
+    },
+    {
+      "week": 10,
+      "manager1": "greg",
+      "manager2": "patrick",
+      "points1": 198.7,
+      "points2": 175.7
+    },
+    {
+      "week": 11,
+      "manager1": "luke",
+      "manager2": "damaso",
+      "points1": 199.37,
+      "points2": 175.83
+    },
+    {
+      "week": 11,
+      "manager1": "tyler",
+      "manager2": "phil",
+      "points1": 215.03,
+      "points2": 148.83
+    },
+    {
+      "week": 11,
+      "manager1": "trey",
+      "manager2": "rob",
+      "points1": 224.67,
+      "points2": 162.47
+    },
+    {
+      "week": 11,
+      "manager1": "zach",
+      "manager2": "patrick",
+      "points1": 183.5,
+      "points2": 160.93
+    },
+    {
+      "week": 11,
+      "manager1": "austin",
+      "manager2": "ross",
+      "points1": 148.97,
+      "points2": 146.37
+    },
+    {
+      "week": 11,
+      "manager1": "greg",
+      "manager2": "cody",
+      "points1": 190.97,
+      "points2": 200.3
+    },
+    {
+      "week": 12,
+      "manager1": "luke",
+      "manager2": "austin",
+      "points1": 226.6,
+      "points2": 179.0
+    },
+    {
+      "week": 12,
+      "manager1": "tyler",
+      "manager2": "ross",
+      "points1": 273.2,
+      "points2": 266.2
+    },
+    {
+      "week": 12,
+      "manager1": "trey",
+      "manager2": "greg",
+      "points1": 214.3,
+      "points2": 224.37
+    },
+    {
+      "week": 12,
+      "manager1": "zach",
+      "manager2": "cody",
+      "points1": 145.8,
+      "points2": 192.77
+    },
+    {
+      "week": 12,
+      "manager1": "damaso",
+      "manager2": "rob",
+      "points1": 226.0,
+      "points2": 218.4
+    },
+    {
+      "week": 12,
+      "manager1": "patrick",
+      "manager2": "phil",
+      "points1": 172.9,
+      "points2": 97.13
+    },
+    {
+      "week": 13,
+      "manager1": "luke",
+      "manager2": "tyler",
+      "points1": 155.53,
+      "points2": 184.8
+    },
+    {
+      "week": 13,
+      "manager1": "trey",
+      "manager2": "zach",
+      "points1": 185.7,
+      "points2": 218.8
+    },
+    {
+      "week": 13,
+      "manager1": "austin",
+      "manager2": "damaso",
+      "points1": 166.47,
+      "points2": 251.83
+    },
+    {
+      "week": 13,
+      "manager1": "rob",
+      "manager2": "greg",
+      "points1": 132.87,
+      "points2": 100.8
+    },
+    {
+      "week": 13,
+      "manager1": "ross",
+      "manager2": "patrick",
+      "points1": 189.2,
+      "points2": 135.43
+    },
+    {
+      "week": 13,
+      "manager1": "cody",
+      "manager2": "phil",
+      "points1": 161.23,
+      "points2": 158.6
+    },
+    {
+      "week": 14,
+      "manager1": "luke",
+      "manager2": "patrick",
+      "points1": 143.87,
+      "points2": 185.5
+    },
+    {
+      "week": 14,
+      "manager1": "tyler",
+      "manager2": "austin",
+      "points1": 184.7,
+      "points2": 155.13
+    },
+    {
+      "week": 14,
+      "manager1": "trey",
+      "manager2": "phil",
+      "points1": 184.67,
+      "points2": 182.87
+    },
+    {
+      "week": 14,
+      "manager1": "zach",
+      "manager2": "rob",
+      "points1": 135.77,
+      "points2": 157.6
+    },
+    {
+      "week": 14,
+      "manager1": "damaso",
+      "manager2": "greg",
+      "points1": 169.73,
+      "points2": 242.47
+    },
+    {
+      "week": 14,
+      "manager1": "ross",
+      "manager2": "cody",
+      "points1": 265.6,
+      "points2": 211.07
+    }
+  ]
+}

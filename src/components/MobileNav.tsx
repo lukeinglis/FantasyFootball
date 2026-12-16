@@ -28,6 +28,7 @@ const MORE_ITEMS: NavItem[] = [
   { href: "/stats", label: "Stats & Rankings" },
   { href: "/head-to-head", label: "Head-to-Head" },
   { href: "/history", label: "History" },
+  { href: "/reviews", label: "Season Reviews" },
   { href: "/managers", label: "Managers" },
   { href: "/wall-of-shame", label: "Wall of Shame" },
   { href: "/payouts", label: "Payouts" },

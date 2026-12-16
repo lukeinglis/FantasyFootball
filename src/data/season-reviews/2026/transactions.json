@@ -1,0 +1,1593 @@
+{
+  "season": 2026,
+  "source": "Yahoo per-team Recent Transactions pages, screenshotted by the commissioner on 15 December 2026 (15 screens, team by team). Rob's 24 rows derived here are identical to his independently transcribed log, and 220 of 223 rows reconcile against the final rosters. The log contains drops and other actions, so its length is NOT Yahoo's move count.",
+  "knownIncomplete": [
+    {
+      "manager": "zach",
+      "reason": "Page 1 holds a full 24 rows and stops at 23 September, which means a second page was not captured. Early-season moves are missing."
+    },
+    {
+      "manager": "tyler",
+      "reason": "One row on page 2 (25 September, 4:11 pm) is covered by an ad overlay: the drop is legible but the add is not, so the row is omitted rather than guessed. A further row above it may be fully hidden — Jaxson Dart was added on 25 September and is not on the final roster, so his release is unaccounted for."
+    },
+    {
+      "manager": "austin",
+      "reason": "Screenshot appears cropped at the foot of the page; rows older than 7 October may be missing."
+    },
+    {
+      "manager": "ross",
+      "reason": "Screenshot appears cropped at the foot of the page; rows older than 30 September may be missing."
+    },
+    {
+      "manager": "patrick",
+      "reason": "Screenshot appears cropped at the foot of the page; rows older than 30 September may be missing."
+    },
+    {
+      "manager": "phil",
+      "reason": "Screenshot appears cropped at the foot of the page; rows older than 7 October may be missing."
+    }
+  ],
+  "transactions": [
+    {
+      "manager": "ross",
+      "date": "2026-09-30",
+      "type": "Waiver",
+      "added": "Kenyon Sadiq",
+      "dropped": "Devin Duvernay"
+    },
+    {
+      "manager": "ross",
+      "date": "2026-10-14",
+      "type": "Waiver",
+      "added": "Matt Gay",
+      "dropped": "Kenyon Sadiq"
+    },
+    {
+      "manager": "ross",
+      "date": "2026-10-28",
+      "type": "Waiver",
+      "added": "Brenton Strange",
+      "dropped": "Jake Bates"
+    },
+    {
+      "manager": "ross",
+      "date": "2026-11-04",
+      "type": "FA",
+      "added": "Ryan Flournoy",
+      "dropped": "Zachariah Branch"
+    },
+    {
+      "manager": "ross",
+      "date": "2026-11-18",
+      "type": "FA",
+      "added": "Steelers",
+      "dropped": "Brenton Strange"
+    },
+    {
+      "manager": "ross",
+      "date": "2026-11-22",
+      "type": "FA",
+      "added": "Roman Wilson",
+      "dropped": "Rams"
+    },
+    {
+      "manager": "ross",
+      "date": "2026-11-22",
+      "type": "FA",
+      "added": "Max Hurleman",
+      "dropped": "Kaden Wetjen"
+    },
+    {
+      "manager": "ross",
+      "date": "2026-11-27",
+      "type": "FA",
+      "added": "Buccaneers",
+      "dropped": "Steelers"
+    },
+    {
+      "manager": "ross",
+      "date": "2026-12-03",
+      "type": "FA",
+      "added": "Drew Stevens",
+      "dropped": "Malik Washington"
+    },
+    {
+      "manager": "ross",
+      "date": "2026-12-04",
+      "type": "FA",
+      "added": "Devin Singletary",
+      "dropped": "Tyler Shough"
+    },
+    {
+      "manager": "ross",
+      "date": "2026-12-06",
+      "type": "FA",
+      "added": "Bo Nix",
+      "dropped": null
+    },
+    {
+      "manager": "ross",
+      "date": "2026-12-09",
+      "type": "Waiver",
+      "added": "J.K. Dobbins",
+      "dropped": "Drew Stevens"
+    },
+    {
+      "manager": "tyler",
+      "date": "2026-09-01",
+      "type": "FA",
+      "added": "Barion Brown",
+      "dropped": "Ray Davis"
+    },
+    {
+      "manager": "tyler",
+      "date": "2026-09-16",
+      "type": "Waiver",
+      "added": "Seth McGowan",
+      "dropped": "Tyjae Spears"
+    },
+    {
+      "manager": "tyler",
+      "date": "2026-09-23",
+      "type": "FA",
+      "added": "Juwan Johnson",
+      "dropped": "Chris Rodriguez Jr."
+    },
+    {
+      "manager": "tyler",
+      "date": "2026-09-23",
+      "type": "FA",
+      "added": "Bryce Young",
+      "dropped": "Seth McGowan"
+    },
+    {
+      "manager": "tyler",
+      "date": "2026-09-25",
+      "type": "FA",
+      "added": "Isaiah Williams",
+      "dropped": null
+    },
+    {
+      "manager": "tyler",
+      "date": "2026-09-25",
+      "type": "Waiver",
+      "added": "Jaxson Dart",
+      "dropped": "Harrison Mevis"
+    },
+    {
+      "manager": "tyler",
+      "date": "2026-10-01",
+      "type": "FA",
+      "added": "Josh Cameron",
+      "dropped": "Jayden Reed"
+    },
+    {
+      "manager": "tyler",
+      "date": "2026-10-07",
+      "type": "FA",
+      "added": "Aaron Rodgers",
+      "dropped": "Justin Herbert"
+    },
+    {
+      "manager": "tyler",
+      "date": "2026-10-07",
+      "type": "FA",
+      "added": "Jaguars",
+      "dropped": "Lions"
+    },
+    {
+      "manager": "tyler",
+      "date": "2026-10-07",
+      "type": "FA",
+      "added": "Harrison Mevis",
+      "dropped": "Josh Cameron"
+    },
+    {
+      "manager": "tyler",
+      "date": "2026-10-07",
+      "type": "Waiver",
+      "added": "Dohnte Meyers",
+      "dropped": "Tyler Bass"
+    },
+    {
+      "manager": "tyler",
+      "date": "2026-10-14",
+      "type": "Waiver",
+      "added": "Harrison Butker",
+      "dropped": "Harrison Mevis"
+    },
+    {
+      "manager": "tyler",
+      "date": "2026-10-21",
+      "type": "Waiver",
+      "added": "Jets",
+      "dropped": "Jaguars"
+    },
+    {
+      "manager": "tyler",
+      "date": "2026-10-28",
+      "type": "Waiver",
+      "added": "Cam Little",
+      "dropped": "Harrison Butker"
+    },
+    {
+      "manager": "tyler",
+      "date": "2026-10-28",
+      "type": "Waiver",
+      "added": "Seahawks",
+      "dropped": "Jets"
+    },
+    {
+      "manager": "tyler",
+      "date": "2026-10-30",
+      "type": "Waiver",
+      "added": "Geno Smith",
+      "dropped": "Juwan Johnson"
+    },
+    {
+      "manager": "tyler",
+      "date": "2026-11-04",
+      "type": "Waiver",
+      "added": "Deshaun Watson",
+      "dropped": "Geno Smith"
+    },
+    {
+      "manager": "tyler",
+      "date": "2026-11-05",
+      "type": "FA",
+      "added": "DeMario Douglas",
+      "dropped": "Deshaun Watson"
+    },
+    {
+      "manager": "tyler",
+      "date": "2026-11-11",
+      "type": "Waiver",
+      "added": "Hunter Henry",
+      "dropped": "Brian Thomas Jr."
+    },
+    {
+      "manager": "tyler",
+      "date": "2026-11-18",
+      "type": "Waiver",
+      "added": "Rhamondre Stevenson",
+      "dropped": "Hunter Henry"
+    },
+    {
+      "manager": "tyler",
+      "date": "2026-11-18",
+      "type": "Waiver",
+      "added": "Broncos",
+      "dropped": "Seahawks"
+    },
+    {
+      "manager": "tyler",
+      "date": "2026-11-25",
+      "type": "Waiver",
+      "added": "Deshaun Watson",
+      "dropped": "Aaron Rodgers"
+    },
+    {
+      "manager": "tyler",
+      "date": "2026-11-26",
+      "type": "FA",
+      "added": "Brenton Strange",
+      "dropped": "DeMario Douglas"
+    },
+    {
+      "manager": "tyler",
+      "date": "2026-12-02",
+      "type": "FA",
+      "added": "Xavier Gipson",
+      "dropped": "Rachaad White"
+    },
+    {
+      "manager": "tyler",
+      "date": "2026-12-02",
+      "type": "FA",
+      "added": "Baker Mayfield",
+      "dropped": "Deshaun Watson"
+    },
+    {
+      "manager": "tyler",
+      "date": "2026-12-04",
+      "type": "FA",
+      "added": "Darren Waller",
+      "dropped": "Brenton Strange"
+    },
+    {
+      "manager": "tyler",
+      "date": "2026-12-09",
+      "type": "Waiver",
+      "added": "Devontez Walker",
+      "dropped": "Baker Mayfield"
+    },
+    {
+      "manager": "tyler",
+      "date": "2026-12-09",
+      "type": "Waiver",
+      "added": "Brenton Strange",
+      "dropped": "Darren Waller"
+    },
+    {
+      "manager": "tyler",
+      "date": "2026-12-12",
+      "type": "FA",
+      "added": "Ameer Abdullah",
+      "dropped": "Braelon Allen"
+    },
+    {
+      "manager": "tyler",
+      "date": "2026-12-12",
+      "type": "FA",
+      "added": "Dylan Sampson",
+      "dropped": "Barion Brown"
+    },
+    {
+      "manager": "trey",
+      "date": "2026-08-31",
+      "type": "FA",
+      "added": "Tyrone Tracy Jr.",
+      "dropped": null
+    },
+    {
+      "manager": "trey",
+      "date": "2026-09-09",
+      "type": "FA",
+      "added": "Greg Dulcich",
+      "dropped": "Tyrone Tracy Jr."
+    },
+    {
+      "manager": "trey",
+      "date": "2026-09-16",
+      "type": "FA",
+      "added": "Mike Gesicki",
+      "dropped": "Greg Dulcich"
+    },
+    {
+      "manager": "trey",
+      "date": "2026-09-16",
+      "type": "Waiver",
+      "added": "Devaughn Vele",
+      "dropped": "Camden Brown"
+    },
+    {
+      "manager": "trey",
+      "date": "2026-09-23",
+      "type": "FA",
+      "added": "Jaylin Lane",
+      "dropped": "Rashid Shaheed"
+    },
+    {
+      "manager": "trey",
+      "date": "2026-09-23",
+      "type": "FA",
+      "added": "Chris Moore",
+      "dropped": "Eli Heidenreich"
+    },
+    {
+      "manager": "trey",
+      "date": "2026-09-30",
+      "type": "Waiver",
+      "added": "Skyy Moore",
+      "dropped": "Chris Moore"
+    },
+    {
+      "manager": "trey",
+      "date": "2026-09-30",
+      "type": "Waiver",
+      "added": "Jaylen Wright",
+      "dropped": "Jaylin Lane"
+    },
+    {
+      "manager": "trey",
+      "date": "2026-10-07",
+      "type": "FA",
+      "added": "Jaylin Noel",
+      "dropped": "Jaylen Wright"
+    },
+    {
+      "manager": "trey",
+      "date": "2026-10-07",
+      "type": "FA",
+      "added": "Seth McGowan",
+      "dropped": "Skyy Moore"
+    },
+    {
+      "manager": "trey",
+      "date": "2026-10-14",
+      "type": "Waiver",
+      "added": "Tyler Bass",
+      "dropped": "Mike Gesicki"
+    },
+    {
+      "manager": "trey",
+      "date": "2026-10-29",
+      "type": "Drop",
+      "added": null,
+      "dropped": "Jaylin Noel"
+    },
+    {
+      "manager": "trey",
+      "date": "2026-10-30",
+      "type": "FA",
+      "added": "Marvin Mims Jr.",
+      "dropped": "Tyler Bass"
+    },
+    {
+      "manager": "trey",
+      "date": "2026-11-04",
+      "type": "Waiver",
+      "added": "Saints",
+      "dropped": "Steelers"
+    },
+    {
+      "manager": "trey",
+      "date": "2026-11-11",
+      "type": "Waiver",
+      "added": "Corey Kiner",
+      "dropped": "Marvin Mims Jr."
+    },
+    {
+      "manager": "trey",
+      "date": "2026-11-18",
+      "type": "Waiver",
+      "added": "49ers",
+      "dropped": "Saints"
+    },
+    {
+      "manager": "trey",
+      "date": "2026-11-29",
+      "type": "FA",
+      "added": "Hunter Henry",
+      "dropped": "Corey Kiner"
+    },
+    {
+      "manager": "trey",
+      "date": "2026-12-03",
+      "type": "FA",
+      "added": "Devontez Walker",
+      "dropped": "Devaughn Vele"
+    },
+    {
+      "manager": "trey",
+      "date": "2026-12-06",
+      "type": "FA",
+      "added": "Marvin Harrison Jr.",
+      "dropped": "Ashton Dulin"
+    },
+    {
+      "manager": "trey",
+      "date": "2026-12-06",
+      "type": "FA",
+      "added": "Ashton Dulin",
+      "dropped": "Devontez Walker"
+    },
+    {
+      "manager": "trey",
+      "date": "2026-12-06",
+      "type": "FA",
+      "added": "Britain Covey",
+      "dropped": "Seth McGowan"
+    },
+    {
+      "manager": "luke",
+      "date": "2026-08-31",
+      "type": "FA",
+      "added": "Ravens",
+      "dropped": null
+    },
+    {
+      "manager": "luke",
+      "date": "2026-09-16",
+      "type": "Waiver",
+      "added": "Raheim Sanders",
+      "dropped": "Ravens"
+    },
+    {
+      "manager": "luke",
+      "date": "2026-09-20",
+      "type": "FA",
+      "added": "49ers",
+      "dropped": "Ja'Kobi Lane"
+    },
+    {
+      "manager": "luke",
+      "date": "2026-09-27",
+      "type": "FA",
+      "added": "Rashid Shaheed",
+      "dropped": "Jalen McMillan"
+    },
+    {
+      "manager": "luke",
+      "date": "2026-09-30",
+      "type": "FA",
+      "added": "Bills",
+      "dropped": "Alec Pierce"
+    },
+    {
+      "manager": "luke",
+      "date": "2026-09-30",
+      "type": "Waiver",
+      "added": "Ollie Gordon II",
+      "dropped": "49ers"
+    },
+    {
+      "manager": "luke",
+      "date": "2026-10-07",
+      "type": "Waiver",
+      "added": "Keon Coleman",
+      "dropped": "James Conner"
+    },
+    {
+      "manager": "luke",
+      "date": "2026-10-09",
+      "type": "FA",
+      "added": "Raiders",
+      "dropped": "Bills"
+    },
+    {
+      "manager": "luke",
+      "date": "2026-10-14",
+      "type": "FA",
+      "added": "Brenton Strange",
+      "dropped": "Raheim Sanders"
+    },
+    {
+      "manager": "luke",
+      "date": "2026-10-14",
+      "type": "FA",
+      "added": "Colts",
+      "dropped": "Raiders"
+    },
+    {
+      "manager": "luke",
+      "date": "2026-10-21",
+      "type": "FA",
+      "added": "Cowboys",
+      "dropped": "Colts"
+    },
+    {
+      "manager": "luke",
+      "date": "2026-10-21",
+      "type": "FA",
+      "added": "Geno Smith",
+      "dropped": "Kayshon Boutte"
+    },
+    {
+      "manager": "luke",
+      "date": "2026-10-21",
+      "type": "Waiver",
+      "added": "Omar Cooper Jr.",
+      "dropped": "Brenton Strange"
+    },
+    {
+      "manager": "luke",
+      "date": "2026-10-28",
+      "type": "Drop",
+      "added": null,
+      "dropped": "Geno Smith"
+    },
+    {
+      "manager": "luke",
+      "date": "2026-10-31",
+      "type": "FA",
+      "added": "Buccaneers",
+      "dropped": null
+    },
+    {
+      "manager": "luke",
+      "date": "2026-11-01",
+      "type": "FA",
+      "added": "Wan'Dale Robinson",
+      "dropped": "Cowboys"
+    },
+    {
+      "manager": "luke",
+      "date": "2026-11-04",
+      "type": "FA",
+      "added": "Cowboys",
+      "dropped": "Wan'Dale Robinson"
+    },
+    {
+      "manager": "luke",
+      "date": "2026-11-04",
+      "type": "Waiver",
+      "added": "Adonai Mitchell",
+      "dropped": "Buccaneers"
+    },
+    {
+      "manager": "luke",
+      "date": "2026-11-11",
+      "type": "FA",
+      "added": "Ravens",
+      "dropped": "Cowboys"
+    },
+    {
+      "manager": "luke",
+      "date": "2026-11-11",
+      "type": "Waiver",
+      "added": "Kaleb Johnson",
+      "dropped": "Brandon Aubrey"
+    },
+    {
+      "manager": "luke",
+      "date": "2026-11-13",
+      "type": "FA",
+      "added": "Brandon Aubrey",
+      "dropped": null
+    },
+    {
+      "manager": "luke",
+      "date": "2026-11-13",
+      "type": "Drop",
+      "added": null,
+      "dropped": "Marvin Harrison Jr."
+    },
+    {
+      "manager": "luke",
+      "date": "2026-11-26",
+      "type": "FA",
+      "added": "Jets",
+      "dropped": "Ravens"
+    },
+    {
+      "manager": "luke",
+      "date": "2026-12-02",
+      "type": "FA",
+      "added": "Bills",
+      "dropped": "Jets"
+    },
+    {
+      "manager": "luke",
+      "date": "2026-12-06",
+      "type": "FA",
+      "added": "Marvin Mims Jr.",
+      "dropped": "Adonai Mitchell"
+    },
+    {
+      "manager": "luke",
+      "date": "2026-12-06",
+      "type": "FA",
+      "added": "Ameer Abdullah",
+      "dropped": "Kaleb Johnson"
+    },
+    {
+      "manager": "luke",
+      "date": "2026-12-06",
+      "type": "FA",
+      "added": "Shedeur Sanders",
+      "dropped": "Omar Cooper Jr."
+    },
+    {
+      "manager": "luke",
+      "date": "2026-12-09",
+      "type": "FA",
+      "added": "Zavion Thomas",
+      "dropped": "Keon Coleman"
+    },
+    {
+      "manager": "luke",
+      "date": "2026-12-09",
+      "type": "FA",
+      "added": "Bears",
+      "dropped": "Bills"
+    },
+    {
+      "manager": "luke",
+      "date": "2026-12-09",
+      "type": "FA",
+      "added": "Spencer Shrader",
+      "dropped": "Brandon Aubrey"
+    },
+    {
+      "manager": "luke",
+      "date": "2026-12-09",
+      "type": "Waiver",
+      "added": "Sione Vaki",
+      "dropped": "Ameer Abdullah"
+    },
+    {
+      "manager": "damaso",
+      "date": "2026-10-13",
+      "type": "FA",
+      "added": "Lions",
+      "dropped": "Chargers"
+    },
+    {
+      "manager": "damaso",
+      "date": "2026-10-15",
+      "type": "FA",
+      "added": "Wan'Dale Robinson",
+      "dropped": "Tyler Allgeier"
+    },
+    {
+      "manager": "damaso",
+      "date": "2026-10-15",
+      "type": "FA",
+      "added": "49ers",
+      "dropped": "Lions"
+    },
+    {
+      "manager": "damaso",
+      "date": "2026-10-17",
+      "type": "FA",
+      "added": "Dameon Pierce",
+      "dropped": null
+    },
+    {
+      "manager": "damaso",
+      "date": "2026-10-19",
+      "type": "Drop",
+      "added": null,
+      "dropped": "Jalen Hurts"
+    },
+    {
+      "manager": "damaso",
+      "date": "2026-10-21",
+      "type": "FA",
+      "added": "J.J. McCarthy",
+      "dropped": "Wan'Dale Robinson"
+    },
+    {
+      "manager": "damaso",
+      "date": "2026-10-28",
+      "type": "FA",
+      "added": "Kimani Vidal",
+      "dropped": null
+    },
+    {
+      "manager": "damaso",
+      "date": "2026-10-28",
+      "type": "Drop",
+      "added": null,
+      "dropped": "Terry McLaurin"
+    },
+    {
+      "manager": "damaso",
+      "date": "2026-10-28",
+      "type": "Drop",
+      "added": null,
+      "dropped": "Dameon Pierce"
+    },
+    {
+      "manager": "damaso",
+      "date": "2026-10-28",
+      "type": "FA",
+      "added": "Chiefs",
+      "dropped": "49ers"
+    },
+    {
+      "manager": "damaso",
+      "date": "2026-11-01",
+      "type": "FA",
+      "added": "Denzel Boston",
+      "dropped": null
+    },
+    {
+      "manager": "damaso",
+      "date": "2026-11-04",
+      "type": "FA",
+      "added": "Jake Bates",
+      "dropped": "Tyler Loop"
+    },
+    {
+      "manager": "damaso",
+      "date": "2026-11-11",
+      "type": "FA",
+      "added": "Tank Dell",
+      "dropped": "J.J. McCarthy"
+    },
+    {
+      "manager": "damaso",
+      "date": "2026-11-19",
+      "type": "FA",
+      "added": "J.J. McCarthy",
+      "dropped": "Kimani Vidal"
+    },
+    {
+      "manager": "cody",
+      "date": "2026-09-03",
+      "type": "Waiver",
+      "added": "Ray Davis",
+      "dropped": "Kyler Murray"
+    },
+    {
+      "manager": "cody",
+      "date": "2026-09-16",
+      "type": "Waiver",
+      "added": "Emmett Johnson",
+      "dropped": "De'Zhaun Stribling"
+    },
+    {
+      "manager": "cody",
+      "date": "2026-09-17",
+      "type": "FA",
+      "added": "T.J. Hockenson",
+      "dropped": "Juwan Johnson"
+    },
+    {
+      "manager": "cody",
+      "date": "2026-09-20",
+      "type": "FA",
+      "added": "Chiefs",
+      "dropped": "Jaguars"
+    },
+    {
+      "manager": "cody",
+      "date": "2026-09-23",
+      "type": "FA",
+      "added": "Harrison Butker",
+      "dropped": "Cairo Santos"
+    },
+    {
+      "manager": "cody",
+      "date": "2026-09-30",
+      "type": "Waiver",
+      "added": "Ravens",
+      "dropped": "Chiefs"
+    },
+    {
+      "manager": "cody",
+      "date": "2026-10-01",
+      "type": "FA",
+      "added": "A.J. Dillon",
+      "dropped": "Ray Davis"
+    },
+    {
+      "manager": "cody",
+      "date": "2026-10-02",
+      "type": "FA",
+      "added": "Emanuel Wilson",
+      "dropped": "Emmett Johnson"
+    },
+    {
+      "manager": "cody",
+      "date": "2026-10-07",
+      "type": "Waiver",
+      "added": "Bengals",
+      "dropped": "Ravens"
+    },
+    {
+      "manager": "cody",
+      "date": "2026-10-07",
+      "type": "Waiver",
+      "added": "Spencer Shrader",
+      "dropped": "Harrison Butker"
+    },
+    {
+      "manager": "cody",
+      "date": "2026-10-14",
+      "type": "Waiver",
+      "added": "Chiefs",
+      "dropped": "Bengals"
+    },
+    {
+      "manager": "cody",
+      "date": "2026-10-21",
+      "type": "FA",
+      "added": "Titans",
+      "dropped": "Chiefs"
+    },
+    {
+      "manager": "cody",
+      "date": "2026-10-21",
+      "type": "Waiver",
+      "added": "Samaje Perine",
+      "dropped": "A.J. Dillon"
+    },
+    {
+      "manager": "cody",
+      "date": "2026-10-28",
+      "type": "Waiver",
+      "added": "Cairo Santos",
+      "dropped": "Spencer Shrader"
+    },
+    {
+      "manager": "cody",
+      "date": "2026-10-28",
+      "type": "Waiver",
+      "added": "Bengals",
+      "dropped": "Titans"
+    },
+    {
+      "manager": "cody",
+      "date": "2026-10-29",
+      "type": "FA",
+      "added": "Trevor Etienne",
+      "dropped": null
+    },
+    {
+      "manager": "cody",
+      "date": "2026-10-29",
+      "type": "Drop",
+      "added": null,
+      "dropped": "Jonathon Brooks"
+    },
+    {
+      "manager": "cody",
+      "date": "2026-11-04",
+      "type": "Waiver",
+      "added": "Lions",
+      "dropped": "Bengals"
+    },
+    {
+      "manager": "cody",
+      "date": "2026-11-11",
+      "type": "Waiver",
+      "added": "Tyler Bass",
+      "dropped": "Cairo Santos"
+    },
+    {
+      "manager": "cody",
+      "date": "2026-11-11",
+      "type": "Waiver",
+      "added": "Bills",
+      "dropped": "Lions"
+    },
+    {
+      "manager": "cody",
+      "date": "2026-11-18",
+      "type": "Waiver",
+      "added": "Justice Hill",
+      "dropped": "Trevor Etienne"
+    },
+    {
+      "manager": "cody",
+      "date": "2026-11-25",
+      "type": "Waiver",
+      "added": "Commanders",
+      "dropped": "Bills"
+    },
+    {
+      "manager": "cody",
+      "date": "2026-11-27",
+      "type": "FA",
+      "added": "Sam Darnold",
+      "dropped": "Keaton Mitchell"
+    },
+    {
+      "manager": "cody",
+      "date": "2026-12-01",
+      "type": "Drop",
+      "added": null,
+      "dropped": "Bo Nix"
+    },
+    {
+      "manager": "cody",
+      "date": "2026-12-02",
+      "type": "Waiver",
+      "added": "Cooper Kupp",
+      "dropped": null
+    },
+    {
+      "manager": "cody",
+      "date": "2026-12-02",
+      "type": "Waiver",
+      "added": "Bengals",
+      "dropped": "Commanders"
+    },
+    {
+      "manager": "cody",
+      "date": "2026-12-09",
+      "type": "FA",
+      "added": "Browns",
+      "dropped": "Bengals"
+    },
+    {
+      "manager": "patrick",
+      "date": "2026-09-30",
+      "type": "Waiver",
+      "added": "Sam Darnold",
+      "dropped": "Baker Mayfield"
+    },
+    {
+      "manager": "patrick",
+      "date": "2026-10-28",
+      "type": "FA",
+      "added": "Andy Borregales",
+      "dropped": "Dontayvion Wicks"
+    },
+    {
+      "manager": "patrick",
+      "date": "2026-10-29",
+      "type": "FA",
+      "added": "Packers",
+      "dropped": "Jordan Addison"
+    },
+    {
+      "manager": "patrick",
+      "date": "2026-11-11",
+      "type": "Waiver",
+      "added": "Devin Duvernay",
+      "dropped": "Packers"
+    },
+    {
+      "manager": "patrick",
+      "date": "2026-11-11",
+      "type": "Waiver",
+      "added": "Geno Smith",
+      "dropped": "Sam Darnold"
+    },
+    {
+      "manager": "patrick",
+      "date": "2026-11-11",
+      "type": "Waiver",
+      "added": "Wan'Dale Robinson",
+      "dropped": "Andy Borregales"
+    },
+    {
+      "manager": "patrick",
+      "date": "2026-11-19",
+      "type": "FA",
+      "added": "Justin Herbert",
+      "dropped": null
+    },
+    {
+      "manager": "patrick",
+      "date": "2026-12-02",
+      "type": "FA",
+      "added": "Josh Cameron",
+      "dropped": "Devin Duvernay"
+    },
+    {
+      "manager": "patrick",
+      "date": "2026-12-02",
+      "type": "Waiver",
+      "added": "Joe Milton",
+      "dropped": "J.K. Dobbins"
+    },
+    {
+      "manager": "greg",
+      "date": "2026-09-23",
+      "type": "FA",
+      "added": "Jacoby Brissett",
+      "dropped": "Jaxson Dart"
+    },
+    {
+      "manager": "greg",
+      "date": "2026-10-16",
+      "type": "FA",
+      "added": "Blake Grupe",
+      "dropped": "Quentin Johnston"
+    },
+    {
+      "manager": "greg",
+      "date": "2026-11-19",
+      "type": "FA",
+      "added": "Giants",
+      "dropped": null
+    },
+    {
+      "manager": "greg",
+      "date": "2026-11-19",
+      "type": "Drop",
+      "added": null,
+      "dropped": "Blake Grupe"
+    },
+    {
+      "manager": "zach",
+      "date": "2026-09-23",
+      "type": "Waiver",
+      "added": "Denzel Boston",
+      "dropped": "Wan'Dale Robinson"
+    },
+    {
+      "manager": "zach",
+      "date": "2026-10-07",
+      "type": "Waiver",
+      "added": "Will Shipley",
+      "dropped": "Chris Godwin Jr."
+    },
+    {
+      "manager": "zach",
+      "date": "2026-10-14",
+      "type": "Waiver",
+      "added": "Pat Freiermuth",
+      "dropped": "Will Shipley"
+    },
+    {
+      "manager": "zach",
+      "date": "2026-10-14",
+      "type": "Waiver",
+      "added": "Greg Dortch",
+      "dropped": "Kalif Raymond"
+    },
+    {
+      "manager": "zach",
+      "date": "2026-10-21",
+      "type": "Waiver",
+      "added": "Chris Boswell",
+      "dropped": "Cam Little"
+    },
+    {
+      "manager": "zach",
+      "date": "2026-10-22",
+      "type": "FA",
+      "added": "Tank Dell",
+      "dropped": "Greg Dortch"
+    },
+    {
+      "manager": "zach",
+      "date": "2026-10-23",
+      "type": "Waiver",
+      "added": "Tyler Higbee",
+      "dropped": "Pat Freiermuth"
+    },
+    {
+      "manager": "zach",
+      "date": "2026-10-28",
+      "type": "FA",
+      "added": "Caleb Douglas",
+      "dropped": "Denzel Boston"
+    },
+    {
+      "manager": "zach",
+      "date": "2026-10-28",
+      "type": "FA",
+      "added": "Jaydon Blue",
+      "dropped": "Tank Dell"
+    },
+    {
+      "manager": "zach",
+      "date": "2026-10-28",
+      "type": "Waiver",
+      "added": "Dylan Sampson",
+      "dropped": "Tyler Higbee"
+    },
+    {
+      "manager": "zach",
+      "date": "2026-10-31",
+      "type": "FA",
+      "added": "Keenan Allen",
+      "dropped": "Jaydon Blue"
+    },
+    {
+      "manager": "zach",
+      "date": "2026-11-04",
+      "type": "Waiver",
+      "added": "Spencer Shrader",
+      "dropped": "Chris Boswell"
+    },
+    {
+      "manager": "zach",
+      "date": "2026-11-11",
+      "type": "Waiver",
+      "added": "Audric Estime",
+      "dropped": "Rhamondre Stevenson"
+    },
+    {
+      "manager": "zach",
+      "date": "2026-11-13",
+      "type": "Waiver",
+      "added": "Packers",
+      "dropped": "Broncos"
+    },
+    {
+      "manager": "zach",
+      "date": "2026-11-18",
+      "type": "Waiver",
+      "added": "Pat Bryant",
+      "dropped": "Keenan Allen"
+    },
+    {
+      "manager": "zach",
+      "date": "2026-11-19",
+      "type": "FA",
+      "added": "Bears",
+      "dropped": "Packers"
+    },
+    {
+      "manager": "zach",
+      "date": "2026-11-21",
+      "type": "FA",
+      "added": "Mark Andrews",
+      "dropped": "Audric Estime"
+    },
+    {
+      "manager": "zach",
+      "date": "2026-11-25",
+      "type": "FA",
+      "added": "Chris Rodriguez Jr.",
+      "dropped": "Dylan Sampson"
+    },
+    {
+      "manager": "zach",
+      "date": "2026-11-26",
+      "type": "FA",
+      "added": "Browns",
+      "dropped": "Bears"
+    },
+    {
+      "manager": "zach",
+      "date": "2026-12-02",
+      "type": "FA",
+      "added": "Packers",
+      "dropped": "Browns"
+    },
+    {
+      "manager": "zach",
+      "date": "2026-12-02",
+      "type": "Waiver",
+      "added": "Sam Roush",
+      "dropped": "A.J. Brown"
+    },
+    {
+      "manager": "zach",
+      "date": "2026-12-02",
+      "type": "Waiver",
+      "added": "Jason Myers",
+      "dropped": "Spencer Shrader"
+    },
+    {
+      "manager": "zach",
+      "date": "2026-12-02",
+      "type": "Waiver",
+      "added": "Malachi Fields",
+      "dropped": "Pat Bryant"
+    },
+    {
+      "manager": "zach",
+      "date": "2026-12-13",
+      "type": "FA",
+      "added": "Raiders",
+      "dropped": "Packers"
+    },
+    {
+      "manager": "phil",
+      "date": "2026-10-07",
+      "type": "FA",
+      "added": "Isaiah Williams",
+      "dropped": "Samaje Perine"
+    },
+    {
+      "manager": "phil",
+      "date": "2026-10-11",
+      "type": "FA",
+      "added": "Deshaun Watson",
+      "dropped": null
+    },
+    {
+      "manager": "phil",
+      "date": "2026-10-13",
+      "type": "Drop",
+      "added": null,
+      "dropped": "Dylan Sampson"
+    },
+    {
+      "manager": "phil",
+      "date": "2026-10-14",
+      "type": "Waiver",
+      "added": "MarShawn Lloyd",
+      "dropped": null
+    },
+    {
+      "manager": "phil",
+      "date": "2026-10-18",
+      "type": "FA",
+      "added": "Tyler Allgeier",
+      "dropped": "Michael Pittman Jr."
+    },
+    {
+      "manager": "phil",
+      "date": "2026-10-21",
+      "type": "FA",
+      "added": "Kyler Murray",
+      "dropped": null
+    },
+    {
+      "manager": "phil",
+      "date": "2026-10-21",
+      "type": "Drop",
+      "added": null,
+      "dropped": "De'Von Achane"
+    },
+    {
+      "manager": "phil",
+      "date": "2026-10-21",
+      "type": "FA",
+      "added": "Michael Mayer",
+      "dropped": "Deshaun Watson"
+    },
+    {
+      "manager": "phil",
+      "date": "2026-10-21",
+      "type": "FA",
+      "added": "Browns",
+      "dropped": "Seahawks"
+    },
+    {
+      "manager": "phil",
+      "date": "2026-11-04",
+      "type": "Waiver",
+      "added": "Kenny Gainwell",
+      "dropped": "Kyle Williams"
+    },
+    {
+      "manager": "phil",
+      "date": "2026-11-17",
+      "type": "Drop",
+      "added": null,
+      "dropped": "Kyler Murray"
+    },
+    {
+      "manager": "phil",
+      "date": "2026-11-18",
+      "type": "FA",
+      "added": "Lions",
+      "dropped": "Browns"
+    },
+    {
+      "manager": "phil",
+      "date": "2026-11-18",
+      "type": "Waiver",
+      "added": "Cairo Santos",
+      "dropped": "Isaiah Williams"
+    },
+    {
+      "manager": "phil",
+      "date": "2026-11-18",
+      "type": "Waiver",
+      "added": "Cam Ward",
+      "dropped": null
+    },
+    {
+      "manager": "phil",
+      "date": "2026-11-24",
+      "type": "Drop",
+      "added": null,
+      "dropped": "Jason Myers"
+    },
+    {
+      "manager": "austin",
+      "date": "2026-10-07",
+      "type": "Waiver",
+      "added": "Tyreek Hill",
+      "dropped": "Kenny Gainwell"
+    },
+    {
+      "manager": "austin",
+      "date": "2026-10-07",
+      "type": "Waiver",
+      "added": "Kirk Cousins",
+      "dropped": null
+    },
+    {
+      "manager": "austin",
+      "date": "2026-10-07",
+      "type": "Waiver",
+      "added": "Romeo Doubs",
+      "dropped": "MarShawn Lloyd"
+    },
+    {
+      "manager": "austin",
+      "date": "2026-10-21",
+      "type": "Waiver",
+      "added": "Germie Bernard",
+      "dropped": "Romeo Doubs"
+    },
+    {
+      "manager": "austin",
+      "date": "2026-10-28",
+      "type": "FA",
+      "added": "Jaguars",
+      "dropped": "Eagles"
+    },
+    {
+      "manager": "austin",
+      "date": "2026-10-28",
+      "type": "FA",
+      "added": "Brandon McManus",
+      "dropped": "Eddy Pineiro"
+    },
+    {
+      "manager": "austin",
+      "date": "2026-11-01",
+      "type": "FA",
+      "added": "Emmett Johnson",
+      "dropped": "Tyreek Hill"
+    },
+    {
+      "manager": "austin",
+      "date": "2026-11-04",
+      "type": "FA",
+      "added": "Juwan Johnson",
+      "dropped": "Jake Ferguson"
+    },
+    {
+      "manager": "austin",
+      "date": "2026-11-04",
+      "type": "FA",
+      "added": "Eddy Pineiro",
+      "dropped": "Brandon McManus"
+    },
+    {
+      "manager": "austin",
+      "date": "2026-11-09",
+      "type": "Drop",
+      "added": null,
+      "dropped": "Brian Robinson Jr."
+    },
+    {
+      "manager": "austin",
+      "date": "2026-11-11",
+      "type": "Waiver",
+      "added": "Chig Okonkwo",
+      "dropped": "Mark Andrews"
+    },
+    {
+      "manager": "austin",
+      "date": "2026-11-11",
+      "type": "Waiver",
+      "added": "Antonio Williams",
+      "dropped": "Michael Wilson"
+    },
+    {
+      "manager": "rob",
+      "date": "2026-09-16",
+      "type": "FA",
+      "added": "Kendrick Bourne",
+      "dropped": "Romeo Doubs"
+    },
+    {
+      "manager": "rob",
+      "date": "2026-09-17",
+      "type": "FA",
+      "added": "Caleb Douglas",
+      "dropped": "Alvin Kamara"
+    },
+    {
+      "manager": "rob",
+      "date": "2026-09-17",
+      "type": "FA",
+      "added": "Buccaneers",
+      "dropped": "Vikings"
+    },
+    {
+      "manager": "rob",
+      "date": "2026-09-23",
+      "type": "FA",
+      "added": "Vikings",
+      "dropped": "Buccaneers"
+    },
+    {
+      "manager": "rob",
+      "date": "2026-09-23",
+      "type": "FA",
+      "added": "Chase McLaughlin",
+      "dropped": "Cameron Dicker"
+    },
+    {
+      "manager": "rob",
+      "date": "2026-09-23",
+      "type": "Waiver",
+      "added": "Tre Tucker",
+      "dropped": "Kendrick Bourne"
+    },
+    {
+      "manager": "rob",
+      "date": "2026-09-25",
+      "type": "FA",
+      "added": "Rashod Bateman",
+      "dropped": "Caleb Douglas"
+    },
+    {
+      "manager": "rob",
+      "date": "2026-10-01",
+      "type": "FA",
+      "added": "Alvin Kamara",
+      "dropped": "Hunter Henry"
+    },
+    {
+      "manager": "rob",
+      "date": "2026-10-02",
+      "type": "FA",
+      "added": "Cooper Kupp",
+      "dropped": null
+    },
+    {
+      "manager": "rob",
+      "date": "2026-10-07",
+      "type": "FA",
+      "added": "Kendre Miller",
+      "dropped": "Cooper Kupp"
+    },
+    {
+      "manager": "rob",
+      "date": "2026-10-09",
+      "type": "Waiver",
+      "added": "Skyy Moore",
+      "dropped": "Courtland Sutton"
+    },
+    {
+      "manager": "rob",
+      "date": "2026-10-16",
+      "type": "FA",
+      "added": "Ravens",
+      "dropped": "Rashod Bateman"
+    },
+    {
+      "manager": "rob",
+      "date": "2026-10-18",
+      "type": "FA",
+      "added": "Tyler Higbee",
+      "dropped": "Skyy Moore"
+    },
+    {
+      "manager": "rob",
+      "date": "2026-10-21",
+      "type": "Waiver",
+      "added": "Tyrone Tracy Jr.",
+      "dropped": "Tyler Higbee"
+    },
+    {
+      "manager": "rob",
+      "date": "2026-10-22",
+      "type": "FA",
+      "added": "Hunter Henry",
+      "dropped": "Ravens"
+    },
+    {
+      "manager": "rob",
+      "date": "2026-10-31",
+      "type": "FA",
+      "added": "Devin Singletary",
+      "dropped": "Tyrone Tracy Jr."
+    },
+    {
+      "manager": "rob",
+      "date": "2026-11-06",
+      "type": "FA",
+      "added": "Mike Gesicki",
+      "dropped": "Hunter Henry"
+    },
+    {
+      "manager": "rob",
+      "date": "2026-11-11",
+      "type": "FA",
+      "added": "Tutu Atwell",
+      "dropped": "Kendre Miller"
+    },
+    {
+      "manager": "rob",
+      "date": "2026-11-12",
+      "type": "Drop",
+      "added": null,
+      "dropped": "Mike Gesicki"
+    },
+    {
+      "manager": "rob",
+      "date": "2026-11-12",
+      "type": "FA",
+      "added": "Dominic Zvada",
+      "dropped": "Chase McLaughlin"
+    },
+    {
+      "manager": "rob",
+      "date": "2026-11-18",
+      "type": "FA",
+      "added": "Emari Demercado",
+      "dropped": "Devin Singletary"
+    },
+    {
+      "manager": "rob",
+      "date": "2026-11-18",
+      "type": "FA",
+      "added": "Xavier Hutchinson",
+      "dropped": "Tutu Atwell"
+    },
+    {
+      "manager": "rob",
+      "date": "2026-12-03",
+      "type": "FA",
+      "added": "AJ Barner",
+      "dropped": "Emari Demercado"
+    },
+    {
+      "manager": "rob",
+      "date": "2026-12-09",
+      "type": "FA",
+      "added": "Jaylen Wright",
+      "dropped": "Tank Bigsby"
+    }
+  ]
+}

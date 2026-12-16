@@ -14,6 +14,7 @@ import SectionHeading from "@/components/SectionHeading";
 import { POS_COLORS, POS_FILL } from "@/lib/records";
 import Container from "@/components/Container";
 import { Card, CardBody, CardHeader } from "@/components/Card";
+import { findReviewYearsForManager } from "@/lib/season-review";
 
 export function generateStaticParams() {
   const names = getAllManagerNames();
@@ -73,6 +74,7 @@ export default async function ManagerProfilePage({
     .sort((a, b) => b[1] - a[1])
     .slice(0, 8);
 
+  const reviewYears = findReviewYearsForManager(slug);
   const careerStats = getManagerCareerStats(slug);
   const personalRecords = getManagerPersonalRecords(slug);
   const seasonBreakdowns = getManagerSeasonBreakdowns(slug);
@@ -102,12 +104,25 @@ export default async function ManagerProfilePage({
         title={profile.name}
         subtitle={profile.currentTeamName || undefined}
       >
-        <Link
-          href="/managers"
-          className="border border-rule px-3 py-1.5 text-xs text-ink-soft hover:bg-paper"
-        >
-          All Managers
-        </Link>
+        <div className="flex flex-wrap items-center gap-2">
+          {/* A season review is the long-form version of this page, so it is
+              offered here rather than left to be found through the nav. */}
+          {reviewYears.map((year) => (
+            <Link
+              key={year}
+              href={`/reviews/${year}/${slug}`}
+              className="border border-result/40 bg-result/5 px-3 py-1.5 text-xs font-semibold text-result hover:bg-result/10"
+            >
+              {year} Season Review
+            </Link>
+          ))}
+          <Link
+            href="/managers"
+            className="border border-rule px-3 py-1.5 text-xs text-ink-soft hover:bg-paper"
+          >
+            All Managers
+          </Link>
+        </div>
       </PageHeader>
 
       <Container>
