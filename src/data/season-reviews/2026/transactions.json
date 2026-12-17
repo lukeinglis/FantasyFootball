@@ -9,22 +9,6 @@
     {
       "manager": "tyler",
       "reason": "One row on page 2 (25 September, 4:11 pm) is covered by an ad overlay: the drop is legible but the add is not, so the row is omitted rather than guessed. A further row above it may be fully hidden — Jaxson Dart was added on 25 September and is not on the final roster, so his release is unaccounted for."
-    },
-    {
-      "manager": "austin",
-      "reason": "Screenshot appears cropped at the foot of the page; rows older than 7 October may be missing."
-    },
-    {
-      "manager": "ross",
-      "reason": "Screenshot appears cropped at the foot of the page; rows older than 30 September may be missing."
-    },
-    {
-      "manager": "patrick",
-      "reason": "Screenshot appears cropped at the foot of the page; rows older than 30 September may be missing."
-    },
-    {
-      "manager": "phil",
-      "reason": "Screenshot appears cropped at the foot of the page; rows older than 7 October may be missing."
     }
   ],
   "transactions": [
